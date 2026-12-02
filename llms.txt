@@ -1,0 +1,15 @@
+# Open US federal spending databases
+
+> Free, open, searchable databases of US federal spending built only from official government sources (OMB, the Department of Defense comptroller, USAspending.gov, Treasury, foreign-aid data sources). Independent projects by Yobie Benjamin; not official government websites. Each database has its own llms.txt with key figures, URL patterns, static JSON endpoints and citation guidance.
+
+## Databases
+
+- [Federal Budget Explorer](https://yobiebenjamin.github.io/federal-budget-explorer/): the entire US federal budget (every OMB budget account) plus Pentagon budget line items, with comparisons and a plain-language glossary. Details: https://yobiebenjamin.github.io/federal-budget-explorer/llms.txt
+- [USAID Project Master Database](https://yobiebenjamin.github.io/usaid-project-master/): every USAID project found in official sources, by country, sector, year and partner. Details: https://yobiebenjamin.github.io/usaid-project-master/llms.txt
+- [State Department Foreign Aid Database](https://yobiebenjamin.github.io/state-foreign-aid-master/): currently funded State Department foreign-aid awards. Details: https://yobiebenjamin.github.io/state-foreign-aid-master/llms.txt
+
+## Source code
+
+- https://github.com/YobieBenjamin/federal-budget-explorer
+- https://github.com/YobieBenjamin/usaid-project-master
+- https://github.com/YobieBenjamin/state-foreign-aid-master

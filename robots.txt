@@ -1,0 +1,23 @@
+# Open US federal spending databases. Everything here is public; all crawlers, including AI assistants, are welcome.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Googlebot
+User-agent: Applebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yobiebenjamin.github.io/federal-budget-explorer/sitemap.xml
+Sitemap: https://yobiebenjamin.github.io/usaid-project-master/sitemap.xml
+Sitemap: https://yobiebenjamin.github.io/state-foreign-aid-master/sitemap.xml

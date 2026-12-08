@@ -18,7 +18,7 @@ ol.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--r
 ol.steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.95rem}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .shots figure{margin:0}
-.shots img{width:100%;border-radius:18px;border:1px solid var(--rule);display:block}
+.shots img{width:100%;height:auto;border-radius:18px;border:1px solid var(--rule);display:block}
 .shots figcaption{color:var(--mute);font-size:.85rem;margin-top:6px;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}

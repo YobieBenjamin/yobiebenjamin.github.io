@@ -24,6 +24,8 @@ International systems in service: {{f:cab.inservice}}. Landing areas: {{f:cab.la
 
 {{chart:cable_owners}}
 
+Who paid for each system, and who owns its landing station, is set out in {{u:/cables/ownership}}. Why the cables matter for data centers and space is in {{u:/cables/why-it-matters}}.
+
 Of the active and planned systems landing in the Philippines, US hyperscalers are owners in {{f:cab.us_n}} with {{f:cab.us_tbps}} of design capacity, and Chinese state carriers in {{f:cab.cn_n}} with {{f:cab.cn_tbps}}. {{f:cab.hmn}}, and China Telecom holds {{f:cab.dito}} of DITO, a landing party. Reported trans-Pacific links between the Philippines and the US by 2025: {{f:cab.transpac_us}}.
 
 {{chart:cable_largest}}

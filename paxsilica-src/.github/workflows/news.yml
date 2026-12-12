@@ -1,0 +1,40 @@
+name: news-feed
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # every two hours
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_TARGET: ${{ secrets.DEPLOY_TARGET }}
+      DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: node scripts/fetch-news.mjs
+      - name: Open a review issue for headlines that may change a live fact
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          if [ -s data/news-review.json ] && [ "$(jq length data/news-review.json)" -gt 0 ]; then
+            jq -r '.[] | "- [\(.title)](\(.url)) — \(.outlet), \(.published[0:10])"' data/news-review.json > /tmp/body.md
+            gh issue create --title "News review: possible change to a live fact ($(date -u +%F))" --body-file /tmp/body.md --label news-review || gh issue create --title "News review: possible change to a live fact ($(date -u +%F))" --body-file /tmp/body.md
+          fi
+          rm -f data/news-review.json
+      - name: Build (fails on any validation problem)
+        run: npm run build
+      - name: Commit updated headlines
+        run: |
+          git config user.name "Yobie Benjamin"
+          git config user.email "yobie@ieee.org"
+          git add data/news.json
+          git diff --cached --quiet || git commit -m "news: update Pax Silica headlines"
+          git push
+      - name: Deploy
+        if: ${{ env.DEPLOY_TARGET != '' }}
+        run: npm run deploy

@@ -2981,6 +2981,480 @@
    "live": true,
    "reviewed": "2026-12-12",
    "n": "Named by outgoing BCDA president Bingcang as taking the lead on the initiative; no official order located."
+  },
+  "cab2.lbi_cost": {
+   "v": "about ₱975 million",
+   "t": "M",
+   "d": "2017-11-16",
+   "s": [
+    "philstar_lbi_2017",
+    "inq_lbi_2tbps"
+   ],
+   "n": "BCDA's cost for the Luzon Bypass Infrastructure: two government cable landing stations joined by a land fibre corridor."
+  },
+  "cab2.lbi_km": {
+   "v": "about 240–250 km",
+   "t": "D",
+   "d": "2026-03-24",
+   "s": [
+    "philstar_lbi_2017",
+    "bcda_infinivan_poro"
+   ],
+   "pos": [
+    {
+     "who": "BCDA/DICT, 2017",
+     "v": "250 km corridor"
+    },
+    {
+     "who": "BCDA, 2026",
+     "v": "240 km corridor"
+    }
+   ]
+  },
+  "cab2.lbi_capacity": {
+   "v": "at least 2 Tbps, free of charge",
+   "t": "M",
+   "d": "2020-06-01",
+   "s": [
+    "inq_lbi_2tbps",
+    "subnet_lbi_strait"
+   ],
+   "n": "Capacity Facebook (Meta) gives the government in exchange for using the Luzon Bypass Infrastructure."
+  },
+  "cab2.lbi_signed": {
+   "v": "15 November 2017",
+   "t": "M",
+   "d": "2017-11-15",
+   "s": [
+    "philstar_lbi_2017"
+   ]
+  },
+  "cab2.lbi_strait": {
+   "v": "a history of multiple simultaneous cable breaks in the Luzon Strait",
+   "t": "M",
+   "d": "2017-11-16",
+   "s": [
+    "subnet_lbi_strait"
+   ],
+   "n": "The stated reason for the land bypass."
+  },
+  "cab2.poro_lease": {
+   "v": "long-term lease to InfiniVAN as an open landing station (March 2026)",
+   "t": "M",
+   "d": "2026-03-24",
+   "s": [
+    "bcda_infinivan_poro"
+   ]
+  },
+  "cab2.lbi_parts": {
+   "v": "two landing stations, four repeater stations and supporting land facilities",
+   "t": "M",
+   "d": "2026-03-24",
+   "s": [
+    "bcda_infinivan_poro"
+   ],
+   "n": "BCDA built them; DICT oversees operations."
+  },
+  "cab2.bifrost_cost": {
+   "v": "about US$760 million",
+   "t": "E",
+   "d": "2025-10-01",
+   "s": [
+    "subnet_bifrost"
+   ],
+   "n": "Whole initial system cost, as estimated by SubmarineNetworks."
+  },
+  "cab2.bifrost_trunk": {
+   "v": "Meta 6.13, Keppel 5.52, Telin 0.35 of 12 fibre pairs",
+   "t": "M",
+   "d": "2025-10-01",
+   "s": [
+    "subnet_bifrost"
+   ]
+  },
+  "cab2.bifrost_davao": {
+   "v": "Davao branch solely owned by Keppel",
+   "t": "M",
+   "d": "2025-10-01",
+   "s": [
+    "subnet_bifrost"
+   ]
+  },
+  "cab2.converge_bifrost": {
+   "v": "about US$100 million (₱5 billion)",
+   "t": "M",
+   "d": "2021-05-27",
+   "s": [
+    "mb_converge_bifrost_2021"
+   ],
+   "n": "Converge's investment for one trunk fibre pair on a long-term right of use, a right of use on the whole Davao branch, and the landing-party role."
+  },
+  "cab2.converge_cls": {
+   "v": "Converge owns and operates the Davao International Cable Landing Station",
+   "t": "M",
+   "d": "2025-08-07",
+   "s": [
+    "mb_converge_davao_cls"
+   ]
+  },
+  "cab2.pldt_jupiter": {
+   "v": "US$136.7 million (₱7 billion)",
+   "t": "M",
+   "d": "2022-06-24",
+   "s": [
+    "subnet_jupiter_pldt"
+   ],
+   "n": "For one of five trunk fibre pairs (20%) and both fibre pairs of the Philippine branch."
+  },
+  "cab2.jupiter_owners": {
+   "v": "Amazon, Meta, NTT, PCCW Global, PLDT, SoftBank",
+   "t": "M",
+   "d": "2026-11-24",
+   "s": [
+    "cable_register"
+   ]
+  },
+  "cab2.jupiter_leverage": {
+   "v": "Alibaba, Amazon, Facebook and Google",
+   "t": "E",
+   "d": "2022-07-31",
+   "s": [
+    "star_jupiter_hyperscalers"
+   ],
+   "n": "Companies PLDT said Jupiter let it negotiate with for future tie-ups."
+  },
+  "cab2.pldt_apricot": {
+   "v": "US$80 million (₱3.9 billion)",
+   "t": "M",
+   "d": "2021-08-16",
+   "s": [
+    "mb_pldt_apricot"
+   ],
+   "n": "PLDT's share; it also built the Baler and Digos landing stations."
+  },
+  "cab2.apricot_owners": {
+   "v": "NTT, Chunghwa Telecom, Google, Meta, PLDT",
+   "t": "M",
+   "d": "2025-03-13",
+   "s": [
+    "subtel_apricot_consortium"
+   ]
+  },
+  "cab2.pldt_adc": {
+   "v": "US$75 million (about ₱4.4 billion)",
+   "t": "M",
+   "d": "2022-11-25",
+   "s": [
+    "mb_pldt_adc"
+   ]
+  },
+  "cab2.adc_owners": {
+   "v": "National Telecom, China Telecom, China Unicom, PLDT, Singtel, SoftBank, Tata, Viettel",
+   "t": "M",
+   "d": "2026-11-24",
+   "s": [
+    "cable_register"
+   ]
+  },
+  "cab2.tpu_owner": {
+   "v": "Google, 100% through its subsidiaries",
+   "t": "M",
+   "d": "2023-05-16",
+   "s": [
+    "dgtl_tpu",
+    "cable_register"
+   ]
+  },
+  "cab2.tpu_landing": {
+   "v": "Innove Communications (Globe Group) is landing party and owns the Claveria station",
+   "t": "M",
+   "d": "2026-05-17",
+   "s": [
+    "dgtl_tpu",
+    "tribune_tpu_claveria"
+   ]
+  },
+  "cab2.tpu_branch_km": {
+   "v": "about 520 km",
+   "t": "M",
+   "d": "2026-05-17",
+   "s": [
+    "tribune_tpu_claveria"
+   ],
+   "n": "Claveria to the trunk branching unit."
+  },
+  "cab2.candle_owners": {
+   "v": "Meta, SoftBank, IPS (InfiniVAN), Telekom Malaysia, XLSmart, Globe",
+   "t": "M",
+   "d": "2026-04-06",
+   "s": [
+    "mb_globe_candle"
+   ]
+  },
+  "cab2.globe_candle": {
+   "v": "investor and landing party; plans, finances and builds the Nasugbu station (amount not disclosed)",
+   "t": "M",
+   "d": "2026-04-06",
+   "s": [
+    "mb_globe_candle"
+   ]
+  },
+  "cab2.candle_year": {
+   "v": "2028",
+   "t": "P",
+   "d": "2026-04-06",
+   "s": [
+    "mb_globe_candle"
+   ]
+  },
+  "cab2.infinivan_baler": {
+   "v": "an extra US$15 million, so the Baler station can host up to five cable systems",
+   "t": "M",
+   "d": "2026-03-02",
+   "s": [
+    "mb_infinivan_baler"
+   ]
+  },
+  "cab2.converge_seah2x": {
+   "v": "US$50–60 million",
+   "t": "E",
+   "d": "2025-10-20",
+   "s": [
+    "cable_register"
+   ]
+  },
+  "cab2.seah2x_owners": {
+   "v": "China Mobile, China Unicom, AP SEA H2X (Malaysia), Converge; built by HMN Tech",
+   "t": "M",
+   "d": "2026-06-01",
+   "s": [
+    "lightreading_seah2x",
+    "cable_register"
+   ]
+  },
+  "cab2.pldt_aag": {
+   "v": "US$50 million",
+   "t": "M",
+   "d": "2026-11-24",
+   "s": [
+    "cable_register"
+   ],
+   "n": "PLDT's share in AAG (La Union landing)."
+  },
+  "cab2.plcn_owners": {
+   "v": "Google, Meta and Pacific Light Data Communication; BCDA is the Baler landing party",
+   "t": "M",
+   "d": "2026-11-24",
+   "s": [
+    "cable_register"
+   ]
+  },
+  "cab2.stations_pldt": {
+   "v": "Batangas, La Union, Daet, Baler, Digos",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations"
+   ]
+  },
+  "cab2.stations_globe": {
+   "v": "Nasugbu, Ballesteros, Davao, Claveria",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations"
+   ]
+  },
+  "cab2.stations_bcda": {
+   "v": "Baler and San Fernando (Poro Point)",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations",
+    "bcda_infinivan_poro"
+   ]
+  },
+  "cab2.stations_converge": {
+   "v": "Davao, plus Cavite and Nasugbu through Telstra Converge",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations",
+    "mb_converge_davao_cls"
+   ]
+  },
+  "cab2.etpi": {
+   "v": "Eastern Communications, owned 50/50 by PLDT and Globe since 2016",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations"
+   ]
+  },
+  "cab2.pipeline": {
+   "v": "seven more cables and six new stations, about 68,000 km, planned for 2026–2029",
+   "t": "P",
+   "d": "2026-04-21",
+   "s": [
+    "spglobal_pts26"
+   ],
+   "n": "NTC presentation at PTS26; today there are twelve international cables and nine stations."
+  },
+  "cab2.kpa": {
+   "v": "RA 12234, the Konektadong Pinoy Act, in force since August 2025",
+   "t": "M",
+   "d": "2025-08-28",
+   "s": [
+    "bakermck_kpa",
+    "pwc_kpa"
+   ],
+   "n": "Removes the congressional franchise requirement for data transmission providers and sets an open-access policy."
+  },
+  "cab2.kpa_landing": {
+   "v": "foreign companies may own and operate landing stations directly, without a local partner",
+   "t": "E",
+   "d": "2026-04-01",
+   "s": [
+    "subnet_kpa_landing"
+   ],
+   "n": "Industry analysis of the law and its implementing rules; NTC approval of rollout plans is still required for international gateways."
+  },
+  "cab2.pdscn": {
+   "v": "US$150 million, about 2,500 km, 33 landing sites",
+   "t": "M",
+   "d": "2024-02-15",
+   "s": [
+    "globe_pdscn",
+    "subnet_pdscn"
+   ],
+   "n": "Built by Globe, Eastern Communications and InfiniVAN; Quezon to Zamboanga."
+  },
+  "cab2.cdscn": {
+   "v": "22 landing stations",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "subnet_ph_stations"
+   ],
+   "n": "Converge's own domestic submarine network."
+  },
+  "cab2.domestic500": {
+   "v": "a proposed US$500 million nationwide submarine system",
+   "t": "P",
+   "d": "2026-02-01",
+   "s": [
+    "lightreading_domestic500"
+   ],
+   "n": "Joint proposal by PLDT, Globe and Converge to the government."
+  },
+  "cab2.nfb1": {
+   "v": "1,245 km and 28 nodes, Laoag to Quezon City",
+   "t": "M",
+   "d": "2024-04-12",
+   "s": [
+    "pco_nfb1"
+   ],
+   "n": "The first government-owned national fibre backbone, using NGCP's unused fibre."
+  },
+  "cab2.nfb45": {
+   "v": "₱16.1 billion",
+   "t": "M",
+   "d": "2025-08-12",
+   "s": [
+    "newsbytes_nfb45"
+   ],
+   "n": "Phases 4 and 5 (Philippine Digital Infrastructure Project), extending the backbone into Mindanao."
+  },
+  "cab2.nfb_rebid": {
+   "v": "rebid declared a failure in June 2026",
+   "t": "M",
+   "d": "2026-07-01",
+   "s": [
+    "ita_nfb_rebid"
+   ],
+   "live": true,
+   "reviewed": "2026-12-12",
+   "n": "Design-and-build package for Phases 4 and 5."
+  },
+  "cab2.hato": {
+   "v": "at least five",
+   "t": "M",
+   "d": "2017-08-30",
+   "s": [
+    "inq_hato_2017"
+   ],
+   "n": "Cables to Hong Kong cut on 27 August 2017 during Typhoon Hato, slowing Philippine internet."
+  },
+  "cab2.sg_cut": {
+   "v": "2 October 2026",
+   "t": "M",
+   "d": "2026-10-03",
+   "s": [
+    "newsbytes_sg_cut"
+   ],
+   "n": "A Philippines–Singapore cable cut disrupted service nationwide; Globe, PLDT and Converge rerouted traffic over other systems."
+  },
+  "cab2.cebu_repair": {
+   "v": "within weeks",
+   "t": "E",
+   "d": "2025-12-06",
+   "s": [
+    "philstar_cebu_quake_cable"
+   ],
+   "n": "Repair time for a cable damaged by the September 2025 Cebu earthquake (opinion column)."
+  },
+  "cab2.vitro": {
+   "v": "at least three diverse entry points and eight carrier-neutral meet-me rooms",
+   "t": "M",
+   "d": "2023-05-01",
+   "s": [
+    "dt_vitro_sr"
+   ],
+   "n": "Network design of PLDT's VITRO Santa Rosa, billed as its first hyperscale data center."
+  },
+  "cab2.grs": {
+   "v": "three: Metro Manila, Davao and Iloilo",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "philsa_roots"
+   ],
+   "n": "PEDRO Center multi-mission satellite ground receiving stations."
+  },
+  "cab2.grs_davao": {
+   "v": "₱160 million",
+   "t": "M",
+   "d": "2019-11-15",
+   "s": [
+    "asti_davao_grs"
+   ],
+   "n": "Davao ground station, at the Davao airport transmitter site."
+  },
+  "cab2.starlink_gw": {
+   "v": "Angeles, Pampanga",
+   "t": "M",
+   "d": "2025-01-28",
+   "s": [
+    "mb_starlink_gateway"
+   ],
+   "n": "Location of a live Starlink gateway, which hands satellite traffic to the land internet."
+  },
+  "cab2.spacex_fiber": {
+   "v": "Converge agreed to lease fibre and earth-station equipment to SpaceX",
+   "t": "M",
+   "d": "2021-12-01",
+   "s": [
+    "inq_converge_spacex"
+   ]
+  },
+  "cab2.launch_net": {
+   "v": "network connectivity during all phases of launch for telemetry, data, voice and video",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "nasa_lsp_services"
+   ],
+   "n": "Standard launch-range service, as NASA's Launch Services Program describes it."
   }
  },
  "sources": {
@@ -4087,6 +4561,265 @@
    "title": "No funding for Pax Silica in BCDA's proposed 2027 budget",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1010732/no-funding-for-pax-silica-in-bcda-s-proposed-2027-budget/story/",
    "date": "2026-12-01",
+   "acc": "2026-12-12"
+  },
+  "philstar_lbi_2017": {
+   "pub": "Philstar",
+   "title": "Facebook to help put up ultra-fast internet in Luzon",
+   "url": "https://www.philstar.com/business/2017/11/16/1759575/facebook-help-put-ultra-fast-internet-luzon",
+   "date": "2017-11-16",
+   "acc": "2026-12-12"
+  },
+  "inq_lbi_2tbps": {
+   "pub": "Inquirer Technology",
+   "title": "PH internet deal with Facebook a go by September 2020 — DICT",
+   "url": "https://technology.inquirer.net/?p=99611",
+   "date": "2020-06-01",
+   "acc": "2026-12-12"
+  },
+  "subnet_lbi_strait": {
+   "pub": "SubmarineNetworks",
+   "title": "Facebook secures cable landing station for PLCN in the Philippines",
+   "url": "https://www.submarinenetworks.com/en/systems/trans-pacific/plcn/facebook-secures-cable-landing-station-for-plcn-in-the-philippines",
+   "date": "2017-11-16",
+   "acc": "2026-12-12"
+  },
+  "bcda_infinivan_poro": {
+   "pub": "BCDA",
+   "title": "BCDA, InfiniVAN transform Poro Point into open submarine cable gateway",
+   "url": "https://www.bcda.gov.ph/news/bcda-infinivan-transform-poro-point-open-submarine-cable-gateway-ph",
+   "date": "2026-03-24",
+   "acc": "2026-12-12"
+  },
+  "subnet_bifrost": {
+   "pub": "SubmarineNetworks",
+   "title": "Bifrost cable system",
+   "url": "https://www.submarinenetworks.com/en/systems/trans-pacific/bifrost",
+   "date": "2025-10-01",
+   "acc": "2026-12-12"
+  },
+  "mb_converge_bifrost_2021": {
+   "pub": "Manila Bulletin",
+   "title": "Keppel & Converge sign definitive agreements for Bifrost Cable System",
+   "url": "https://mb.com.ph/2021/5/27/keppel-converge-sign-definitive-agreements-for-bifrost-cable-system",
+   "date": "2021-05-27",
+   "acc": "2026-12-12"
+  },
+  "mb_converge_davao_cls": {
+   "pub": "Manila Bulletin",
+   "title": "Bifrost Cable System reaches Philippines, linking country to US, Asia",
+   "url": "https://mb.com.ph/2025/08/07/bifrost-cable-system-reaches-philippines-linking-country-to-us-asia-for-faster-internet",
+   "date": "2025-08-07",
+   "acc": "2026-12-12"
+  },
+  "subnet_jupiter_pldt": {
+   "pub": "SubmarineNetworks",
+   "title": "PLDT to activate Jupiter cable system in July 2022",
+   "url": "https://www.submarinenetworks.com/en/systems/trans-pacific/jupiter/pldt-to-activate-jupiter-cable-system-in-july-2022",
+   "date": "2022-06-24",
+   "acc": "2026-12-12"
+  },
+  "star_jupiter_hyperscalers": {
+   "pub": "The Philippine Star",
+   "title": "PLDT fires up P7-B undersea cable",
+   "url": "https://www.pressreader.com/philippines/the-philippine-star/20220731/281951726570585",
+   "date": "2022-07-31",
+   "acc": "2026-12-12"
+  },
+  "mb_pldt_apricot": {
+   "pub": "Manila Bulletin",
+   "title": "PLDT invests P4 B in APRICOT cable system",
+   "url": "https://mb.com.ph/2021/8/16/pldt-invests-p4-b-in-apricot-cable-system",
+   "date": "2021-08-16",
+   "acc": "2026-12-12"
+  },
+  "subtel_apricot_consortium": {
+   "pub": "SubTel Forum",
+   "title": "PLDT boosts international data capacity by 33% with new Apricot subsea cable deployment",
+   "url": "https://subtelforum.com/pldt-expands-capacity-33-with-apricot/",
+   "date": "2025-03-13",
+   "acc": "2026-12-12"
+  },
+  "mb_pldt_adc": {
+   "pub": "Manila Bulletin",
+   "title": "PLDT lands P4-B Asia Direct Cable in Batangas",
+   "url": "https://mb.com.ph/2022/11/25/pldt-lands-p4-b-asia-direct-cable-in-batangas",
+   "date": "2022-11-25",
+   "acc": "2026-12-12"
+  },
+  "dgtl_tpu": {
+   "pub": "Dgtl Infra",
+   "title": "Google's TPU subsea cable: landing parties and owners",
+   "url": "https://dgtlinfra.com/?p=23790",
+   "date": "2023-05-16",
+   "acc": "2026-12-12"
+  },
+  "tribune_tpu_claveria": {
+   "pub": "Daily Tribune",
+   "title": "Country among biggest gainers from NEC cable bid",
+   "url": "https://tribune.net.ph/2026/05/17/country-among-biggest-gainer-from-nec-cable-bid",
+   "date": "2026-05-17",
+   "acc": "2026-12-12"
+  },
+  "mb_globe_candle": {
+   "pub": "Manila Bulletin",
+   "title": "Globe joins tech giants to build 8,000-km Candle subsea cable",
+   "url": "https://mb.com.ph/2026/04/06/globe-joins-tech-giants-to-build-8000-km-candle-subsea-cable",
+   "date": "2026-04-06",
+   "acc": "2026-12-12"
+  },
+  "mb_infinivan_baler": {
+   "pub": "Manila Bulletin",
+   "title": "Japan's IPS unit boosts Philippine cable spending as AI hubs rise",
+   "url": "https://mb.com.ph/2026/03/02/japans-ips-unit-boosts-philippine-cable-spending-as-ai-hubs-rise",
+   "date": "2026-03-02",
+   "acc": "2026-12-12"
+  },
+  "lightreading_seah2x": {
+   "pub": "Light Reading",
+   "title": "New subsea cables boost intra-Asia connectivity",
+   "url": "https://www.lightreading.com/cable-technology/new-subsea-cables-boost-intra-asia-connectivity",
+   "date": "2026-06-01",
+   "acc": "2026-12-12"
+  },
+  "subnet_ph_stations": {
+   "pub": "SubmarineNetworks",
+   "title": "Submarine cable landing stations in the Philippines",
+   "url": "https://www.submarinenetworks.com/en/stations/asia/philippines?start=10",
+   "date": "2026-01-01",
+   "acc": "2026-12-12"
+  },
+  "globe_pdscn": {
+   "pub": "Globe Telecom",
+   "title": "PH's longest domestic submarine fiber cable project on track for April 2023 completion",
+   "url": "https://www.globe.com.ph/about-us/newsroom/corporate/pdscn-for-april-2023-completion.html",
+   "date": "2023-01-19",
+   "acc": "2026-12-12"
+  },
+  "subnet_pdscn": {
+   "pub": "SubmarineNetworks",
+   "title": "Philippine Domestic Submarine Cable Network (PDSCN)",
+   "url": "https://www.submarinenetworks.com/en/systems/intra-asia/pdscn",
+   "date": "2024-02-15",
+   "acc": "2026-12-12"
+  },
+  "lightreading_domestic500": {
+   "pub": "Light Reading",
+   "title": "Philippine telcos pool resources for $500M domestic subsea cable system",
+   "url": "https://www.lightreading.com/cable-technology/philippine-telcos-pool-resources-for-500m-domestic-subsea-cable-system",
+   "date": "2026-02-01",
+   "acc": "2026-12-12"
+  },
+  "pco_nfb1": {
+   "pub": "Presidential Communications Office",
+   "title": "PBBM leads launching of National Fiber Backbone project",
+   "url": "https://mirror.pco.gov.ph/?p=185116",
+   "date": "2024-04-12",
+   "acc": "2026-12-12"
+  },
+  "newsbytes_nfb45": {
+   "pub": "Newsbytes.PH",
+   "title": "DICT launches Phases 4 and 5 of P16.1-B national fiber backbone",
+   "url": "https://newsbytes.ph/2025/08/12/dict-launches-phases-4-and-5-of-%E2%82%B116-1-b-national-fiber-backbone-in-butuan/",
+   "date": "2025-08-12",
+   "acc": "2026-12-12"
+  },
+  "ita_nfb_rebid": {
+   "pub": "US International Trade Administration",
+   "title": "Philippines digital infrastructure (market intelligence)",
+   "url": "https://www.trade.gov/market-intelligence/philippines-digital-infrastructure",
+   "date": "2026-07-01",
+   "acc": "2026-12-12"
+  },
+  "pwc_kpa": {
+   "pub": "PwC Philippines",
+   "title": "Konektadong Pinoy (R.A. No. 12234)",
+   "url": "https://www.pwc.com/ph/en/publications/pwc-publications/2025/konektadong-pinoy.html",
+   "date": "2025-10-01",
+   "acc": "2026-12-12"
+  },
+  "bakermck_kpa": {
+   "pub": "Baker McKenzie",
+   "title": "Konektadong Pinoy Act, which removes the franchise requirement for data transmission industry participants, lapses into law",
+   "url": "https://insightplus.bakermckenzie.com/bm/data-technology/philippines-konektadong-pinoy-act-which-removes-the-franchise-requirement-for-data-transmission-industry-participants-lapses-into-law",
+   "date": "2025-08-28",
+   "acc": "2026-12-12"
+  },
+  "subnet_kpa_landing": {
+   "pub": "SubmarineNetworks",
+   "title": "How regulatory liberalization is fueling the Philippines' digital infrastructure boom",
+   "url": "https://www.submarinenetworks.com/en/stations/asia/philippines/how-regulatory-liberalization-is-fueling-the-philippines%E2%80%99-digital-infrastructure-boom",
+   "date": "2026-04-01",
+   "acc": "2026-12-12"
+  },
+  "spglobal_pts26": {
+   "pub": "S&P Global Market Intelligence",
+   "title": "PTS26: Insights on the Philippines' fixed network infrastructure solutions",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/04/pts26-insights-on-the-philippines-fixed-network-infrastructure-solutions",
+   "date": "2026-04-21",
+   "acc": "2026-12-12"
+  },
+  "inq_hato_2017": {
+   "pub": "Inquirer Technology",
+   "title": "ISPs warn of slower internet speeds in next few weeks",
+   "url": "https://technology.inquirer.net/?p=66584",
+   "date": "2017-08-30",
+   "acc": "2026-12-12"
+  },
+  "newsbytes_sg_cut": {
+   "pub": "Newsbytes.PH",
+   "title": "PH-SG subsea cable cut disrupts Internet as telcos reroute traffic",
+   "url": "https://newsbytes.ph/2026/10/03/ph-sg-subsea-cable-cut-disrupts-internet-as-telcos-reroute-traffic/",
+   "date": "2026-10-03",
+   "acc": "2026-12-12"
+  },
+  "philstar_cebu_quake_cable": {
+   "pub": "Philstar (opinion)",
+   "title": "The new front line of national security: Protecting the Philippines' undersea cables",
+   "url": "https://www.philstar.com/news-commentary/2025/12/06/2492397/new-front-line-national-security-protecting-philippines-undersea-cables/amp/",
+   "date": "2025-12-06",
+   "acc": "2026-12-12"
+  },
+  "dt_vitro_sr": {
+   "pub": "Developing Telecoms",
+   "title": "PLDT and its subsidiaries boost data centre and cable connectivity",
+   "url": "https://www.developingtelecoms.com/telecom-technology/data-centres-networks/15271-pldt-and-its-subsidiaries-boost-data-centre-and-cable-connectivity.html",
+   "date": "2023-05-01",
+   "acc": "2026-12-12"
+  },
+  "asti_davao_grs": {
+   "pub": "DOST-ASTI",
+   "title": "DOST-ASTI inaugurates Davao Ground Receiving Station",
+   "url": "https://asti.dost.gov.ph/?p=13211",
+   "date": "2019-11-15",
+   "acc": "2026-12-12"
+  },
+  "philsa_roots": {
+   "pub": "Philippine Space Agency",
+   "title": "PhilSA roots: the PEDRO Center",
+   "url": "https://philsa.gov.ph/philsa-roots/",
+   "date": "2026-01-01",
+   "acc": "2026-12-12"
+  },
+  "mb_starlink_gateway": {
+   "pub": "Manila Bulletin",
+   "title": "Starlink ground stations: a key to improved connectivity in the country",
+   "url": "https://mb.com.ph/2025/1/28/starlink-ground-stations-a-key-to-improved-connectivity-in-the-country",
+   "date": "2025-01-28",
+   "acc": "2026-12-12"
+  },
+  "inq_converge_spacex": {
+   "pub": "Inquirer Business",
+   "title": "Converge to lease fiber, earth station to SpaceX",
+   "url": "https://business.inquirer.net/?p=341024",
+   "date": "2021-12-01",
+   "acc": "2026-12-12"
+  },
+  "nasa_lsp_services": {
+   "pub": "NASA Launch Services Program",
+   "title": "LSP Launch: services",
+   "url": "https://public.ksc.nasa.gov/lsplaunch/services/",
+   "date": "2026-01-01",
    "acc": "2026-12-12"
   }
  }

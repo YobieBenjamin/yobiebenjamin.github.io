@@ -28,3 +28,13 @@
 - {date: 2026-12-01, actor: Philippines, event: "GEA-5 offshore wind auction scheduled (result to be checked).", s: [splash_wind]}
 - {date: 2026-12-01, actor: Philippines, event: "Budget deliberations: no Pax Silica funding in BCDA's proposed 2027 budget.", s: [gma_nobudget]}
 - {date: 2026-12-07, actor: BCDA, event: "BCDA president says there is no movement on Pax Silica.", s: [context_nomove]}
+- {date: 2017-08-27, actor: Industry, event: "Typhoon Hato cuts at least five Philippines–Hong Kong cables.", s: [inq_hato_2017]}
+- {date: 2017-11-15, actor: Philippines, event: "DICT, BCDA and Facebook sign the Luzon Bypass landing agreement.", s: [philstar_lbi_2017]}
+- {date: 2022-07-22, actor: Industry, event: "Jupiter cable activated; PLDT holds a trunk fibre pair.", s: [subnet_jupiter_pldt]}
+- {date: 2024-02-15, actor: Industry, event: "Domestic PDSCN subsea network (Globe, ETPI, InfiniVAN) completed.", s: [subnet_pdscn]}
+- {date: 2024-09-05, actor: Industry, event: "SEA-H2X lands at Bauang, La Union (Converge).", s: [lightreading_seah2x]}
+- {date: 2025-08-07, actor: Industry, event: "Bifrost lands at Converge's Davao station.", s: [mb_converge_davao_cls]}
+- {date: 2025-08-24, actor: Philippines, event: "Konektadong Pinoy Act (RA 12234) lapses into law; franchise rule for data transmission ends.", s: [bakermck_kpa]}
+- {date: 2026-03-24, actor: BCDA, event: "BCDA leases the Poro Point landing station to InfiniVAN as an open gateway.", s: [bcda_infinivan_poro]}
+- {date: 2026-04-06, actor: Industry, event: "Globe joins the Candle consortium as investor and Nasugbu landing party.", s: [mb_globe_candle]}
+- {date: 2026-10-02, actor: Industry, event: "Philippines–Singapore cable cut; carriers reroute traffic.", s: [newsbytes_sg_cut]}

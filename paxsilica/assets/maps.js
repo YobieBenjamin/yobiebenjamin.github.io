@@ -3,6 +3,7 @@
   var me = document.currentScript || document.querySelector('script[data-land]');
   var landUrl = me && me.dataset.land;
   var landP = landUrl && window.fetch ? fetch(landUrl).then(function (r) { return r.json(); }).catch(function () { return null; }) : Promise.resolve(null);
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   function init() {
     document.querySelectorAll('.mapbox').forEach(function (el) {
       if (!window.L) { el.classList.add('nojs'); return; }
@@ -16,9 +17,9 @@
         var layer = L.geoJSON(l.gj, {
           style: function () { return { color: l.color, weight: 2.5, dashArray: l.dash, opacity: .9 }; },
           pointToLayer: function (f, ll) { return L.circleMarker(ll, { radius: 6, color: '#fff', fillColor: l.color, fillOpacity: 1, weight: 2 }); },
-          onEachFeature: function (f, lay) { var p = f.properties; lay.bindPopup('<b>' + p.name + '</b><br>' + (p.detail || '') + '<br><small>' + p.tier + ' · ' + p.source + '</small>'); }
+          onEachFeature: function (f, lay) { var p = f.properties; lay.bindPopup('<b>' + esc(p.name) + '</b><br>' + esc(p.detail) + '<br><small>' + esc(p.tier) + ' · ' + esc(p.source) + '</small>'); }
         }).addTo(map);
-        overlays['<span style="color:' + l.color + '">■</span> ' + l.name] = layer;
+        overlays['<span style="color:' + esc(l.color) + '">■</span> ' + esc(l.name)] = layer;
       });
       L.control.layers(null, overlays, { collapsed: false }).addTo(map);
     });

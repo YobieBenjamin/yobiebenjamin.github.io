@@ -13,6 +13,9 @@ const cases = [
   { name: 'loaded word', file: 'content/02-economy.md', from: '## Growth', to: '## Growth\n\nA massive change.', expect: /loaded word/ },
   { name: 'stale live fact', args: ['--today=2027-03-01'], expect: /last reviewed/ },
   { name: 'broken internal link', file: 'content/02-economy.md', from: '## Growth', to: '## Growth\n\nSee [x]({{u:/nowhere}}).', expect: /broken internal link/ },
+  { name: 'inline script in a page', file: 'content/02-economy.md', from: '## Growth', to: '## Growth\n\n<script>alert(1)</script>', expect: /inline <script>/ },
+  { name: 'javascript: link', file: 'content/02-economy.md', from: '## Growth', to: '## Growth\n\n<a href="javascript:alert(1)">x</a>', expect: /javascript: link/ },
+  { name: 'non-http news link', file: 'data/news.json', from: '"url": "https://', to: '"url": "javascript:', expect: /non-http link/ },
   { name: 'changed fact without correction', publishFirst: true, file: 'data/facts.yaml', from: 'v: "4.4%"', to: 'v: "4.5%"', expect: /without an entry/ },
 ];
 let failed = 0;

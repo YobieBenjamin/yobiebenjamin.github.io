@@ -19,7 +19,8 @@ export function parseRSS(xml, fallbackOutlet) {
     if (title.endsWith(' - ' + outlet)) title = title.slice(0, -(' - ' + outlet).length);
     const pub = new Date(tag(it, 'pubDate') || tag(it, 'dc:date') || Date.now());
     return { title, outlet, published: isNaN(pub) ? new Date().toISOString() : pub.toISOString(), url: tag(it, 'link'), summary: tag(it, 'description').slice(0, 400) };
-  }).filter(i => i.title && /^https?:\/\//.test(i.url));
+  }).map(i => ({ ...i, title: i.title.replace(/[\u0000-\u001f\u007f]/g, ' ').slice(0, 300), outlet: i.outlet.replace(/[\u0000-\u001f\u007f]/g, ' ').slice(0, 120) }))
+    .filter(i => i.title && /^https?:\/\/[^\s"'<>]+$/i.test(i.url));
 }
 
 const excluded = new Set((cfg.exclude_outlets || []).map(o => o.toLowerCase()));

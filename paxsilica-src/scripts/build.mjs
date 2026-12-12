@@ -201,6 +201,7 @@ function special(k, ctx) {
     return `${filt}<ol class="timeline">${items}</ol>`;
   }
   if (k === 'news' || k === 'newsfull') {
+    for (const n of news.items) if (!/^https?:\/\//i.test(n.url)) fail(`news: non-http link refused: ${n.url}`);
     const list = [...news.items].sort((a, b) => b.published.localeCompare(a.published)).slice(0, k === 'news' ? 5 : 200);
     const items = list.map(n => `<li><a href="${esc(n.url)}" rel="noopener">${esc(n.title)}</a><span class="nmeta">${esc(n.outlet)} · ${fmtDate(n.published.slice(0, 10))}</span></li>`).join('');
     return `<div class="newsbox"><p class="newsnote">Headlines from other publishers, collected automatically. This site has not verified them. Fact pages change only after review. Last updated ${fmtDate(news.updated.slice(0, 10))}.</p><ul class="news">${items}</ul>${k === 'news' ? `<p><a href="${url('/news')}">All headlines →</a></p>` : `<details><summary>Sources the feed checks</summary><ul>${newsSources.sources.map(s => `<li>${esc(s.name)}</li>`).join('')}</ul></details>`}</div>`;
@@ -254,6 +255,16 @@ for (const p of pages) {
   const page = layout({ cfg, BASE, url, page: p, summary, html, toc, nav, keyHTML, hero, prev: pages[idx - 1], next: pages[idx + 1], needsMap: ctx.needsMap, needsCalc: ctx.needsCalc, fmtDate, esc });
   if (/<img\b/.test(page)) for (const m of page.matchAll(/<img[^>]*src="([^"]+)"/g)) { const reg = Object.values(images).find(im => m[1].endsWith(im.file)); if (!reg || !reg.license_confirmed) fail(`${p.slug}: image ${m[1]} lacks a confirmed licence record`); }
   for (const m of page.matchAll(/href="([^"#]+)/g)) if (m[1].startsWith('/')) builtLinks.push({ from: p.slug, to: m[1] });
+  // 13. page safety: no inline scripts, no event-handler attributes, scripts only from our own assets, no javascript: links
+  for (const m of page.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+    const src = (m[1].match(/src="([^"]+)"/) || [])[1];
+    if (!src) fail(`${p.slug}: inline <script> (blocked by CSP)`);
+    else if (!src.startsWith(BASE + '/assets/')) fail(`${p.slug}: script from outside the site: ${src}`);
+  }
+  if (/\son[a-z]+\s*=\s*["']/i.test(page.replace(/<svg[\s\S]*?<\/svg>/gi, ''))) fail(`${p.slug}: inline event handler attribute`);
+  if (/href\s*=\s*["']\s*javascript:/i.test(page)) fail(`${p.slug}: javascript: link`);
+  if (/<(iframe|object|embed)\b/i.test(page)) fail(`${p.slug}: embedded frame or object`);
+  if (!page.includes('http-equiv="Content-Security-Policy"')) fail(`${p.slug}: missing Content-Security-Policy`);
   const dir = path.join(OUT, p.slug === '/' ? '' : p.slug);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), page);

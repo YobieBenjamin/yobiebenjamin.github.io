@@ -1,0 +1,43 @@
+# Pax Silica and the Philippines: rebuilds /paxsilica from /paxsilica-src.
+# Runs every two hours to collect headlines, and on any change to the source.
+name: paxsilica
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  push:
+    branches: [main]
+    paths: ["paxsilica-src/**", ".github/workflows/paxsilica.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: { group: paxsilica, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: paxsilica-src } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Fetch headlines (failure-safe)
+        run: node scripts/fetch-news.mjs
+      - name: Open a review issue for headlines that may change a live fact
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          if [ -s data/news-review.json ] && [ "$(jq length data/news-review.json)" -gt 0 ]; then
+            jq -r '.[] | "- [\(.title)](\(.url)) — \(.outlet), \(.published[0:10])"' data/news-review.json > /tmp/body.md
+            gh issue create --title "Pax Silica news review: possible change to a live fact ($(date -u +%F))" --body-file /tmp/body.md || true
+          fi
+          rm -f data/news-review.json
+      - name: Build and validate (stops on any problem)
+        run: node scripts/build.mjs --publish
+      - name: Publish to /paxsilica and commit
+        working-directory: .
+        run: |
+          rsync -a --delete paxsilica-src/dist/ paxsilica/
+          git config user.name "Yobie Benjamin"
+          git config user.email "35911704+YobieBenjamin@users.noreply.github.com"
+          git add paxsilica paxsilica-src/data/news.json paxsilica-src/data/.published-facts.json
+          git diff --cached --quiet || (git commit -m "paxsilica: rebuild site and update headlines" && git push)

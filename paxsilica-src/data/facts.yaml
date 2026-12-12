@@ -483,3 +483,45 @@ pw2.gas_vs_lng: {v: "₱4.80 per kWh from Malampaya gas vs ₱10.30 from importe
 pw2.lng_cap: {v: "about 8.26 million tonnes a year across two terminals", t: M, d: 2026-01-01, s: [ita_lng]}
 pw2.lng_use: {v: "about 60% of regasification capacity in use", t: E, d: 2025-10-29, s: [reuters_lng60]}
 pw2.dc_load_doe: {v: "about 120 MW today, rising to about 500 MW", t: E, d: 2025-10-03, s: [pp_doe_dc], n: "DOE estimate of data center demand."}
+
+# ---------------- DATA CENTERS: MARKET ANALYSIS (added 12 Dec 2026) ----------------
+dc2.size_bmi: {v: "about 140 MW installed", t: E, d: 2026-09-28, s: [technode_bmi]}
+dc2.size_dcph_live: {v: "about 150 MW", t: E, d: 2026-02-26, s: [star_dcph], n: "Operators' association figure for current capacity, which it says is 'more than enough to serve current demand'."}
+dc2.size_dcap: {v: "about 320 MW, about a third of it in use", t: E, d: 2025-12-31, s: [gtai_dc], n: "Data Center Association of the Philippines, 2025."}
+dc2.size_dcph_it: {v: "473 MW of IT power capacity", t: E, d: 2026-02-25, s: [mb_dict_18gw, star_dcph], n: "Aggregate capacity of the operators' association members; the same group calls 473 MW its 2028 figure in another release."}
+dc2.size_mordor: {v: "632.8 MW (2025)", t: E, d: 2026-03-25, s: [wmedia_mordor], n: "Market-research estimate; method not published."}
+dc2.size_ai: {v: "about 50 MW of AI-oriented capacity", t: M, d: 2026-09-08, s: [inq_paiim], n: "Masterplan baseline; essentially one facility, PLDT's VITRO Santa Rosa."}
+dc2.pipe_bmi: {v: "43 MW under construction and 221 MW planned", t: E, d: 2026-09-28, s: [technode_bmi]}
+dc2.fc_mordor: {v: "852.8 MW by 2030", t: E, d: 2026-03-25, s: [wmedia_mordor]}
+dc2.fc_paiim: {v: "about 400 MW of AI capacity by 2030 and 1.5 GW by 2033", t: P, d: 2026-09-08, s: [inq_paiim, star_my_paiim]}
+dc2.fc_tz: {v: "under 1 GW by 2035 (another estimate: 1.3 GW load by 2030)", t: E, d: 2026-06-01, s: [eco_tz]}
+dc2.fc_dict18: {v: "18 GW over the next decade", t: P, d: 2026-02-25, s: [mb_dict_18gw], n: "DICT Secretary's stated ambition; no published basis."}
+dc2.fc_dict28: {v: "1,500 MW by 2028", t: P, d: 2025-12-31, s: [gtai_dc]}
+dc2.growth: {v: "about 70% a year", t: E, d: 2026-08-06, s: [mb_pe2_70], n: "Growth rate of data center power use cited by the Philippine Energy Efficiency Alliance."}
+dc2.paiim_cost: {v: "$34.4 billion, of which $14.6 billion for AI compute and data centers", t: P, d: 2026-09-08, s: [inq_paiim]}
+dc2.paiim_split: {v: "$21 billion private and $13.5 billion public", t: P, d: 2026-09-08, s: [inq_paiim]}
+dc2.paiim_new: {v: "$16.3 billion", t: P, d: 2026-09-10, s: [inq_paiim_new], n: "Portion DICT says is new; $18.2 billion is already covered by existing connectivity and energy initiatives."}
+dc2.paiim_jobs: {v: "175,000 jobs from AI infrastructure projects by 2033", t: P, d: 2026-09-10, s: [star_my_paiim], n: "Masterplan projection, separate from its 500,000 'AI-related' jobs."}
+dc2.jobs_implied: {v: "about 117 jobs per MW", t: X, d: 2026-09-10, s: [star_my_paiim], x: 116.7, calc: "175000/1500", n: "Masterplan infrastructure jobs divided by its 1.5 GW target. The masterplan's category may include construction and work outside data centers."}
+dc2.jobs_ratio: {v: "about 80–105 times", t: X, d: 2026-12-12, s: [star_my_paiim, fww_jobs], x: 77.8, calc: "F('dc2.jobs_implied')/1.5", n: "Implied jobs per MW against Virginia's measured 1.1–1.5 permanent jobs per MW."}
+dc2.hyperscalers: {v: "two US hyperscalers each weighing about 200 MW over five years", t: E, d: 2026-09-09, s: [tr_hyperscalers], n: "DICT Secretary; he cautioned these are capacity being considered, not approved or committed."}
+dc2.aws: {v: "proposed $5 billion investment, including a possible AWS Region", t: P, d: 2026-07-08, s: [newsbytes_aws]}
+dc2.damac: {v: "up to 250 MW", t: P, d: 2026-02-25, s: [mb_dict_18gw], n: "DAMAC Digital's planned facility."}
+dc2.stt: {v: "32 MW energized at Fairview, toward 128 MW nationally", t: M, d: 2026-10-01, s: [insider_stt]}
+dc2.pldt_next: {v: "at least 100 MW in Southern Luzon, chosen for its energy capacity", t: P, d: 2026-08-17, s: [mb_pldt_100mw]}
+dc2.zone_dict: {v: "300–400 MW of data centers", t: P, d: 2026-07-30, s: [mb_dict_zone400], n: "DICT Secretary's projection for the Pax Silica hub."}
+dc2.johor_live: {v: "1,110 MW live", t: E, d: 2026-10-20, s: [capacity_johor], x: 1110}
+dc2.johor_pipe: {v: "8,542 MW pipeline, 0.7% colocation vacancy", t: E, d: 2026-10-20, s: [capacity_johor]}
+dc2.my_live: {v: "925.6 MW live, 2.0 GW under construction, 3.1 GW planned", t: E, d: 2026-10-09, s: [bt_bmi_my], n: "BMI's whole-Malaysia figure is lower than another source's Johor-only figure; methods differ."}
+dc2.my_reject: {v: "about 30% of proposed projects rejected; new non-AI facilities restricted since February 2026", t: E, d: 2026-10-23, s: [bt_bmi_my, bt_bmi_johor]}
+dc2.my_2030: {v: "8.39 GW", t: P, d: 2026-10-20, s: [capacity_johor], n: "Projected data center peak demand in Peninsular Malaysia by 2030, per its energy ministry."}
+dc2.peers_2025: {v: "Indonesia 514 MW, Malaysia 640 MW, Singapore 1,400 MW", t: E, d: 2025-05-01, s: [inq_ph_vs_peers], n: "Same-source comparison, 2025, when the Philippines was put at 182 MW."}
+dc2.ph_2025: {v: "182 MW", t: E, d: 2025-05-01, s: [inq_ph_vs_peers], x: 182}
+dc2.peer_ratio: {v: "about 6 times", t: X, d: 2026-10-20, s: [capacity_johor, inq_ph_vs_peers], x: 6.1, calc: "F('dc2.johor_live')/F('dc2.ph_2025')", n: "Johor's live capacity alone against the whole Philippines (different sources and years; order of magnitude only)."}
+dc2.capex_tnw: {v: "$7–11 million per MW", t: E, d: 2026-06-01, s: [tnw_capex], n: "Southeast Asian construction cost range."}
+dc2.createmore: {v: "100% additional deduction on power costs, and a 20% corporate tax rate under the enhanced-deductions regime", t: M, d: 2024-11-28, s: [chambers_createmore, pwc_createmore], n: "CREATE MORE Act (RA 12066)."}
+dc2.wc_drag: {v: "high electricity costs, grid reliability, low renewable uptake and an inadequate incentive regime", t: E, d: 2026-02-01, s: [whitecase_drag], n: "White & Case's account of why development has been slower than in peer markets."}
+dc2.mid_scale: {v: "mid-scale, flexible deployments rather than Singapore-scale hyperscale", t: E, d: 2025-06-01, s: [aseanbriefing_mid]}
+dc2.ph_gen24: {v: "about 127 TWh", t: X, d: 2024-12-31, s: [rigzone_coal24, doe_situationer], x: 127, calc: "79.4/0.625", n: "2024 coal generation (about 79.4 TWh) divided by coal's 62.5% share."}
+dc2.gw15_twh: {v: "about 17 TWh a year", t: X, d: 2026-12-12, s: [benchmarks_file], x: 17.08, calc: "1500*1.3*8760/1e6", n: "1.5 GW of IT load at PUE 1.3 for a full year."}
+dc2.gw15_share: {v: "about 13%", t: X, d: 2026-12-12, s: [benchmarks_file, rigzone_coal24], x: 13.4, calc: "F('dc2.gw15_twh')/F('dc2.ph_gen24')*100", n: "Masterplan target's annual energy against 2024 national generation."}

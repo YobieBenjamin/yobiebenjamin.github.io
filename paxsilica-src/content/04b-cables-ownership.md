@@ -6,7 +6,7 @@ group: Infrastructure
 order: 30.5
 card: "System by system: the owners, the Philippine partner, what it paid, and who owns the landing station."
 asof: 2026-12-12
-summary: "Most international capacity reaching the Philippines is financed by consortia in which US hyperscalers hold the largest shares. Philippine telecom companies buy into these systems, mainly by paying for fibre pairs and building the landing stations, and the government has built two landing stations itself. A 2025 law now lets foreign companies own landing stations directly."
+summary: "Several of the largest international systems reaching the Philippines are financed by consortia led by US hyperscalers. Philippine telecom companies buy into these systems, mainly by paying for fibre pairs and building the landing stations, and the government has built two landing stations itself. A 2025 law now lets foreign companies own landing stations directly."
 key:
   - {f: cab2.pldt_jupiter, l: "PLDT's Jupiter stake"}
   - {f: cab2.converge_bifrost, l: "Converge's Bifrost stake"}
@@ -20,7 +20,7 @@ A submarine cable has three layers of ownership, and they are often held by diff
 
 - **The wet segment**, the cable on the seabed, is owned by a consortium or by one company. Owners split the cost and receive fibre pairs in proportion.
 - **The branch**, the spur off the trunk to a Philippine beach, may belong to a different owner from the trunk.
-- **The landing station**, the building where the cable meets the land network, is owned by a "landing party". Until 2025 this had to be a Philippine company with a congressional franchise.
+- **The landing station**, the building where the cable meets the land network, is owned by a "landing party". Before the 2022 Public Service Act amendments and the 2025 Konektadong Pinoy Act, landing parties were Philippine carriers holding congressional franchises, or the state itself (BCDA). The landing party may also own the stretch of cable in Philippine territorial waters, as Globe does for TPU.
 
 A Philippine company can also hold capacity without owning anything, by buying a long-term right to use a fibre pair (an "IRU"). So the question "who owns the cable" usually has several answers.
 
@@ -48,7 +48,7 @@ The full Bifrost system cost is estimated at {{f:cab2.bifrost_cost}}. Most owner
 - Government (BCDA): {{f:cab2.stations_bcda}}.
 - {{f:cab2.etpi}} is a further landing party.
 
-The landing station is where a country exercises control: it is the point where a regulator can license, inspect or cut a connection. Three private telecom groups hold almost all of them.
+The landing station is where a country exercises control: it is the point where a regulator can license, inspect or cut a connection. Three private telecom groups hold most of them; the state (BCDA) holds two, and InfiniVAN is adding open stations.
 
 ## What the government paid for
 
@@ -58,7 +58,7 @@ The government also owns a domestic backbone. Its first phase covers {{f:cab2.nf
 
 ## The 2025 law
 
-{{f:cab2.kpa}}. Under it, {{f:cab2.kpa_landing}}. This ends the rule that a foreign hyperscaler needed a Philippine partner, such as PLDT, Globe, Converge or BCDA, to land a cable. The regulator says {{f:cab2.pipeline}}.
+{{f:cab2.kpa}}. Under it, {{f:cab2.kpa_landing}}. This removes the legal need for a Philippine partner, though hyperscalers still mostly use one in practice. A PLDT presentation at the PTS26 conference put the pipeline at {{f:cab2.pipeline}}.
 
 {{box:steelman}}
 Supporters of the old franchise rule argued that requiring a Philippine landing party kept a domestic company accountable for every gateway and gave local carriers a share of the value. Supporters of the new law argue that the franchise rule limited competition to three incumbents and slowed new landings. Both are arguments about outcomes that will take years to observe.

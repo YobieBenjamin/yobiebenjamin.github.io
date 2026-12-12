@@ -5,7 +5,7 @@ slug: /server-assembly
 group: Industry
 order: 51
 asof: 2026-12-11
-summary: "Server assembly plants are quick to build, use little power and water, employ several hundred people each, and earn thin margins because GPU costs pass through. They are easy to relocate."
+summary: "Server assembly plants are quick to build, use little power and water, employ several hundred people each, and earn thin margins because GPU costs pass through."
 key:
   - {f: sv.build, l: "Time to build"}
   - {f: sv.jobs, l: "Jobs per plant"}
@@ -19,12 +19,12 @@ key:
 | --- | --- |
 | Time to build | {{f:sv.build}} |
 | Power | {{f:sv.mw}} |
-| Water | {{f:sv.water}}, mostly sanitary |
+| Water | {{f:sv.water}} |
 | Jobs per plant | {{f:sv.jobs}} |
 
 ## Margins
 
-Foxconn's gross margin was {{f:pk.m_foxconn}}; Quanta's {{f:pk.m_quanta}}, down {{f:pk.quanta_drop}} as GPU costs passed through. Server assembly is almost wholly import-dependent and easy to move.
+Foxconn's gross margin was {{f:pk.m_foxconn}}; Quanta's {{f:pk.m_quanta}}.
 
 ## The Philippine link
 

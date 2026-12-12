@@ -1,12 +1,13 @@
 metric,Philippines,Vietnam,Malaysia,Indonesia,Singapore,Thailand,Japan,South Korea,sources
-Pax Silica signatory,Yes (17 Apr 2026),No (Jul 2026),No (Jul 2026),No (Jul 2026),Yes (founding),No (Jul 2026),Yes (founding),Yes (founding),pna_ph_joins;inq_founding7;asiasoc_hedges
+Pax Silica signatory,Yes (17 Apr 2026),No (Jul 2026),No (Jul 2026),No (Jul 2026),Yes (founding),No (Jul 2026),Yes (founding),Yes (founding),pna_ph_joins;industry_gov_decl;asiasoc_hedges
 Data-center electricity 2024 (TWh),1.1,0.7,8.5,6.7,5.0,2.4,NO DATA,NO DATA,ember_asean
 Data-center electricity 2030 projection (TWh),20,1.2,68,26,8.4,6.0,NO DATA,NO DATA,ember_asean
-Operational data-center capacity (MW),about 180-250 live (disputed),NO DATA,507,307,1000,111,NO DATA,NO DATA,ember_asean;baxtel_ph;mb_dict_200
+Operational data-center capacity (MW),about 180-205 live (disputed),NO DATA,507,307,1000,111,NO DATA,NO DATA,ember_asean;baxtel_ph;mb_dict_200
 Residential price Jun 2026 (PHP/kWh),14.48,5.17,3.34,5.31,16.50,7.41,13.47,NO DATA,techpatrl_prices
-Large-load price (USD/kWh),0.110-0.121,0.094,0.140,0.077,0.238,0.128,NO DATA,NO DATA,meralco_wp
-Build cost (USD/W),NO DATA,NO DATA,NO DATA,NO DATA,14.5,NO DATA,15.2 (Tokyo),NO DATA,tt_cost
-Share of global chip assembly/test/packaging,about 10%,NO DATA,about 13%,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,oecd_atp;crn_intel_my
+Large-load price (USD/kWh; with tax),0.122-0.134,0.094,0.140,0.077,0.238,0.128,NO DATA,NO DATA,meralco_wp
+Build cost 2026-27 (USD/W),NO DATA,8.32 (Ho Chi Minh City),NO DATA,NO DATA,15.39,NO DATA,18.28 (Tokyo),NO DATA,tt_2026
+Share of global chip assembly/test/packaging,NO DATA,NO DATA,about 13%,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,crn_intel_my
+Share of global finished-semiconductor exports (2021),2.82%,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,oecd_atp
 Jobs in ILO highest GenAI-exposure band,3.6%,under 2%,NO DATA,3-4%,NO DATA,3-4%,NO DATA,NO DATA,ilo_ph_brief;ilo_asean_blog
-Data-center approvals policy,No moratorium,NO DATA,AI-only approval freeze,NO DATA,Selective release,NO DATA,NO DATA,NO DATA,techwire_my;dia_sea
+Data-center approvals policy,NO DATA,NO DATA,Freeze on new non-AI data centres (announced Feb 2026),NO DATA,Selective release,NO DATA,NO DATA,NO DATA,gulftimes_my;malaymail_my;dia_sea
 WorldRiskIndex rank,1st of 193,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,NO DATA,wri_bw

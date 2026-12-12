@@ -15,7 +15,7 @@ key:
 
 ## Scale
 
-A campus of 1 GW of IT load is training scale, in the range of US Stargate sites ({{f:dc.gw_range}}) and Microsoft's Fairwater Atlanta ({{f:dc.fw_mw}}, growing to {{f:dc.fw_ultimate}}). Inference campuses are {{f:dc.inference_mw}}. Every figure below is derived from benchmarks shown elsewhere on this site, and no specific project is described.
+A campus of 1 GW of IT load is training scale, comparable to Microsoft's Fairwater Atlanta ({{f:dc.fw_mw}}, growing to {{f:dc.fw_ultimate}}). Inference campuses are {{f:dc.inference_mw}}. Every figure below is derived from benchmarks shown elsewhere on this site, and no specific project is described.
 
 | Measure | 1 GW of IT load |
 | --- | --- |
@@ -26,16 +26,16 @@ A campus of 1 GW of IT load is training scale, in the range of US Stargate sites
 | Building and infrastructure cost | {{f:gw.capex}} at {{f:dc.capex_w}} |
 | Land | {{f:gw.land}} |
 | On-site water, closed-loop cooling | {{f:gw.onsite}} |
-| Water at the power plants | {{f:gw.offsite_coal}} on the coal-heavy grid; {{f:gw.offsite_geo}} on flash geothermal |
+| Water at the power plants | {{f:gw.offsite_coal}}; {{f:gw.offsite_geo}} on flash geothermal |
 | Permanent jobs | {{f:gw.jobs}} |
-| Construction workforce | Fairwater Atlanta: {{f:dc.fw_construction}} at peak, for {{f:dc.constr_months}} |
+| Construction workforce | Fairwater Atlanta: {{f:dc.fw_construction}} at peak |
 | Grid connection | Dedicated high-voltage supply; Clark today has {{f:dc.clark_mva}} |
 
 {{chart:gw_water}}
 
 ## In plain terms
 
-One such campus would use roughly a twelfth of the electricity the whole country generates, would need its own high-voltage connection and firm generation, and would employ about as many permanent staff as a large hospital.
+One such campus would use roughly a twelfth of the electricity the whole country generates and would need its own high-voltage connection and firm generation.
 
 {{calc:footprint}}
 

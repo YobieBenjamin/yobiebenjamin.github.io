@@ -1,12 +1,12 @@
 gdp_vs_jobs:
-  title: "Share of GDP vs share of jobs, by sector (2025)"
-  note: "GDP share at current prices (BSP); jobs share December 2025 (PSA Labor Force Survey)."
+  title: "Share of GDP (2023) vs share of jobs (December 2025), by sector"
+  note: "GDP share at current prices, 2023 (BSP); jobs share December 2025 (PSA Labor Force Survey). BSP has published no 2025 share."
   series:
-    - {label: Agriculture, group: "Share of GDP", f: econ.sh.agri25}
+    - {label: Agriculture, group: "Share of GDP", f: econ.sh.agri23}
     - {label: Agriculture, group: "Share of jobs", f: econ.jobs.agri}
-    - {label: Industry, group: "Share of GDP", f: econ.sh.ind25}
+    - {label: Industry, group: "Share of GDP", f: econ.sh.ind23}
     - {label: Industry, group: "Share of jobs", f: econ.jobs.ind}
-    - {label: Services, group: "Share of GDP", f: econ.sh.svc25}
+    - {label: Services, group: "Share of GDP", f: econ.sh.svc23}
     - {label: Services, group: "Share of jobs", f: econ.jobs.svc}
 pillars:
   title: "The three dollar pillars, 2025 (US$ billion)"
@@ -15,7 +15,7 @@ pillars:
     - {label: IT-BPM export revenue, f: econ.itbpm_rev}
     - {label: OFW personal remittances, f: econ.remit_personal}
 services_split:
-  title: "Largest service and industry sub-sectors, share of GDP (2023)"
+  title: "Service and industry sub-sectors, share of GDP (2023)"
   series:
     - {label: Wholesale and retail trade, f: econ.sh.trade23}
     - {label: Manufacturing, f: econ.sh.mfg23}
@@ -51,8 +51,8 @@ wue:
   series:
     - {label: Legacy evaporative tower, f: dc.wue_evap}
     - {label: Microsoft fleet FY2024, f: dc.wue_ms}
-    - {label: Meta new facilities, f: dc.wue_meta}
-    - {label: AWS fleet 2025, f: dc.wue_aws}
+    - {label: Meta buildings completed in 2021, f: dc.wue_meta}
+    - {label: AWS fleet (latest reported), f: dc.wue_aws}
     - {label: Fairwater Atlanta (derived), f: dc.fw_wue}
 us_water:
   title: "US data centers, water in 2023 (billion litres)"
@@ -62,15 +62,15 @@ us_water:
 gw_water:
   title: "1 GW campus: water per day (million litres)"
   series:
-    - {label: Power plants, coal-heavy grid, f: gw.offsite_coal}
+    - {label: "Power plants, US average grid factor", f: gw.offsite_coal}
     - {label: On site, AWS-level cooling, f: gw.onsite}
     - {label: Power plants, flash geothermal, f: gw.offsite_geo}
 margins:
-  title: "Gross margin by step of the chain (2025)"
+  title: "Gross margin, FY2025 (Quanta: Q1 2026)"
   series:
     - {label: ASE assembly and test, f: pk.m_ase}
     - {label: Amkor, f: pk.m_amkor}
-    - {label: EMS industry, f: pk.m_ems}
+    - {label: ASE EMS segment (USI), f: pk.m_ems}
     - {label: Foxconn, f: pk.m_foxconn}
     - {label: Quanta, f: pk.m_quanta}
 genmix:
@@ -136,7 +136,7 @@ cmp_ll:
     - {label: Indonesia, f: cmp.ll.id}
 wesm_2026:
   title: "Spot price by month, 2026 (system-wide average, ₱ per kWh)"
-  note: "IEMOP. April was settled under administered prices."
+  note: "IEMOP. Modified administered prices applied in April; June as revised by IEMOP."
   series:
     - {label: Jan, f: pw2.wesm_jan}
     - {label: Feb, f: pw2.wesm_feb}

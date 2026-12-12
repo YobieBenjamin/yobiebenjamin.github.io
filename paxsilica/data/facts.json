@@ -6,27 +6,30 @@
    "d": "2026-12-11",
    "s": [
     "verafiles_nosign",
-    "pna_yearend"
+    "pna_yearend",
+    "context_nomove"
    ],
    "live": true,
-   "n": "Not signed at the 49th ASEAN Summit or during the US President's November 2026 visit. Palace target: before end-2026."
+   "n": "Not signed at the 49th ASEAN Summit (15–17 Nov) or at the 17 Nov Marcos–Trump bilateral; on 7 Dec BCDA said no specific agreement had been discussed. Palace target: before end-2026."
   },
   "status.signatories": {
-   "v": "26 claimed / 25 listed",
+   "v": "24 (State, June 2026) to 26 (ITIF, November 2026)",
    "t": "D",
-   "d": "2026-11-06",
+   "d": "2026-11-16",
    "s": [
-    "supp_2026_11"
+    "mirage_ps",
+    "itif_timeline"
    ],
    "live": true,
+   "reviewed": "2026-12-12",
    "pos": [
     {
-     "who": "US State Department (claim)",
-     "v": "26 signatories after Paraguay, 23 Oct 2026"
+     "who": "US State Department, 26 Jun 2026 (reprinted by Mirage News)",
+     "v": "24 signatories"
     },
     {
-     "who": "US State Department signatory page (list)",
-     "v": "25 names listed, no total given"
+     "who": "ITIF timeline, 16 Nov 2026",
+     "v": "26 signatories"
     }
    ]
   },
@@ -35,7 +38,7 @@
    "t": "M",
    "d": "2026-12-11",
    "s": [
-    "master_index",
+    "context_nomove",
     "star_noannounce"
    ],
    "live": true,
@@ -56,7 +59,8 @@
    "d": "2026-04-17",
    "s": [
     "pna_ph_joins",
-    "star_ph_13th"
+    "star_ph_13th",
+    "inq_founding7"
    ]
   },
   "status.ph_order": {
@@ -74,7 +78,7 @@
    "s": [
     "mb_bcda_nohyper"
    ],
-   "n": "BCDA President Joshua Bingcang."
+   "n": "BCDA President Joshua Bingcang. DICT estimated the hub could host at least 400 MW of data centers; Manila Bulletin noted the conflict."
   },
   "status.palace_target": {
    "v": "before the end of 2026",
@@ -90,7 +94,7 @@
    "t": "M",
    "d": "2025-12-11",
    "s": [
-    "master_index"
+    "govinfo_s4570"
    ]
   },
   "ps.declaration": {
@@ -98,7 +102,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
-    "master_index"
+    "industry_gov_decl"
    ]
   },
   "ps.founding": {
@@ -106,6 +110,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
+    "industry_gov_decl",
     "inq_founding7"
    ]
   },
@@ -114,6 +119,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
+    "industry_gov_decl",
     "inq_founding7"
    ]
   },
@@ -122,60 +128,45 @@
    "t": "M",
    "d": "2026-06-26",
    "s": [
-    "state_ps_outcomes"
+    "state_ps_outcomes",
+    "bhfs_summit2"
    ]
   },
   "ps.principal": {
-   "v": "Jacob Helberg, Under Secretary of State for Economic Growth, Energy and the Environment",
+   "v": "Jacob Helberg, Under Secretary of State for Economic Affairs",
    "t": "M",
    "d": "2026-11-06",
    "s": [
-    "master_index"
+    "mirage_ps",
+    "bhfs_summit2"
    ]
   },
-  "ps.tenure": {
-   "v": "January 2029",
-   "t": "M",
-   "d": "2026-11-06",
-   "s": [
-    "master_index"
-   ],
-   "n": "End of the current presidential term."
-  },
-  "ps.nosecretariat": {
-   "v": "\"No secretariat, no new bureaucracy\"",
-   "t": "M",
-   "d": "2026-09-03",
-   "s": [
-    "supp_2026_11"
-   ],
-   "n": "Helberg, on the record, 3 September 2026."
-  },
   "ps.panama_nofo": {
-   "v": "$50M",
+   "v": "up to $50M (award ceiling)",
    "t": "M",
    "d": "2026-08-20",
    "s": [
-    "master_index"
+    "grants_dfop"
    ],
-   "n": "Pax Silica AI Assistance Project notice of funding (Panama ports credentialing pilot); closed 20 Aug 2026; award unannounced as of 6 Nov 2026."
+   "n": "Pax Silica AI Assistance Project, grant opportunity DFOP0019193 (reported as a Panama ports credentialing pilot); closed 20 Aug 2026; no award shown."
   },
   "ps.s4570": {
    "v": "Calendar No. 510",
    "t": "M",
    "d": "2026-11-06",
    "s": [
-    "master_index"
+    "govinfo_s4570"
    ],
-   "n": "Enabling bill S.4570: permissive 'may' language, no appropriation."
+   "n": "S.4570, the U.S. Technology Procurement and Access to Trusted Hardware Act; reported 27 Jul 2026; its program 'may support Pax Silica'. Not enacted."
   },
   "ps.zone_ha": {
    "v": "1,619–1,620 hectares (4,000 acres)",
    "t": "M",
-   "d": "2026-07-15",
+   "d": "2026-04-17",
    "s": [
     "state_ph_zone",
-    "mb_ngcp_capas"
+    "pna_yearend",
+    "rfa_aeta"
    ]
   },
   "ps.nccity_ha": {
@@ -183,63 +174,95 @@
    "t": "M",
    "d": "2026-08-15",
    "s": [
-    "siting_file"
+    "grist_ncc"
    ]
   },
   "ps.lease": {
-   "v": "99 years",
+   "v": "up to 99 years (under consideration)",
    "t": "M",
-   "d": "2026-07-24",
+   "d": "2026-06-11",
    "s": [
-    "philstar_99yr"
+    "tnw_99yr",
+    "lawphil_12252"
    ],
-   "n": "Under RA 12252 (amended Investors' Lease Act, Sept 2025)."
-  },
-  "ps.grace": {
-   "v": "two-year",
-   "t": "M",
-   "d": "2026-07-25",
-   "s": [
-    "philstar_30firms"
-   ],
-   "n": "Grace period on lease payments proposed by BCDA."
+   "n": "BCDA's then-president told Bloomberg that Manila was weighing a lease to the United States of up to 99 years. RA 12252 (3 Sep 2025) allows leases of private land of up to 99 years."
   },
   "ps.jobs_claim": {
-   "v": "190,000",
-   "t": "P",
-   "d": "2026-07-24",
+   "v": "130,000–190,000 direct (BCDA)",
+   "t": "D",
+   "d": "2026-07-23",
    "s": [
     "philstar_30firms",
-    "pna_ph_joins"
+    "sunstar_bcda_water",
+    "inq_site_3to5"
    ],
-   "n": "BCDA projection; no feasibility study published."
+   "n": "BCDA projections; no feasibility study published.",
+   "pos": [
+    {
+     "who": "BCDA (Bingcang), 23 Jul 2026",
+     "v": "130,000–190,000 direct jobs, plus 500,000–800,000 indirect or induced"
+    },
+    {
+     "who": "BCDA press release, 26 Jul 2026",
+     "v": "more than 130,000 jobs"
+    },
+    {
+     "who": "Bingcang, via Inquirer, 8 Aug 2026",
+     "v": "nearly 200,000 jobs"
+    }
+   ]
   },
   "ps.income_claim": {
-   "v": "₱180 billion",
+   "v": "up to ₱180 billion a year (revenue basis not stated)",
    "t": "P",
-   "d": "2026-04-17",
+   "d": "2026-08-08",
    "s": [
-    "pna_ph_joins"
+    "inq_site_3to5"
    ],
-   "n": "BCDA projection of government income."
+   "n": "BCDA projection, as reported."
   },
   "ps.tax_claim": {
-   "v": "₱75 billion a year",
-   "t": "P",
+   "v": "₱68–75 billion a year",
+   "t": "D",
    "d": "2026-07-24",
    "s": [
     "philstar_30firms"
    ],
-   "n": "BCDA projection of annual tax revenue."
+   "n": "BCDA projection of annual tax revenue.",
+   "pos": [
+    {
+     "who": "Philstar, 24 Jul 2026 (lead)",
+     "v": "as much as ₱75 billion a year"
+    },
+    {
+     "who": "Philstar, 24 Jul 2026 (body)",
+     "v": "₱68 billion a year"
+    }
+   ]
   },
   "ps.firms": {
-   "v": "over 30",
-   "t": "E",
-   "d": "2026-07-24",
+   "v": "about 30 (July); more than 50 (August); no firm letters of intent (December)",
+   "t": "D",
+   "d": "2026-12-07",
    "s": [
-    "philstar_30firms"
+    "philstar_30firms",
+    "inq_founding7",
+    "context_nomove"
    ],
-   "n": "BCDA count of interested companies; elsewhere BCDA has said over 50."
+   "pos": [
+    {
+     "who": "BCDA (Bingcang), 23 Jul 2026",
+     "v": "about 30 companies interested"
+    },
+    {
+     "who": "BCDA (Bingcang), via Inquirer, Aug 2026",
+     "v": "more than 50 firms"
+    },
+    {
+     "who": "BCDA (Nepomuceno), 7 Dec 2026",
+     "v": "no firm letters of intent or expressions of interest"
+    }
+   ]
   },
   "ps.foxconn": {
    "v": "Foxconn (prospective anchor locator)",
@@ -277,30 +300,30 @@
    ]
   },
   "ps.power_5gw": {
-   "v": "5 GW",
+   "v": "at least 5 GW",
    "t": "D",
    "d": "2026-06-22",
    "s": [
     "inq_bcda_power",
-    "corrections_file"
+    "gma_3gw"
    ],
    "pos": [
     {
      "who": "BCDA, 22 June 2026",
-     "v": "5 GW"
+     "v": "at least 5 GW"
     },
     {
-     "who": "BCDA sworn testimony, 14 Aug 2026",
+     "who": "BCDA (Bingcang, Palace briefing), 23 Jul 2026",
      "v": "about 3 GW"
     }
    ]
   },
   "ps.power_3gw": {
    "v": "about 3 GW",
-   "t": "D",
-   "d": "2026-08-14",
+   "t": "P",
+   "d": "2026-07-23",
    "s": [
-    "corrections_file"
+    "gma_3gw"
    ]
   },
   "ps.aeta": {
@@ -308,18 +331,10 @@
    "t": "E",
    "d": "2026-11-03",
    "s": [
-    "ga_bcda_aeta"
+    "ga_bcda_aeta",
+    "rfa_aeta"
    ],
-   "n": "BCDA President Bingcang; single-sourced."
-  },
-  "ps.farmers_da": {
-   "v": "266 farmers",
-   "t": "M",
-   "d": "2026-09-30",
-   "s": [
-    "bm_da266"
-   ],
-   "n": "Department of Agriculture completed assessment; document unpublished; meaning of 'affected' not established."
+   "n": "BCDA estimate: about 200 people in 40 households (RFA, 22 Sep 2026)."
   },
   "ps.farmers_bcda": {
    "v": "about 10 farmers",
@@ -331,19 +346,21 @@
   },
   "ps.displaced_activists": {
    "v": "about 20,000 Aeta and farmers",
-   "t": "D",
+   "t": "E",
    "d": "2026-07-22",
    "s": [
     "gma_explainer"
-   ]
+   ],
+   "n": "Kalikasan (Cathleen De Guzman), as reported."
   },
   "ps.water_claim": {
-   "v": "up to 5 million gallons a day",
-   "t": "D",
+   "v": "up to 5 million gallons a day (some large data centers, generic figure)",
+   "t": "E",
    "d": "2026-07-22",
    "s": [
     "gma_explainer"
-   ]
+   ],
+   "n": "The GMA explainer's general statement about cooling in some large data centers; not a zone estimate."
   },
   "econ.gdp_growth_2025": {
    "v": "4.4%",
@@ -411,15 +428,6 @@
    ],
    "x": 9.4
   },
-  "econ.sh.agri25": {
-   "v": "8.6%",
-   "t": "M",
-   "d": "2025-12-31",
-   "s": [
-    "bsp_gdp_shares"
-   ],
-   "x": 8.6
-  },
   "econ.sh.ind23": {
    "v": "28.2%",
    "t": "M",
@@ -428,15 +436,6 @@
     "bsp_gdp_shares"
    ],
    "x": 28.2
-  },
-  "econ.sh.ind25": {
-   "v": "27.0%",
-   "t": "M",
-   "d": "2025-12-31",
-   "s": [
-    "bsp_gdp_shares"
-   ],
-   "x": 27
   },
   "econ.sh.mfg23": {
    "v": "16.2%",
@@ -482,17 +481,6 @@
     "bsp_gdp_shares"
    ],
    "x": 62.4
-  },
-  "econ.sh.svc25": {
-   "v": "about 64.4%",
-   "t": "X",
-   "d": "2025-12-31",
-   "s": [
-    "bsp_gdp_shares"
-   ],
-   "x": 64.4,
-   "calc": "100 - F('econ.sh.agri25') - F('econ.sh.ind25')",
-   "n": "100% minus agriculture and industry shares."
   },
   "econ.sh.trade23": {
    "v": "18.3%",
@@ -584,23 +572,6 @@
    ],
    "x": 1.9
   },
-  "econ.sh.mfg25": {
-   "v": "No published 2025 share retrieved",
-   "t": "N",
-   "d": "2025-12-31",
-   "s": [
-    "bsp_gdp_shares"
-   ]
-  },
-  "econ.food_mfg": {
-   "v": "Largest manufacturing subsector by value added; figure not yet retrieved",
-   "t": "N",
-   "d": "2025-12-31",
-   "s": [
-    "bsp_gdp_shares"
-   ],
-   "n": "PSA reports food products as the largest manufacturing subsector; value to pull from PSA national accounts."
-  },
   "econ.jobs.svc": {
    "v": "62.4%",
    "t": "M",
@@ -633,6 +604,7 @@
    "t": "M",
    "d": "2025-12-31",
    "s": [
+    "seipi_dec2025",
     "seipi_bw"
    ],
    "x": 49.64
@@ -646,13 +618,14 @@
    ]
   },
   "econ.sms_share": {
-   "v": "about 73%",
+   "v": "about 73% of the industry, by SEIPI's classification",
    "t": "E",
-   "d": "2025-12-31",
+   "d": "2019-12-04",
    "s": [
-    "seipi_about"
+    "seipi_about",
+    "eetimes_asia"
    ],
-   "n": "Share of electronics output that is semiconductor manufacturing services (assembly, test, packaging)."
+   "n": "SEIPI classifies the industry as 73% semiconductor manufacturing services (assembly, test, packaging) and 27% electronics manufacturing services; it does not call this an output share. The split has been unchanged since at least 2019."
   },
   "econ.itbpm_rev": {
    "v": "over $40 billion",
@@ -688,7 +661,7 @@
    "s": [
     "philstar_genai_itbpm"
    ],
-   "n": "Share of IT-BPM workers in contact center and business process services (1.6 million of 1.82 million, 2024 basis)."
+   "n": "Share of IT-BPM workers in contact center and business process services: 1.6 million of about 1.8 million full-time employees, 2024 basis, as reported."
   },
   "econ.remit_cash": {
    "v": "$35.63 billion",
@@ -726,49 +699,44 @@
    "n": "US share of cash remittances (as reported from BSP data)."
   },
   "econ.mining_gdp": {
-   "v": "about 0.51% of GDP",
+   "v": "about 0.7% of GDP (2024, preliminary)",
    "t": "M",
    "d": "2024-12-31",
    "s": [
-    "benchmarks_file"
-   ]
+    "mgb_mis"
+   ],
+   "n": "Mines and Geosciences Bureau; excludes crude oil. 2022: 0.51%; 2023: 0.53%. BSP's broader mining and quarrying share was 1.0% in 2023."
   },
   "econ.mining_jobs": {
    "v": "291,672",
    "t": "M",
    "d": "2024-12-31",
    "s": [
-    "benchmarks_file"
+    "mgb_mis"
    ],
-   "n": "Direct mining employment (Chambers/MGB)."
+   "n": "Employment in mining and quarrying, PSA data via MGB, 2024 preliminary."
   },
   "cab.inservice": {
-   "v": "12",
+   "v": "13",
    "t": "M",
-   "d": "2026-11-24",
+   "d": "2026-06-02",
    "s": [
-    "cable_register"
+    "cable_register",
+    "devtel_seah2x_rfs"
    ],
-   "n": "International systems in service; SEA-ME-WE 3 retired 2 Dec 2024."
-  },
-  "cab.us_n": {
-   "v": "8 systems",
-   "t": "M",
-   "d": "2026-11-24",
-   "s": [
-    "cable_register"
-   ],
-   "x": 8
+   "n": "International systems in service, including SEA-H2X (declared ready for service 2 June 2026). SEA-ME-WE 3 retired in December 2024. Geopolitical Monitor (May 2026) counted 11."
   },
   "cab.us_tbps": {
    "v": "1,533 Tbps",
    "t": "M",
    "d": "2026-11-24",
    "s": [
-    "cable_register"
+    "cable_register",
+    "subnet_bifrost",
+    "mb_converge_activate"
    ],
    "x": 1533,
-   "n": "Sum of whole-system design capacity, active and planned systems with a US hyperscaler owner."
+   "n": "Sum of whole-system design capacity of the systems identified with a US hyperscaler owner, active and planned: SJC 28, PLCN 144, Jupiter 60, Bifrost 260, Apricot 211, TPU 260, Candle 570. Meta gives Apricot as 290 Tbps, which would make the total 1,612."
   },
   "cab.cn_n": {
    "v": "5 systems",
@@ -780,14 +748,15 @@
    "x": 5
   },
   "cab.cn_tbps": {
-   "v": "689 Tbps",
+   "v": "about 729 Tbps",
    "t": "M",
-   "d": "2026-11-24",
+   "d": "2026-06-02",
    "s": [
-    "cable_register"
+    "cable_register",
+    "devtel_seah2x_rfs"
    ],
-   "x": 689,
-   "n": "Sum of whole-system design capacity, active and planned systems with a PRC state-carrier owner. SJC counts in both groups."
+   "x": 729,
+   "n": "Sum of whole-system design capacity, active and planned systems with a PRC state-carrier owner (APCN-2, SJC, ADC, SEA-H2X, ALC). SEA-H2X counted at over 200 Tbps (HMN Tech, June 2026); at its earlier 160 Tbps figure the total was 689. SJC counts in both groups."
   },
   "cab.dito": {
    "v": "40%",
@@ -799,13 +768,23 @@
    "n": "China Telecom's stake in DITO, the ALC landing party."
   },
   "cab.transpac_us": {
-   "v": "eight",
-   "t": "M",
+   "v": "eight (reported) vs five identifiable",
+   "t": "D",
    "d": "2025-12-31",
    "s": [
     "tribune_8transpac"
    ],
-   "n": "Trans-Pacific cables connecting the Philippines to the United States by 2025, as reported."
+   "n": "As reported; the systems this site can identify number fewer.",
+   "pos": [
+    {
+     "who": "Daily Tribune, May 2026",
+     "v": "eight trans-Pacific cables connecting the Philippines to the US by 2025"
+    },
+    {
+     "who": "Systems identifiable in public records",
+     "v": "five in service by 2025: AAG, SEA-US, PLCN, Jupiter, Bifrost"
+    }
+   ]
   },
   "cab.landings_reported": {
    "v": "14",
@@ -823,7 +802,7 @@
    "s": [
     "inq_thus"
    ],
-   "n": "Proposed Thailand-US Submarine Cable System via Manila; USTDA-funded feasibility study."
+   "n": "Proposed Thailand–US Submarine Cable System, whose route could pass through the Philippines; USTDA-funded feasibility study."
   },
   "cab.candle": {
    "v": "570 Tbps",
@@ -859,7 +838,8 @@
    "s": [
     "cable_register"
    ],
-   "x": 211
+   "x": 211,
+   "n": "PLDT figure (more than 211 Tbps); Meta gives 290 Tbps."
   },
   "cab.plcn": {
    "v": "144 Tbps",
@@ -880,9 +860,9 @@
    "n": "Vietnam's plan; US urged it to avoid HMN Tech."
   },
   "dc.live_mw": {
-   "v": "about 180–250 MW live IT load",
+   "v": "about 180–205 MW live IT load",
    "t": "D",
-   "d": "2026-08-01",
+   "d": "2026-11-01",
    "s": [
     "baxtel_ph",
     "mb_dict_200"
@@ -890,7 +870,7 @@
    "pos": [
     {
      "who": "Baxtel (bottom-up)",
-     "v": "about 178 MW across 49 facilities"
+     "v": "about 204 MW across 50 facilities"
     },
     {
      "who": "DICT Secretary Aguda",
@@ -900,7 +880,7 @@
   },
   "dc.built_mw": {
    "v": "about 500 MW built/design capacity",
-   "t": "D",
+   "t": "E",
    "d": "2026-02-01",
    "s": [
     "whitecase_ph"
@@ -911,10 +891,9 @@
    "t": "E",
    "d": "2026-08-15",
    "s": [
-    "baxtel_ph",
-    "siting_file"
+    "baxtel_ph"
    ],
-   "n": "Share of national facilities and MW in Metro Manila."
+   "n": "Baxtel: Manila region about 75% of facilities and 83% of MW."
   },
   "dc.gw_twh": {
    "v": "about 7.9 TWh a year",
@@ -948,7 +927,7 @@
    ],
    "x": 438.5,
    "calc": "F('dc.c350_twh')*0.110*1000",
-   "n": "At $0.110–0.121 per kWh."
+   "n": "At $0.110–0.121 per kWh (Meralco paper, Table 2, before tax)."
   },
   "dc.clark_mva": {
    "v": "one 100 MVA transformer and two 69 kV lines",
@@ -960,12 +939,13 @@
   },
   "dc.wue_evap": {
    "v": "1.6–2.5 L/kWh",
-   "t": "M",
+   "t": "E",
    "d": "2024-11-13",
    "s": [
     "equinix_wue"
    ],
-   "x": 1.6
+   "x": 1.6,
+   "n": "Equinix: evaporative sites averaged 1.63 in 2023; up to 2.5 is possible."
   },
   "dc.wue_aws": {
    "v": "0.12 L/kWh",
@@ -974,7 +954,8 @@
    "s": [
     "aws_water"
    ],
-   "x": 0.12
+   "x": 0.12,
+   "n": "Latest reported AWS fleet figure."
   },
   "dc.wue_aws_drop": {
    "v": "52%",
@@ -986,14 +967,14 @@
    "n": "Reduction since 2021."
   },
   "dc.wue_meta": {
-   "v": "0.20 L/kWh",
+   "v": "0.26 L/kWh",
    "t": "E",
-   "d": "2025-01-01",
+   "d": "2021-12-31",
    "s": [
     "dgtl_water"
    ],
-   "n": "Recently completed Meta facilities (secondary source).",
-   "x": 0.2
+   "x": 0.26,
+   "n": "Meta buildings completed in 2021 (secondary source)."
   },
   "dc.wue_ms": {
    "v": "0.30 L/kWh",
@@ -1026,16 +1007,16 @@
   "dc.fw_ops": {
    "v": "about 600,000 gallons a year",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ],
    "n": "Fairwater Atlanta operating water at full operation; analyst source, not audited."
   },
   "dc.fw_mw": {
-   "v": "700+ MW",
+   "v": "640+ MW (340 + 300+)",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ]
@@ -1043,7 +1024,7 @@
   "dc.fw_ultimate": {
    "v": "about 1,500 MW across 13 buildings",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ]
@@ -1051,7 +1032,7 @@
   "dc.fw_fill": {
    "v": "about 600,000 gallons per building",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ],
@@ -1060,7 +1041,7 @@
   "dc.fw_rack": {
    "v": "140 kW per rack",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ]
@@ -1068,18 +1049,18 @@
   "dc.fw_wue": {
    "v": "about 0.0004 L/kWh",
    "t": "X",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
-    "benchmarks_file"
+    "measured_fairwater"
    ],
-   "x": 0.00037,
-   "calc": "600000*3.785/(700*8760*1000)",
-   "n": "600,000 gal/yr on 700 MW for a full year."
+   "x": 0.000405,
+   "calc": "600000*3.785/(640*8760*1000)",
+   "n": "600,000 gallons a year on 640 MW for a full year."
   },
   "dc.fw_construction": {
    "v": "about 8,000 daily at peak",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-02",
    "s": [
     "measured_fairwater"
    ]
@@ -1113,104 +1094,84 @@
    "calc": "350*1000*24*0.12/1e6",
    "n": "350 MW at 0.12 L/kWh."
   },
-  "dc.c350_offsite": {
-   "v": "about 43.7 million L a day",
-   "t": "X",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file"
-   ],
-   "x": 43.7,
-   "calc": "F('dc.c350_twh')*1e9*4.0/365/1e6",
-   "n": "About 4.0 L/kWh on Luzon's coal-heavy grid, on 4.0 TWh a year."
-  },
   "dc.5mgd_mw": {
    "v": "about 440 MW",
    "t": "X",
    "d": "2026-08-11",
    "s": [
-    "benchmarks_file"
+    "gma_explainer",
+    "equinix_wue"
    ],
    "x": 438,
    "calc": "5e6*3.785/1.8/24/1000",
-   "n": "5 million gallons a day at 1.8 L/kWh, as continuous IT load."
+   "n": "5 million gallons a day (the GMA explainer's figure for some large data centers) at 1.8 L/kWh, as continuous IT load."
   },
   "dc.zone_water": {
-   "v": "about 130 million L a day vs 65–120 million L a day of reservoir supply",
-   "t": "D",
-   "d": "2026-08-07",
+   "v": "65–90 million L a day of demand vs up to 120 million L a day of planned harvesting supply",
+   "t": "P",
+   "d": "2026-08-14",
    "s": [
-    "mb_bcda_nohyper"
+    "tribune_water90",
+    "sunstar_bcda_water"
    ],
-   "n": "BCDA-era estimate; predates any published cooling design."
+   "n": "BCDA estimates. Demand is from a dry-season initial assessment. Supply is a surface-water and rainwater harvesting system, expandable to 300 million L a day, drawing on the Bangut, O'Donnell and Abacan rivers; BCDA says the Bangut alone can supply 130–200 million L a day."
   },
   "dc.evap_loss": {
    "v": "about 80%",
    "t": "E",
-   "d": "2025-01-01",
+   "d": "2025-06-25",
    "s": [
     "eesi_water"
    ],
-   "n": "Share of cooling-tower withdrawal lost to evaporation."
+   "n": "Share of data-center water withdrawal that evaporates."
   },
   "dc.rack_avg": {
    "v": "about 8 kW",
    "t": "M",
-   "d": "2026-06-01",
+   "d": "2026-07-31",
    "s": [
     "uptime_2026"
    ],
-   "n": "Uptime survey average 7.8 kW per rack."
+   "n": "Uptime survey average of 7.8 kW per rack, all surveyed facilities."
   },
   "dc.rack_ai": {
    "v": "100–200 kW",
    "t": "E",
-   "d": "2025-01-01",
+   "d": "2026-06-22",
    "s": [
     "buildinc"
-   ]
-  },
-  "dc.liquid_threshold": {
-   "v": "about 50 kW per rack",
-   "t": "E",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file"
-   ]
-  },
-  "dc.land_ph": {
-   "v": "0.05–0.16 ha per MW",
-   "t": "X",
-   "d": "2026-08-15",
-   "s": [
-    "siting_file"
    ],
-   "n": "Sta. Rosa, Cavite, Cainta and Narra Technology Park site areas divided by planned MW."
+   "n": "Training racks (McKinsey, via Build.inc)."
   },
   "dc.land_us": {
    "v": "200–325 ha per GW",
-   "t": "E",
-   "d": "2025-01-01",
+   "t": "X",
+   "d": "2026-09-18",
    "s": [
     "jll_site"
-   ]
+   ],
+   "n": "JLL: campuses of more than 1 GW need 500–800 acres."
   },
   "dc.jobs_mw": {
-   "v": "1.1–1.5 permanent jobs per MW",
-   "t": "M",
-   "d": "2024-12-31",
+   "v": "about 1.1 permanent jobs per MW",
+   "t": "E",
+   "d": "2026-01-01",
    "s": [
     "fww_jobs"
-   ]
+   ],
+   "x": 1.12,
+   "n": "1.12 jobs per MW across Virginia's whole data center sector (NAICS 518210), Food & Water Watch."
   },
   "dc.jobs_350": {
-   "v": "about 330–800",
+   "v": "about 340–450",
    "t": "X",
    "d": "2026-08-11",
    "s": [
-    "benchmarks_file"
+    "fww_jobs"
    ],
-   "n": "300–400 MW at 1.1–2.0 jobs per MW (Virginia measured to industry rule of thumb)."
+   "x": 336,
+   "calc": "300*F('dc.jobs_mw')",
+   "n": "300–400 MW at 1.12 jobs per MW."
   },
   "dc.constr_ratio": {
    "v": "5–13 times",
@@ -1220,18 +1181,10 @@
     "ga_audits",
     "qz_meta"
    ],
-   "n": "Peak construction workforce vs permanent staff (Georgia FY25; Meta Lebanon, Indiana)."
-  },
-  "dc.constr_months": {
-   "v": "18–36 months",
-   "t": "E",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file"
-   ]
+   "n": "Construction jobs vs permanent staff (Georgia FY25; Meta Lebanon, Indiana). The Georgia figures are modelled economic-impact jobs, not peak headcount."
   },
   "dc.wri": {
-   "v": "1st of 193 countries, 21st year running",
+   "v": "1st of 193 countries",
    "t": "M",
    "d": "2025-09-25",
    "s": [
@@ -1239,7 +1192,7 @@
    ]
   },
   "dc.bigone": {
-   "v": "M7.2; about 168,000 buildings; 33,000–48,000 deaths",
+   "v": "M7.2; about 168,000 buildings; over 33,000 deaths",
    "t": "P",
    "d": "2025-03-31",
    "s": [
@@ -1250,20 +1203,11 @@
   "dc.noise_limit": {
    "v": "60 dB",
    "t": "M",
-   "d": "2022-09-07",
+   "d": "2022-09-13",
    "s": [
     "nbc_pwc_noise"
    ],
    "n": "Local limit residents said was exceeded; operator study disputed it; ordinance exempts air-conditioning units."
-  },
-  "dc.gw_range": {
-   "v": "1.2–2.2 GW",
-   "t": "E",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file"
-   ],
-   "n": "US Stargate sites (Epoch AI)."
   },
   "dc.inference_mw": {
    "v": "20–100 MW",
@@ -1274,12 +1218,14 @@
    ]
   },
   "dc.capex_w": {
-   "v": "$9.5–15.2 per watt",
+   "v": "US$5.79 (Shanghai) to US$18.28 (Tokyo) per watt",
    "t": "E",
-   "d": "2025-06-01",
+   "d": "2026-10-29",
    "s": [
-    "tt_cost"
-   ]
+    "tt_2026",
+    "standard_tt"
+   ],
+   "n": "Lowest and highest markets in Turner & Townsend's 2026–27 index."
   },
   "dc.price_ll": {
    "v": "$0.110–0.121 per kWh",
@@ -1288,7 +1234,7 @@
    "s": [
     "meralco_wp"
    ],
-   "n": "Philippine contracted large-load prices in an interested party's paper."
+   "n": "Philippine contracted large-load prices in an interested party's paper (Table 2, before tax)."
   },
   "gw.energy": {
    "v": "about 9.5–11.4 TWh a year",
@@ -1323,7 +1269,7 @@
   "gw.luzon_peak": {
    "v": "about 14 GW",
    "t": "M",
-   "d": "2025-12-31",
+   "d": "2024-04-24",
    "s": [
     "caseforsea_peak"
    ],
@@ -1349,23 +1295,23 @@
    ],
    "x": 1.04,
    "calc": "F('gw.energy')*0.110",
-   "n": "At $0.110–0.121 per kWh."
+   "n": "At $0.110–0.121 per kWh (Meralco franchise rates)."
   },
   "gw.capex": {
-   "v": "about $9.5–15 billion, before chips",
+   "v": "about $5.8–18.3 billion",
    "t": "X",
    "d": "2026-12-11",
    "s": [
-    "tt_cost"
+    "tt_2026",
+    "standard_tt"
    ],
-   "n": "IT hardware typically costs more than the building."
+   "n": "1 GW at US$5.79–18.28 per watt (Turner & Townsend 2026–27 index range)."
   },
   "gw.land": {
-   "v": "about 50–160 ha (Philippine density) to 200–325 ha (US norm)",
+   "v": "about 200–325 ha (US norm)",
    "t": "X",
    "d": "2026-12-11",
    "s": [
-    "siting_file",
     "jll_site"
    ]
   },
@@ -1379,39 +1325,40 @@
    ],
    "x": 2.88,
    "calc": "1000*1000*24*0.12/1e6",
-   "n": "0.0004–0.12 L/kWh on 24 GWh of IT load a day."
+   "n": "0.0004–0.12 L/kWh on 24 GWh of IT load a day; the low end is derived from Measured AI's Fairwater operating figure (not audited)."
   },
   "gw.offsite_coal": {
-   "v": "about 114 million L a day",
+   "v": "about 128 million L a day at the US average grid water factor",
    "t": "X",
    "d": "2026-12-11",
    "s": [
-    "benchmarks_file"
+    "eli_water"
    ],
-   "x": 114.2,
-   "calc": "1000*1.19*1000*24*4.0/1e6",
-   "n": "About 4 L/kWh on about 28.5 GWh drawn a day."
+   "x": 128.5,
+   "calc": "1000*1.19*1000*24*4.5/1e6",
+   "n": "About 4.5 L/kWh (800 billion L over 176 TWh for US data centers, 2023) on about 28.6 GWh drawn a day. Not a Philippine coal figure."
   },
   "gw.offsite_geo": {
-   "v": "about 1.1 million L a day",
+   "v": "about 1.6 million L a day",
    "t": "X",
    "d": "2026-12-11",
    "s": [
-    "benchmarks_file"
+    "macknick"
    ],
-   "x": 1.085,
-   "calc": "1000*1.19*1000*24*0.038/1e6",
-   "n": "38 L/MWh flash geothermal."
+   "x": 1.628,
+   "calc": "1000*1.19*1000*24*0.057/1e6",
+   "n": "57 L/MWh (15 gal/MWh), the median for flash geothermal with cooling towers, on about 28.6 GWh drawn a day."
   },
   "gw.jobs": {
-   "v": "about 1,100–1,500",
+   "v": "about 1,100",
    "t": "X",
    "d": "2026-12-11",
    "s": [
     "fww_jobs"
    ],
-   "x": 1100,
-   "calc": "1000*1.1"
+   "x": 1120,
+   "calc": "1000*F('dc.jobs_mw')",
+   "n": "1 GW at 1.12 jobs per MW."
   },
   "pk.fab_cost": {
    "v": "$15–28 billion",
@@ -1419,29 +1366,23 @@
    "d": "2026-08-11",
    "s": [
     "semix_fab",
-    "master_index"
-   ]
-  },
-  "pk.fabs_89": {
-   "v": "89 new fabs through 2029; six in Southeast Asia; none in the Philippines",
-   "t": "E",
-   "d": "2026-08-11",
-   "s": [
-    "master_index"
-   ]
+    "techspot_2nm"
+   ],
+   "n": "SemiconductorX: $15–25 billion per leading-edge line; IBS: about $28 billion for a 2nm fab."
   },
   "pk.atp_share": {
-   "v": "about 10% of global assembly, test and packaging",
-   "t": "E",
-   "d": "2024-12-01",
+   "v": "2.82% of global finished-semiconductor exports (2021)",
+   "t": "M",
+   "d": "2021-12-31",
    "s": [
     "oecd_atp"
-   ]
+   ],
+   "n": "OECD. The OECD gives no Philippine share of global assembly, test and packaging."
   },
   "pk.import_share": {
    "v": "about 80%",
    "t": "E",
-   "d": "2020-01-01",
+   "d": "2019-12-04",
    "s": [
     "eetimes_asia"
    ],
@@ -1450,7 +1391,7 @@
   "pk.conv_growth": {
    "v": "about 3% a year",
    "t": "X",
-   "d": "2023-01-01",
+   "d": "2023-10-20",
    "s": [
     "eetimes_ap"
    ],
@@ -1467,13 +1408,13 @@
    "x": 12
   },
   "pk.adv_rev_share": {
-   "v": "69–83%",
-   "t": "M",
+   "v": "about 83% (Amkor)",
+   "t": "X",
    "d": "2025-12-31",
    "s": [
     "amkor_ir"
    ],
-   "n": "Share of revenue from advanced packaging at JCET and Amkor."
+   "n": "Amkor 2025: advanced products $5,556 million of $6,708 million revenue."
   },
   "pk.m_ase": {
    "v": "23.5%",
@@ -1513,25 +1454,19 @@
   },
   "pk.m_quanta": {
    "v": "4.78%",
-   "t": "E",
+   "t": "M",
    "d": "2026-03-31",
    "s": [
-    "htmm_quanta"
+    "htmm_quanta",
+    "udn_quanta"
    ],
-   "x": 4.78
-  },
-  "pk.quanta_drop": {
-   "v": "314 basis points",
-   "t": "E",
-   "d": "2026-03-31",
-   "s": [
-    "htmm_quanta"
-   ]
+   "x": 4.78,
+   "n": "Q1 2026, down from 6.33% in Q4 2025 (company-reported)."
   },
   "pk.amkor_vn": {
    "v": "10,000 announced; 2,800 at stable operations",
    "t": "M",
-   "d": "2024-12-01",
+   "d": "2024-12-09",
    "s": [
     "investor_amkorvn"
    ]
@@ -1539,42 +1474,16 @@
   "pk.nexperia": {
    "v": "about 500",
    "t": "M",
-   "d": "2024-06-01",
+   "d": "2024-10-08",
    "s": [
     "row_nexperia"
    ],
    "n": "Workers cut by Nexperia Philippines since Sept 2023."
   },
-  "pk.osat_mw": {
-   "v": "about 6–20 MW",
-   "t": "X",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file",
-    "amkor_cr"
-   ]
-  },
-  "pk.osat_water": {
-   "v": "about 2,200 m³ a day",
-   "t": "X",
-   "d": "2026-08-11",
-   "s": [
-    "amkor_cr"
-   ],
-   "n": "Amkor withdrawal divided by about 20 factories."
-  },
-  "pk.osat_vs_fab": {
-   "v": "about one-eighth",
-   "t": "X",
-   "d": "2026-08-11",
-   "s": [
-    "benchmarks_file"
-   ]
-  },
   "pk.my_atp": {
    "v": "about 13%",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-03-18",
    "s": [
     "crn_intel_my"
    ],
@@ -1582,8 +1491,8 @@
   },
   "sv.build": {
    "v": "about one year",
-   "t": "E",
-   "d": "2025-10-01",
+   "t": "P",
+   "d": "2025-03-05",
    "s": [
     "mbn_foxconn_mx"
    ]
@@ -1594,7 +1503,8 @@
    "d": "2025-05-01",
    "s": [
     "celestica_sr"
-   ]
+   ],
+   "n": "Celestica average per site (34 sites), 2024."
   },
   "sv.water": {
    "v": "about 100 m³ a day",
@@ -1602,12 +1512,13 @@
    "d": "2025-05-01",
    "s": [
     "celestica_sr"
-   ]
+   ],
+   "n": "Water withdrawn; Celestica average per site (34 sites), 2024."
   },
   "sv.jobs": {
-   "v": "600–1,000",
-   "t": "M",
-   "d": "2025-08-01",
+   "v": "600–1,000 (announced plans)",
+   "t": "P",
+   "d": "2026-07-21",
    "s": [
     "fw_foxconn_houston",
     "di_wistron"
@@ -1622,12 +1533,13 @@
    ]
   },
   "pw.mterra": {
-   "v": "3,500 MWdc on about 3,500 ha",
+   "v": "3,500 MW on about 3,500 ha",
    "t": "P",
    "d": "2026-01-01",
    "s": [
     "wiki_mterra"
-   ]
+   ],
+   "n": "AC or DC basis not stated by the source."
   },
   "pw.mterra_storage": {
    "v": "4,500 MWh",
@@ -1657,31 +1569,16 @@
    "n": "8.76 TWh a year divided by output per GWac at 18.5% capacity factor."
   },
   "pw.solar_1gw_land": {
-   "v": "about 6,500–17,000 ha",
+   "v": "about 17,000 ha at NREL's density",
    "t": "X",
    "d": "2026-12-11",
    "s": [
     "nrel_land",
-    "wiki_mterra"
+    "mott_cf"
    ],
-   "n": "5.4 GWac at about 1.2 MWdc per MWac on MTerra density, up to NREL's 3.2 ha per MWac."
-  },
-  "pw.overbuild": {
-   "v": "about 10–12 times nameplate",
-   "t": "X",
-   "d": "2026-09-06",
-   "s": [
-    "benchmarks_file"
-   ],
-   "n": "Project firm-power analysis for monsoon sites."
-  },
-  "pw.firmed_cost": {
-   "v": "about $135–190 per MWh",
-   "t": "X",
-   "d": "2026-09-06",
-   "s": [
-    "benchmarks_file"
-   ]
+   "x": 17312,
+   "calc": "F('pw.solar_1gw')*3.2*1000",
+   "n": "5.4 GWac at NREL's 3.2 ha per MWac for large PV, before storage."
   },
   "pw.bnef_solar": {
    "v": "$35–72 per MWh",
@@ -1692,20 +1589,13 @@
    ]
   },
   "pw.bnef_storage": {
-   "v": "$73–138 per MWh",
+   "v": "$52–96 per MWh by 2030",
    "t": "E",
    "d": "2025-06-03",
    "s": [
     "bnef_ph"
-   ]
-  },
-  "pw.wind_installed": {
-   "v": "450 MW",
-   "t": "M",
-   "d": "2026-03-31",
-   "s": [
-    "splash_wind"
-   ]
+   ],
+   "n": "Solar plus batteries, BloombergNEF's stated 2030 range (real 2024 dollars)."
   },
   "pw.osw_potential": {
    "v": "about 178 GW",
@@ -1716,20 +1606,21 @@
    ]
   },
   "pw.gea5": {
-   "v": "3.3 GW fixed-bottom; auction 1 December 2026; delivery 2028–2030",
+   "v": "3.3 GW fixed-bottom; auction indicatively targeted for 1 December 2026; delivery 2028–2030",
    "t": "P",
    "d": "2026-07-30",
    "s": [
-    "splash_wind",
+    "riviera_gea5",
     "wb_wind"
    ],
    "live": true,
-   "n": "Result to be checked."
+   "reviewed": "2026-12-12",
+   "n": "No auction result found as of 12 December 2026."
   },
   "pw.geo_mw": {
    "v": "about 2,057 MW",
    "t": "M",
-   "d": "2025-12-31",
+   "d": "2026-09-04",
    "s": [
     "gulf_geo"
    ]
@@ -1751,20 +1642,25 @@
    ]
   },
   "pw.geo_water": {
-   "v": "about 38 L per MWh",
+   "v": "about 57 L per MWh (15 gal/MWh)",
    "t": "E",
-   "d": "2026-08-17",
+   "d": "2012-12-01",
    "s": [
-    "master_index"
-   ]
+    "macknick"
+   ],
+   "x": 57,
+   "n": "Median for flash geothermal with cooling towers (range 5–361 gal/MWh)."
   },
   "pw.geo_factor": {
-   "v": "about 100 times less",
+   "v": "about 45 times less water than a coal plant with cooling towers",
    "t": "X",
-   "d": "2026-08-17",
+   "d": "2012-12-01",
    "s": [
-    "master_index"
-   ]
+    "macknick"
+   ],
+   "x": 45.8,
+   "calc": "687/15",
+   "n": "Median operational consumption: coal with cooling towers 687 gal/MWh vs flash geothermal 15 gal/MWh."
   },
   "pw.gev_backlog": {
    "v": "116 GW",
@@ -1773,7 +1669,8 @@
    "s": [
     "oilprice_turbines",
     "turbomach"
-   ]
+   ],
+   "n": "Includes about 63 GW of slot reservations; about 53 GW is firm."
   },
   "pw.gev_slots": {
    "v": "2029–2031",
@@ -1811,7 +1708,7 @@
   "pw.pe6000_gw": {
    "v": "over 1 GW to two data-center clients",
    "t": "E",
-   "d": "2025-10-25",
+   "d": "2025-10-27",
    "s": [
     "toms_turbines"
    ]
@@ -1819,15 +1716,15 @@
   "pw.pe6000_delivery": {
    "v": "2027",
    "t": "E",
-   "d": "2025-11-01",
+   "d": "2025-10-20",
    "s": [
     "aol_pe6000"
    ]
   },
   "pw.genset_lead": {
-   "v": "72–104+ weeks",
+   "v": "72–104 weeks",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-06-08",
    "s": [
     "enki_gensets"
    ]
@@ -1835,28 +1732,11 @@
   "pw.diesel_backup_share": {
    "v": "about 95%",
    "t": "E",
-   "d": "2025-06-01",
+   "d": "2025-04-10",
    "s": [
     "dcf_generac"
    ],
    "n": "Share of operators relying on diesel backup (Uptime)."
-  },
-  "pw.diesel_tariff": {
-   "v": "₱16–25 per kWh",
-   "t": "E",
-   "d": "2026-01-28",
-   "s": [
-    "power_file"
-   ],
-   "n": "Off-grid diesel-served tariffs."
-  },
-  "pw.diesel_price": {
-   "v": "₱56.74 per litre",
-   "t": "M",
-   "d": "2026-08-15",
-   "s": [
-    "power_file"
-   ]
   },
   "pw.diesel_peak": {
    "v": "over ₱130 per litre",
@@ -1882,7 +1762,8 @@
    "s": [
     "doe_situationer"
    ],
-   "x": 62.5
+   "x": 62.5,
+   "n": "Gulf News table (DOE data); its text gives 62.2%."
   },
   "pw.gas_share": {
    "v": "14.2%",
@@ -1917,40 +1798,43 @@
    "d": "2026-10-23",
    "s": [
     "wna_ph"
-   ]
+   ],
+   "n": "A September 2026 draft mentions delivery from 2038 (WNA)."
   },
   "pw.nuke_director": {
    "v": "2035–2038",
    "t": "P",
-   "d": "2026-01-01",
+   "d": "2026-07-27",
    "s": [
     "cdn_nuclear"
-   ]
+   ],
+   "n": "DOE bureau director Patrick Aquino; a day later he said 2032 may still be possible."
   },
   "pw.bnpp": {
    "v": "completed 1984; mothballed November 1986; debt paid off April 2007; never fuelled",
    "t": "M",
-   "d": "2022-01-01",
+   "d": "2020-10-25",
    "s": [
-    "verafiles_bnpp"
+    "verafiles_bnpp",
+    "wna_ph"
    ]
   },
   "pw.malampaya": {
-   "v": "field life extended by about six years after new wells came on stream in November 2026",
-   "t": "M",
+   "v": "field life expected to extend by about six years after new wells came on stream in November 2026",
+   "t": "P",
    "d": "2026-11-05",
    "s": [
     "wo_mp4",
     "mb_camago_life"
    ],
-   "n": "Earlier versions of this site gave depletion about 2027; see corrections."
+   "n": "222 bcf added (measured); the six-year extension is a government projection from March 2026."
   },
   "pw.lng_note": {
    "v": "imported",
    "t": "M",
    "d": "2026-08-15",
    "s": [
-    "power_file"
+    "ita_lng"
    ]
   },
   "cc.ngcc_em": {
@@ -1979,15 +1863,6 @@
     "gccsi_ngcc"
    ]
   },
-  "cc.none_gas": {
-   "v": "none",
-   "t": "M",
-   "d": "2025-10-23",
-   "s": [
-    "tc_ccs"
-   ],
-   "n": "Gas-fired power plants capturing carbon at commercial scale, per Global CCS Institute as reported."
-  },
   "cc.broadwing": {
    "v": "400 MW",
    "t": "P",
@@ -2011,12 +1886,12 @@
    "s": [
     "pnnl_eempa"
    ],
-   "n": "Laboratory solvent study."
+   "n": "Techno-economic assessment (PNNL/Fluor), minimum cost."
   },
   "cc.cost_mwh": {
    "v": "$70–100 per MWh",
    "t": "E",
-   "d": "2025-01-01",
+   "d": "2025-03-31",
    "s": [
     "ud_carbondirect"
    ],
@@ -2052,7 +1927,7 @@
   "cc.hvo_cut": {
    "v": "79–86%",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-11-09",
    "s": [
     "eel_hvo"
    ],
@@ -2061,7 +1936,7 @@
   "cc.smr_size": {
    "v": "300 MWe",
    "t": "M",
-   "d": "2026-10-01",
+   "d": "2026-11-11",
    "s": [
     "wnn_darlington"
    ]
@@ -2069,7 +1944,7 @@
   "cc.darlington_cost": {
    "v": "C$7.7 billion (US$5.4 billion)",
    "t": "M",
-   "d": "2026-10-01",
+   "d": "2026-11-11",
    "s": [
     "wnn_darlington"
    ],
@@ -2078,11 +1953,12 @@
   "cc.sws": {
    "v": "over 70%",
    "t": "M",
-   "d": "2025-05-31",
+   "d": "2024-05-24",
    "s": [
-    "power_file"
+    "dg_sws",
+    "pp_sws"
    ],
-   "n": "SWS May 2025 survey support for nuclear."
+   "n": "SWS survey for the DOE, fielded 6–24 May 2024, 7,520 respondents."
   },
   "cc.ustda": {
    "v": "$2.8 million",
@@ -2113,7 +1989,7 @@
   "ai.ilo_exposed": {
    "v": "12.7 million (over a quarter of employment)",
    "t": "E",
-   "d": "2026-03-01",
+   "d": "2026-02-05",
    "s": [
     "ilo_ph_brief"
    ]
@@ -2121,7 +1997,7 @@
   "ai.ilo_top": {
    "v": "3.6%",
    "t": "E",
-   "d": "2026-03-01",
+   "d": "2026-02-05",
    "s": [
     "ilo_ph_brief"
    ],
@@ -2130,7 +2006,7 @@
   "ai.ilo_clerical": {
    "v": "93.7% exposed; 37.8% in the highest band",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2025-02-11",
    "s": [
     "ilo_asean_blog"
    ]
@@ -2166,7 +2042,7 @@
    "s": [
     "imf_wp25_43"
    ],
-   "n": "BPO workers in the high-exposure, low-complementarity group."
+   "n": "73% of BPO workers are contact-centre information clerks, an occupation with high exposure and low complementarity."
   },
   "ai.ibpap_old": {
    "v": "$59 billion and 2.5 million jobs",
@@ -2177,7 +2053,7 @@
    ]
   },
   "ai.ibpap_new": {
-   "v": "$43.3–50.5 billion and 1.85–2.14 million AI-enabled workers",
+   "v": "$43.3–50.5 billion; 1.85 million AI-enabled workers (downside) to 2.14 million headcount (best case)",
    "t": "P",
    "d": "2026-07-15",
    "s": [
@@ -2200,7 +2076,8 @@
    "d": "2026-11-15",
    "s": [
     "mt_bpo_ai"
-   ]
+   ],
+   "n": "Solo Horizons study, 2026, as reported."
   },
   "ai.speech": {
    "v": "67%",
@@ -2213,7 +2090,7 @@
   "ai.cavell": {
    "v": "15.3 million (2025) to 16.8 million (2029)",
    "t": "E",
-   "d": "2026-07-20",
+   "d": "2026-08-10",
    "s": [
     "hca_cavell"
    ]
@@ -2221,7 +2098,7 @@
   "ai.pids_market": {
    "v": "$772 million (2024) to $3.4 billion (2030)",
    "t": "P",
-   "d": "2026-05-01",
+   "d": "2026-05-12",
    "s": [
     "pids_ai"
    ]
@@ -2288,7 +2165,7 @@
   "sp.engineers": {
    "v": "10",
    "t": "M",
-   "d": "2026-10-30",
+   "d": "2026-11-20",
    "s": [
     "ibt_launch"
    ]
@@ -2306,6 +2183,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
+    "industry_gov_decl",
     "inq_founding7"
    ]
   },
@@ -2314,6 +2192,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
+    "industry_gov_decl",
     "inq_founding7"
    ]
   },
@@ -2322,6 +2201,7 @@
    "t": "M",
    "d": "2025-12-12",
    "s": [
+    "industry_gov_decl",
     "inq_founding7"
    ]
   },
@@ -2510,12 +2390,22 @@
    ]
   },
   "cmp.dcmw.ph": {
-   "v": "about 180–250 MW (live)",
+   "v": "about 180–205 MW (live)",
    "t": "D",
-   "d": "2026-08-01",
+   "d": "2026-11-01",
    "s": [
     "baxtel_ph",
     "mb_dict_200"
+   ],
+   "pos": [
+    {
+     "who": "Baxtel (bottom-up)",
+     "v": "about 204 MW across 50 facilities"
+    },
+    {
+     "who": "DICT Secretary Aguda",
+     "v": "under 200 MW"
+    }
    ]
   },
   "cmp.res.sg": {
@@ -2609,13 +2499,14 @@
    "x": 0.128
   },
   "cmp.ll.ph": {
-   "v": "$0.110–0.121",
+   "v": "$0.122–0.134",
    "t": "E",
    "d": "2026-02-01",
    "s": [
     "meralco_wp"
    ],
-   "x": 0.115
+   "x": 0.128,
+   "n": "With-tax effective rate (optimized to standard case), the same basis as the other countries."
   },
   "cmp.ll.vn": {
    "v": "$0.094",
@@ -2636,25 +2527,25 @@
    "x": 0.077
   },
   "cmp.capex.jp": {
-   "v": "$15.2/W (Tokyo)",
+   "v": "$18.28/W (Tokyo)",
    "t": "E",
-   "d": "2025-06-01",
+   "d": "2026-10-29",
    "s": [
-    "tt_cost"
+    "tt_2026"
    ]
   },
   "cmp.capex.sg": {
-   "v": "$14.5/W",
+   "v": "$15.39/W",
    "t": "E",
-   "d": "2025-06-01",
+   "d": "2026-10-29",
    "s": [
-    "tt_cost"
+    "tt_2026"
    ]
   },
   "cmp.atp.ph": {
-   "v": "about 10%",
-   "t": "E",
-   "d": "2024-12-01",
+   "v": "2.82% of global finished-semiconductor exports (2021)",
+   "t": "M",
+   "d": "2021-12-31",
    "s": [
     "oecd_atp"
    ]
@@ -2662,7 +2553,7 @@
   "cmp.atp.my": {
    "v": "about 13%",
    "t": "E",
-   "d": "2026-01-01",
+   "d": "2026-03-18",
    "s": [
     "crn_intel_my"
    ]
@@ -2670,7 +2561,7 @@
   "cmp.ilo.ph": {
    "v": "3.6%",
    "t": "E",
-   "d": "2026-03-01",
+   "d": "2026-02-05",
    "s": [
     "ilo_ph_brief"
    ]
@@ -2710,25 +2601,27 @@
   "cmp.mor.sg": {
    "v": "Capacity released selectively ('constraint by design')",
    "t": "M",
-   "d": "2026-06-01",
+   "d": "2026-04-08",
    "s": [
     "dia_sea"
    ]
   },
   "cmp.mor.my": {
-   "v": "AI-only approval freeze for new projects",
+   "v": "Freeze on new non-AI data centres, announced February 2026; AI projects still approved",
    "t": "M",
-   "d": "2026-03-01",
+   "d": "2026-02-25",
    "s": [
-    "techwire_my"
+    "gulftimes_my",
+    "malaymail_my"
    ]
   },
   "cmp.cab.ph": {
-   "v": "US-hyperscaler-owned: 8 systems, 1,533 Tbps; PRC-carrier-owned: 5 systems, 689 Tbps",
+   "v": "US-hyperscaler-owned systems: 1,533 Tbps; PRC-carrier-owned: 5 systems, about 729 Tbps",
    "t": "M",
-   "d": "2026-11-24",
+   "d": "2026-06-02",
    "s": [
-    "cable_register"
+    "cable_register",
+    "devtel_seah2x_rfs"
    ]
   },
   "jp.dc": {
@@ -2750,12 +2643,12 @@
     "investor_amkorvn"
    ],
    "x": 1750,
-   "n": "Amkor Vietnam: 2,800 jobs on $1.6bn."
+   "n": "Amkor Vietnam: 2,800 planned jobs on $1.6bn; 1,190 were employed in December 2024."
   },
   "jp.server": {
    "v": "about 1,310–1,330 jobs per $1 billion",
    "t": "X",
-   "d": "2025-08-01",
+   "d": "2026-07-21",
    "s": [
     "fw_foxconn_houston",
     "di_wistron"
@@ -2771,7 +2664,7 @@
     "fww_jobs"
    ],
    "x": 7300,
-   "n": "Average of non-data-center US sectors (1 job per $137,000)."
+   "n": "Food & Water Watch figure for job creation outside the data center sector (1 job per $137,000)."
   },
   "ai.ibpap_old_rev": {
    "v": "$59 billion (old 2028 target)",
@@ -2796,72 +2689,42 @@
    "t": "E",
    "d": "2025-12-31",
    "s": [
-    "inq_itbpm_2025"
+    "inq_itbpm_2025",
+    "philstar_itbpm_40b"
    ],
    "x": 40
-  },
-  "site.fab_coal": {
-   "v": "a dedicated 600 MW coal plant at about ₱6.12 per kWh",
-   "t": "E",
-   "d": "2026-08-15",
-   "s": [
-    "siting_file"
-   ]
-  },
-  "site.phividec": {
-   "v": "Mindanao reserve margin of 900+ MW; land at about ₱200 per sq m a year",
-   "t": "E",
-   "d": "2026-08-15",
-   "s": [
-    "siting_file"
-   ]
-  },
-  "site.ncc_elev": {
-   "v": "54 m+ elevation",
-   "t": "M",
-   "d": "2026-08-15",
-   "s": [
-    "siting_file"
-   ]
   },
   "site.cotabato": {
    "v": "M7.8 earthquake on the Cotabato Trench, June 2026",
    "t": "M",
-   "d": "2026-06-30",
+   "d": "2026-06-08",
    "s": [
-    "siting_file"
-   ]
-  },
-  "site.luisita": {
-   "v": "land-reform transfer bars to 2028–2034; average holdings of 0.66 ha",
-   "t": "M",
-   "d": "2026-08-15",
-   "s": [
-    "siting_file"
+    "phivolcs_sarangani"
    ]
   },
   "dc.chile": {
    "v": "redesigned around air cooling after a court challenge over water",
    "t": "M",
-   "d": "2024-09-01",
+   "d": "2024-02-28",
    "s": [
     "dcd_chile"
    ]
   },
   "cc.khnp": {
-   "v": "KHNP–Meralco MOU (March 2026)",
+   "v": "KHNP–KEXIM–Meralco MOU (March 2026)",
    "t": "M",
-   "d": "2026-03-31",
+   "d": "2026-03-04",
    "s": [
-    "power_file"
-   ]
+    "mb_khnp"
+   ],
+   "n": "Korea Hydro & Nuclear Power and the Export-Import Bank of Korea."
   },
   "pw.philatom": {
    "v": "PhilATOM, created under RA 12305",
    "t": "M",
-   "d": "2026-01-01",
+   "d": "2025-09-01",
    "s": [
-    "power_file"
+    "wna_ph"
    ]
   },
   "pw.hormuz": {
@@ -2878,21 +2741,23 @@
    "d": "2026-11-24",
    "s": [
     "cable_register"
-   ]
+   ],
+   "n": "Landing areas of international systems. The landing site of ALC, counted among the PRC-carrier systems, was not identified."
   },
   "cab.hk_block": {
-   "v": "PLCN's Hong Kong segment never authorized; CAP-1 withdrawn",
+   "v": "the FCC would not authorize connecting PLCN to Hong Kong",
    "t": "M",
    "d": "2026-11-24",
    "s": [
-    "cable_register",
+    "wiki_plcn",
     "geomon_plcn"
-   ]
+   ],
+   "n": "Geopolitical Monitor says the Hong Kong segment was later dropped."
   },
   "cab.telegeo": {
    "v": "Philippine and Thai cloud regions were then all Chinese-owned",
    "t": "M",
-   "d": "2024-06-01",
+   "d": "2024-10-17",
    "s": [
     "telegeo_cloud"
    ]
@@ -2905,18 +2770,10 @@
     "cable_register"
    ]
   },
-  "cab.routing": {
-   "v": "US scrutiny of China-linked landings adds cost and delay to regional routes",
-   "t": "E",
-   "d": "2025-06-01",
-   "s": [
-    "subtel_routing"
-   ]
-  },
   "cab.iseas": {
-   "v": "Chinese firms hold a strong position in the cable sectors of Cambodia and Indonesia",
+   "v": "Chinese firms dominate Cambodia's cable supply; in Indonesia China is the third-largest supplier, after Japan and France",
    "t": "E",
-   "d": "2024-01-01",
+   "d": "2025-03-14",
    "s": [
     "iseas_cables"
    ]
@@ -2939,9 +2796,9 @@
    "n": "Age band studied."
   },
   "status.bcda_head": {
-   "v": "Ariel Nepomuceno, BCDA president since November 2026",
+   "v": "Ariel Nepomuceno, BCDA president since 13 November 2026",
    "t": "M",
-   "d": "2026-11-14",
+   "d": "2026-11-13",
    "s": [
     "tribune_bcda_new",
     "newswav_rodolfo"
@@ -2964,18 +2821,18 @@
   "status.no_budget": {
    "v": "No funding for Pax Silica in BCDA's proposed 2027 budget",
    "t": "M",
-   "d": "2026-12-01",
+   "d": "2026-11-25",
    "s": [
     "gma_nobudget"
    ],
    "live": true,
    "reviewed": "2026-12-12",
-   "n": "Stated during Philippine budget deliberations; BCDA also committed to hold off on any displacement pending funds."
+   "n": "Stated by Sen. Bam Aquino, BCDA's budget sponsor, in Senate plenary on 25 Nov 2026; he said BCDA committed to hold off on any displacement pending funds."
   },
   "status.ph_lead": {
    "v": "Trade Undersecretary Ceferino Rodolfo",
    "t": "E",
-   "d": "2026-11-11",
+   "d": "2026-11-13",
    "s": [
     "newswav_rodolfo"
    ],
@@ -3015,7 +2872,7 @@
   "cab2.lbi_capacity": {
    "v": "at least 2 Tbps, free of charge",
    "t": "M",
-   "d": "2020-06-01",
+   "d": "2020-05-18",
    "s": [
     "inq_lbi_2tbps",
     "subnet_lbi_strait"
@@ -3027,6 +2884,7 @@
    "t": "M",
    "d": "2017-11-15",
    "s": [
+    "interaksyon_lbi",
     "philstar_lbi_2017"
    ]
   },
@@ -3082,11 +2940,12 @@
    ]
   },
   "cab2.converge_bifrost": {
-   "v": "about US$100 million (₱5 billion)",
+   "v": "over US$100 million (₱5 billion)",
    "t": "M",
    "d": "2021-05-27",
    "s": [
-    "mb_converge_bifrost_2021"
+    "mb_converge_bifrost_2021",
+    "subnet_bifrost"
    ],
    "n": "Converge's investment for one trunk fibre pair on a long-term right of use, a right of use on the whole Davao branch, and the landing-party role."
   },
@@ -3101,7 +2960,7 @@
   "cab2.pldt_jupiter": {
    "v": "US$136.7 million (₱7 billion)",
    "t": "M",
-   "d": "2022-06-24",
+   "d": "2022-06-29",
    "s": [
     "subnet_jupiter_pldt"
    ],
@@ -3112,12 +2971,12 @@
    "t": "M",
    "d": "2026-11-24",
    "s": [
-    "cable_register"
+    "subnet_jupiter_pldt"
    ]
   },
   "cab2.jupiter_leverage": {
    "v": "Alibaba, Amazon, Facebook and Google",
-   "t": "E",
+   "t": "M",
    "d": "2022-07-31",
    "s": [
     "star_jupiter_hyperscalers"
@@ -3129,14 +2988,15 @@
    "t": "M",
    "d": "2021-08-16",
    "s": [
-    "mb_pldt_apricot"
+    "mb_pldt_apricot",
+    "subtel_apricot_consortium"
    ],
    "n": "PLDT's share; it also built the Baler and Digos landing stations."
   },
   "cab2.apricot_owners": {
    "v": "NTT, Chunghwa Telecom, Google, Meta, PLDT",
    "t": "M",
-   "d": "2025-03-13",
+   "d": "2025-03-14",
    "s": [
     "subtel_apricot_consortium"
    ]
@@ -3154,16 +3014,15 @@
    "t": "M",
    "d": "2026-11-24",
    "s": [
-    "cable_register"
+    "mb_pldt_adc"
    ]
   },
   "cab2.tpu_owner": {
-   "v": "Google, 100% through its subsidiaries",
+   "v": "Google (GU Holdings), except the Philippine shore segment within 12 nautical miles, owned by Globe/Innove",
    "t": "M",
    "d": "2023-05-16",
    "s": [
-    "dgtl_tpu",
-    "cable_register"
+    "dgtl_tpu"
    ]
   },
   "cab2.tpu_landing": {
@@ -3182,7 +3041,7 @@
    "s": [
     "tribune_tpu_claveria"
    ],
-   "n": "Claveria to the trunk branching unit."
+   "n": "Length of the Philippine segment."
   },
   "cab2.candle_owners": {
    "v": "Meta, SoftBank, IPS (InfiniVAN), Telekom Malaysia, XLSmart, Globe",
@@ -3221,24 +3080,23 @@
    "t": "E",
    "d": "2025-10-20",
    "s": [
-    "cable_register"
+    "mb_converge_activate"
    ]
   },
   "cab2.seah2x_owners": {
-   "v": "China Mobile, China Unicom, AP SEA H2X (Malaysia), Converge; built by HMN Tech",
+   "v": "China Mobile (lead), China Unicom and Converge; built by HMN Tech",
    "t": "M",
-   "d": "2026-06-01",
+   "d": "2026-07-28",
    "s": [
-    "lightreading_seah2x",
-    "cable_register"
+    "lightreading_seah2x"
    ]
   },
   "cab2.pldt_aag": {
    "v": "US$50 million",
    "t": "M",
-   "d": "2026-11-24",
+   "d": "2008-01-01",
    "s": [
-    "cable_register"
+    "pldt_aag"
    ],
    "n": "PLDT's share in AAG (La Union landing)."
   },
@@ -3247,6 +3105,7 @@
    "t": "M",
    "d": "2026-11-24",
    "s": [
+    "subnet_ph_stations",
     "cable_register"
    ]
   },
@@ -3276,7 +3135,7 @@
    ]
   },
   "cab2.stations_converge": {
-   "v": "Davao, plus Cavite and Nasugbu through Telstra Converge",
+   "v": "Davao and La Union (Bauang), plus Cavite and Nasugbu through Telstra Converge",
    "t": "M",
    "d": "2026-01-01",
    "s": [
@@ -3299,12 +3158,12 @@
    "s": [
     "spglobal_pts26"
    ],
-   "n": "NTC presentation at PTS26; today there are twelve international cables and nine stations."
+   "n": "PLDT presentation at PTS26 (S&P Global summary); S&P's summary counts twelve international cables and nine stations today."
   },
   "cab2.kpa": {
-   "v": "RA 12234, the Konektadong Pinoy Act, in force since August 2025",
+   "v": "RA 12234, the Konektadong Pinoy Act, which lapsed into law on 23 August 2025",
    "t": "M",
-   "d": "2025-08-28",
+   "d": "2025-08-23",
    "s": [
     "bakermck_kpa",
     "pwc_kpa"
@@ -3312,13 +3171,13 @@
    "n": "Removes the congressional franchise requirement for data transmission providers and sets an open-access policy."
   },
   "cab2.kpa_landing": {
-   "v": "foreign companies may own and operate landing stations directly, without a local partner",
+   "v": "foreign companies may legally own and operate landing stations, though in practice hyperscalers still use local landing partners",
    "t": "E",
-   "d": "2026-04-01",
+   "d": "2026-08-09",
    "s": [
     "subnet_kpa_landing"
    ],
-   "n": "Industry analysis of the law and its implementing rules; NTC approval of rollout plans is still required for international gateways."
+   "n": "Industry analysis of RA 11659 and the Konektadong Pinoy Act; it describes registration as a data transmission industry participant with a ₱1 billion capital threshold."
   },
   "cab2.pdscn": {
    "v": "US$150 million, about 2,500 km, 33 landing sites",
@@ -3328,7 +3187,7 @@
     "globe_pdscn",
     "subnet_pdscn"
    ],
-   "n": "Built by Globe, Eastern Communications and InfiniVAN; Quezon to Zamboanga."
+   "n": "Owned by Globe, Eastern Communications and InfiniVAN; Luzon, Visayas and Mindanao, from Subic Bay to Zamboanga."
   },
   "cab2.cdscn": {
    "v": "22 landing stations",
@@ -3342,7 +3201,7 @@
   "cab2.domestic500": {
    "v": "a proposed US$500 million nationwide submarine system",
    "t": "P",
-   "d": "2026-02-01",
+   "d": "2026-08-03",
    "s": [
     "lightreading_domestic500"
    ],
@@ -3355,7 +3214,7 @@
    "s": [
     "pco_nfb1"
    ],
-   "n": "The first government-owned national fibre backbone, using NGCP's unused fibre."
+   "n": "The first government-owned national fibre backbone."
   },
   "cab2.nfb45": {
    "v": "₱16.1 billion",
@@ -3364,12 +3223,12 @@
    "s": [
     "newsbytes_nfb45"
    ],
-   "n": "Phases 4 and 5 (Philippine Digital Infrastructure Project), extending the backbone into Mindanao."
+   "n": "Phases 4 and 5, extending the backbone into the Visayas and Mindanao; ₱16.1 billion is the Philippine Digital Infrastructure Project total."
   },
   "cab2.nfb_rebid": {
    "v": "rebid declared a failure in June 2026",
    "t": "M",
-   "d": "2026-07-01",
+   "d": "2026-07-06",
    "s": [
     "ita_nfb_rebid"
    ],
@@ -3384,16 +3243,16 @@
    "s": [
     "inq_hato_2017"
    ],
-   "n": "Cables to Hong Kong cut on 27 August 2017 during Typhoon Hato, slowing Philippine internet."
+   "n": "Cables to Hong Kong cut on 27 August 2017 after a strong typhoon, slowing Philippine internet. The source does not name the typhoon."
   },
   "cab2.sg_cut": {
-   "v": "2 October 2026",
+   "v": "1–2 October 2026",
    "t": "M",
    "d": "2026-10-03",
    "s": [
     "newsbytes_sg_cut"
    ],
-   "n": "A Philippines–Singapore cable cut disrupted service nationwide; Globe, PLDT and Converge rerouted traffic over other systems."
+   "n": "Globe rerouted traffic from the night of 1 October; PLDT's advisory dates from 9:30 p.m. on 2 October."
   },
   "cab2.cebu_repair": {
    "v": "within weeks",
@@ -3407,7 +3266,7 @@
   "cab2.vitro": {
    "v": "at least three diverse entry points and eight carrier-neutral meet-me rooms",
    "t": "M",
-   "d": "2023-05-01",
+   "d": "2023-07-20",
    "s": [
     "dt_vitro_sr"
    ],
@@ -3425,11 +3284,11 @@
   "cab2.grs_davao": {
    "v": "₱160 million",
    "t": "M",
-   "d": "2019-11-15",
+   "d": "2019-11-08",
    "s": [
     "asti_davao_grs"
    ],
-   "n": "Davao ground station, at the Davao airport transmitter site."
+   "n": "Davao ground station, at the CAAP transmitter facility beside Davao airport."
   },
   "cab2.starlink_gw": {
    "v": "Angeles, Pampanga",
@@ -3443,7 +3302,7 @@
   "cab2.spacex_fiber": {
    "v": "Converge agreed to lease fibre and earth-station equipment to SpaceX",
    "t": "M",
-   "d": "2021-12-01",
+   "d": "2022-02-16",
    "s": [
     "inq_converge_spacex"
    ]
@@ -3545,8 +3404,7 @@
    "t": "M",
    "d": "2026-04-16",
    "s": [
-    "inq_yellow_apr16",
-    "inq_ilijan_out"
+    "gma_yellow_apr16"
    ]
   },
   "pw2.ilijan": {
@@ -3554,9 +3412,10 @@
    "t": "M",
    "d": "2026-05-13",
    "s": [
-    "inq_ilijan_out"
+    "inq_ilijan_out",
+    "mb_eeri_2025"
    ],
-   "n": "Largest units out on the first red-alert day; all are LNG-fired plants in Batangas."
+   "n": "Largest units out on the first red-alert day. EERI is a natural-gas plant whose commissioning was still under way in 2025."
   },
   "pw2.inflexible": {
    "v": "18,511 MW",
@@ -3625,27 +3484,29 @@
    "n": "ERC review of NGCP transmission projects."
   },
   "pw2.hsj": {
-   "v": "energized May 2024 against an original 2019 target",
+   "v": "first energized May 2023 and at full capacity in June 2024, against an original target of 2019 (BusinessMirror) or August 2021 (ERC, via Inquirer)",
    "t": "M",
-   "d": "2024-05-27",
+   "d": "2024-06-23",
    "s": [
+    "ngcp_hsj_2024",
     "inq_ngcp_delays",
     "mb_bulletin_2019"
    ],
-   "n": "Hermosa–San Jose line in Bataan, the main path for power from the Bataan coal plants into Metro Manila."
+   "n": "Hermosa–San Jose line in Bataan, the main path for Bataan power into Metro Manila."
   },
   "pw2.capas_erc": {
-   "v": "₱2.59 billion, approved December 2024 for completion by November 2026",
+   "v": "₱2.59 billion, approved by the ERC in December 2024",
    "t": "M",
    "d": "2024-12-12",
    "s": [
     "philstar_capas_erc"
-   ]
+   ],
+   "n": "No published completion date for this substation was found."
   },
   "pw2.capas_spec": {
    "v": "two 300 MVA 230/69 kV transformers and a 14 km line from Concepcion",
    "t": "M",
-   "d": "2023-02-10",
+   "d": "2024-12-11",
    "s": [
     "mb_capas_spec"
    ]
@@ -3676,7 +3537,7 @@
    "s": [
     "mb_acen_clark"
    ],
-   "n": "ACEN chief executive's view."
+   "n": "ACEN chief executive view. UNVERIFIED: the source page could not be reopened during the December 2026 audit."
   },
   "pw2.doe_embedded": {
    "v": "embedded generation inside the zone, contingent on locators committing for 20 years",
@@ -3689,7 +3550,7 @@
   "pw2.lng_pipe": {
    "v": "BCDA asked a developer to study an LNG pipeline to New Clark City",
    "t": "P",
-   "d": "2026-07-30",
+   "d": "2026-06-22",
    "s": [
     "inq_ps_lngpipe"
    ]
@@ -3704,37 +3565,22 @@
   },
   "pw2.rate_avg": {
    "v": "₱12.43 per kWh (June 2026)",
-   "t": "D",
+   "t": "M",
    "d": "2026-07-21",
    "s": [
     "philstar_asean_rate",
-    "pp_asean_rate",
-    "gpp_ph"
+    "pp_asean_rate"
    ],
-   "pos": [
-    {
-     "who": "DOE regional comparison",
-     "v": "₱12.43, about ₱0.09 above Singapore"
-    },
-    {
-     "who": "DOE domestic monitoring",
-     "v": "₱12.24 national average residential"
-    },
-    {
-     "who": "GlobalPetrolPrices, Q1 2026",
-     "v": "Singapore higher by about US$0.02"
-    }
-   ],
-   "n": "DOE said the Philippines was highest in Southeast Asia 'only for the month of June'."
+   "n": "DOE average power price used in its regional comparison; DOE put the national average residential rate at ₱12.24. DOE said the Philippines was highest in Southeast Asia only for June."
   },
   "pw2.rate_biz": {
    "v": "₱9.15 per kWh",
    "t": "E",
-   "d": "2025-12-31",
+   "d": "2025-06-30",
    "s": [
     "gpp_ph"
    ],
-   "n": "Business tariff, December 2025."
+   "n": "Business tariff, June 2025."
   },
   "pw2.meralco_oct": {
    "v": "₱15.06 per kWh",
@@ -3802,13 +3648,15 @@
    "x": 7.79
   },
   "pw2.wesm_jun": {
-   "v": "₱9.56",
+   "v": "₱9.54",
    "t": "M",
-   "d": "2026-07-08",
+   "d": "2026-08-06",
    "s": [
-    "iemop_jun"
+    "iemop_jun",
+    "iemop_jul"
    ],
-   "x": 9.56
+   "x": 9.54,
+   "n": "First reported as ₱9.56; IEMOP revised it in its July report."
   },
   "pw2.wesm_jul": {
    "v": "₱8.31",
@@ -3839,21 +3687,10 @@
   },
   "pw2.coal25": {
    "v": "about 57% of 2025 generation",
-   "t": "D",
+   "t": "M",
    "d": "2026-05-25",
    "s": [
-    "pp_re25",
-    "star_coal_556"
-   ],
-   "pos": [
-    {
-     "who": "DOE (via Power Philippines)",
-     "v": "57%"
-    },
-    {
-     "who": "Column citing official data",
-     "v": "55.6%"
-    }
+    "pp_re25"
    ]
   },
   "pw2.re25": {
@@ -3923,10 +3760,11 @@
   "pw2.mterra_p1": {
    "v": "1,373 MW solar and 825 MW / 3,300 MWh battery energized",
    "t": "M",
-   "d": "2026-07-26",
+   "d": "2026-07-14",
    "s": [
     "tribune_mterra_p1"
-   ]
+   ],
+   "n": "Developer-sponsored article; AC or DC basis not stated."
   },
   "pw2.mterra_cod": {
    "v": "600 MWac under contract to Meralco from 26 August 2026",
@@ -3968,7 +3806,7 @@
   "pw2.lng_cap": {
    "v": "about 8.26 million tonnes a year across two terminals",
    "t": "M",
-   "d": "2026-01-01",
+   "d": "2025-06-20",
    "s": [
     "ita_lng"
    ]
@@ -3991,7 +3829,7 @@
    "n": "DOE estimate of data center demand."
   },
   "dc2.size_bmi": {
-   "v": "about 140 MW installed",
+   "v": "about 140 MW live",
    "t": "E",
    "d": "2026-09-28",
    "s": [
@@ -4010,21 +3848,31 @@
   "dc2.size_dcap": {
    "v": "about 320 MW, about a third of it in use",
    "t": "E",
-   "d": "2025-12-31",
+   "d": "2025-12-23",
    "s": [
     "gtai_dc"
    ],
    "n": "Data Center Association of the Philippines, 2025."
   },
   "dc2.size_dcph_it": {
-   "v": "473 MW of IT power capacity",
-   "t": "E",
+   "v": "nearly 500 MW (members' combined, per DICT) or 473 MW (DCPH target)",
+   "t": "D",
    "d": "2026-02-25",
    "s": [
     "mb_dict_18gw",
     "star_dcph"
    ],
-   "n": "Aggregate capacity of the operators' association members; the same group calls 473 MW its 2028 figure in another release."
+   "n": "Neither source calls the figure IT power.",
+   "pos": [
+    {
+     "who": "DICT, via Manila Bulletin (25 Feb 2026)",
+     "v": "nearly 500 MW, combined capacity of DCPH members"
+    },
+    {
+     "who": "DCPH, via Philstar (26 Feb 2026)",
+     "v": "473 MW target, about three times current capacity, over the next two years"
+    }
+   ]
   },
   "dc2.size_mordor": {
    "v": "632.8 MW (2025)",
@@ -4037,12 +3885,13 @@
   },
   "dc2.size_ai": {
    "v": "about 50 MW of AI-oriented capacity",
-   "t": "M",
+   "t": "P",
    "d": "2026-09-08",
    "s": [
-    "inq_paiim"
+    "inq_paiim",
+    "technode_bmi"
    ],
-   "n": "Masterplan baseline; essentially one facility, PLDT's VITRO Santa Rosa."
+   "n": "Masterplan baseline. BMI separately lists PLDT's VITRO Santa Rosa as a 50 MW operational site; that the baseline is this one facility is an inference."
   },
   "dc2.pipe_bmi": {
    "v": "43 MW under construction and 221 MW planned",
@@ -4070,12 +3919,13 @@
    ]
   },
   "dc2.fc_tz": {
-   "v": "under 1 GW by 2035 (another estimate: 1.3 GW load by 2030)",
+   "v": "under 1 GW by 2035",
    "t": "E",
-   "d": "2026-06-01",
+   "d": "2026-01-16",
    "s": [
     "eco_tz"
-   ]
+   ],
+   "n": "Wood Mackenzie, as cited by Eco-Business."
   },
   "dc2.fc_dict18": {
    "v": "18 GW over the next decade",
@@ -4092,7 +3942,8 @@
    "d": "2025-12-31",
    "s": [
     "gtai_dc"
-   ]
+   ],
+   "n": "GTAI reports 1,500 MW by 2028; Manila Bulletin (25 Feb 2026) reports 1.5 GW by the end of 2027."
   },
   "dc2.growth": {
    "v": "about 70% a year",
@@ -4101,7 +3952,7 @@
    "s": [
     "mb_pe2_70"
    ],
-   "n": "Growth rate of data center power use cited by the Philippine Energy Efficiency Alliance."
+   "n": "Reported by Manila Bulletin in a story on the Philippine Energy Efficiency Alliance's warning; the source of the figure is not stated."
   },
   "dc2.paiim_cost": {
    "v": "$34.4 billion, of which $14.6 billion for AI compute and data centers",
@@ -4117,7 +3968,8 @@
    "d": "2026-09-08",
    "s": [
     "inq_paiim"
-   ]
+   ],
+   "n": "The two parts add to $34.5 billion, $0.1 billion more than the stated total."
   },
   "dc2.paiim_new": {
    "v": "$16.3 billion",
@@ -4149,16 +4001,16 @@
    "n": "Masterplan infrastructure jobs divided by its 1.5 GW target. The masterplan's category may include construction and work outside data centers."
   },
   "dc2.jobs_ratio": {
-   "v": "about 80–105 times",
+   "v": "about 104 times",
    "t": "X",
    "d": "2026-12-12",
    "s": [
     "star_my_paiim",
     "fww_jobs"
    ],
-   "x": 77.8,
-   "calc": "F('dc2.jobs_implied')/1.5",
-   "n": "Implied jobs per MW against Virginia's measured 1.1–1.5 permanent jobs per MW."
+   "x": 104.2,
+   "calc": "F('dc2.jobs_implied')/F('dc.jobs_mw')",
+   "n": "Implied jobs per MW against Virginia's measured 1.12 permanent jobs per MW."
   },
   "dc2.hyperscalers": {
    "v": "two US hyperscalers each weighing about 200 MW over five years",
@@ -4187,9 +4039,9 @@
    "n": "DAMAC Digital's planned facility."
   },
   "dc2.stt": {
-   "v": "32 MW energized at Fairview, toward 128 MW nationally",
+   "v": "32 MW energized at its flagship Philippine campus, toward 128 MW",
    "t": "M",
-   "d": "2026-10-01",
+   "d": "2026-08-04",
    "s": [
     "insider_stt"
    ]
@@ -4214,16 +4066,17 @@
   "dc2.johor_live": {
    "v": "1,110 MW live",
    "t": "E",
-   "d": "2026-10-20",
+   "d": "2026-01-01",
    "s": [
     "capacity_johor"
    ],
-   "x": 1110
+   "x": 1110,
+   "n": "Live at the start of 2026 (Knight Frank, via Capacity Media)."
   },
   "dc2.johor_pipe": {
    "v": "8,542 MW pipeline, 0.7% colocation vacancy",
    "t": "E",
-   "d": "2026-10-20",
+   "d": "2026-11-05",
    "s": [
     "capacity_johor"
    ]
@@ -4238,18 +4091,18 @@
    "n": "BMI's whole-Malaysia figure is lower than another source's Johor-only figure; methods differ."
   },
   "dc2.my_reject": {
-   "v": "about 30% of proposed projects rejected; new non-AI facilities restricted since February 2026",
+   "v": "about 30% of proposed projects reportedly rejected; new non-AI facilities largely halted since about 2024, confirmed by the Prime Minister in February 2026",
    "t": "E",
    "d": "2026-10-23",
    "s": [
     "bt_bmi_my",
-    "bt_bmi_johor"
+    "malaymail_my"
    ]
   },
   "dc2.my_2030": {
    "v": "8.39 GW",
    "t": "P",
-   "d": "2026-10-20",
+   "d": "2026-11-05",
    "s": [
     "capacity_johor"
    ],
@@ -4258,16 +4111,16 @@
   "dc2.peers_2025": {
    "v": "Indonesia 514 MW, Malaysia 640 MW, Singapore 1,400 MW",
    "t": "E",
-   "d": "2025-05-01",
+   "d": "2025-04-30",
    "s": [
     "inq_ph_vs_peers"
    ],
-   "n": "Same-source comparison, 2025, when the Philippines was put at 182 MW."
+   "n": "Same-source comparison, April 2025, when the Philippines was put at 182 MW. The article does not attribute the figures."
   },
   "dc2.ph_2025": {
    "v": "182 MW",
    "t": "E",
-   "d": "2025-05-01",
+   "d": "2025-04-30",
    "s": [
     "inq_ph_vs_peers"
    ],
@@ -4286,9 +4139,9 @@
    "n": "Johor's live capacity alone against the whole Philippines (different sources and years; order of magnitude only)."
   },
   "dc2.capex_tnw": {
-   "v": "$7–11 million per MW",
+   "v": "$7–11 million per MW in Southeast Asia; $6–7 million in the Philippines",
    "t": "E",
-   "d": "2026-06-01",
+   "d": "2026-08-25",
    "s": [
     "tnw_capex"
    ],
@@ -4322,16 +4175,14 @@
    ]
   },
   "dc2.ph_gen24": {
-   "v": "about 127 TWh",
-   "t": "X",
+   "v": "about 126.9 TWh",
+   "t": "M",
    "d": "2024-12-31",
    "s": [
-    "rigzone_coal24",
     "doe_situationer"
    ],
-   "x": 127,
-   "calc": "79.4/0.625",
-   "n": "2024 coal generation (about 79.4 TWh) divided by coal's 62.5% share."
+   "x": 126.9,
+   "n": "DOE total gross generation, 2024 (126,940,827 MWh), as reported by Gulf News."
   },
   "dc2.gw15_twh": {
    "v": "about 17 TWh a year",
@@ -4352,9 +4203,70 @@
     "benchmarks_file",
     "rigzone_coal24"
    ],
-   "x": 13.4,
+   "x": 13.46,
    "calc": "F('dc2.gw15_twh')/F('dc2.ph_gen24')*100",
    "n": "Masterplan target's annual energy against 2024 national generation."
+  },
+  "pk.no_fab": {
+   "v": "no front-end semiconductor fabrication facility set up in the Philippines to date",
+   "t": "M",
+   "d": "2024-12-01",
+   "s": [
+    "oecd_atp"
+   ]
+  },
+  "pk.amkor_energy": {
+   "v": "about 2,025 GWh (7.29 million GJ)",
+   "t": "M",
+   "d": "2024-12-31",
+   "s": [
+    "amkor_cr"
+   ],
+   "n": "Amkor's total energy consumed in 2024, across its sites in 11 countries."
+  },
+  "pk.amkor_water": {
+   "v": "about 16.0 million m³",
+   "t": "M",
+   "d": "2024-12-31",
+   "s": [
+    "amkor_cr"
+   ],
+   "n": "Amkor's total water withdrawn in 2024."
+  },
+  "cc.ngcc_stage": {
+   "v": "early commercial deployment stage",
+   "t": "E",
+   "d": "2026-05-01",
+   "s": [
+    "gccsi_ngcc"
+   ],
+   "n": "Global CCS Institute's description of gas combined-cycle plants with capture."
+  },
+  "dc2.fc_wc": {
+   "v": "above 1 GW by the end of the decade",
+   "t": "E",
+   "d": "2026-02-01",
+   "s": [
+    "whitecase_ph"
+   ],
+   "n": "White & Case forecast of capacity."
+  },
+  "cmp.capex.vn": {
+   "v": "$8.32/W (Ho Chi Minh City)",
+   "t": "E",
+   "d": "2026-10-29",
+   "s": [
+    "tt_2026"
+   ]
+  },
+  "ps.s4570_auth": {
+   "v": "$500 million for FY2026–2031",
+   "t": "P",
+   "d": "2026-07-27",
+   "s": [
+    "govinfo_s4570"
+   ],
+   "n": "Authorization, not appropriation, for a program that 'may support Pax Silica'; the bill has not been enacted."
   }
  },
  "sources": {
@@ -4460,8 +4372,8 @@
    "pub": "HRD / HCAmag (Cavell research)",
    "title": "AI was supposed to gut the outsourcing industry. So far, it hasn't",
    "url": "https://hcamag.com/us/specialization/change-management/ai-was-supposed-to-gut-the-outsourcing-industry-so-far-it-hasnt/585585",
-   "date": "2026-07-20",
-   "acc": "2026-12-11"
+   "date": "2026-08-10",
+   "acc": "2026-12-12"
   },
   "stanford_canaries": {
    "pub": "Stanford Digital Economy Lab",
@@ -4474,8 +4386,8 @@
    "pub": "International Labour Organization",
    "title": "Generative AI and jobs in the Philippines: labour market exposure and policy implications",
    "url": "https://www.ilo.org/publications/generative-ai-and-jobs-philippines-labour-market-exposure-and-policy",
-   "date": "2026-03-01",
-   "acc": "2026-12-11"
+   "date": "2026-02-05",
+   "acc": "2026-12-12"
   },
   "ilo_asean_blog": {
    "pub": "International Labour Organization",
@@ -4502,8 +4414,8 @@
    "pub": "Philippine Institute for Development Studies",
    "title": "AI threatens entry-level jobs, exposes PH readiness gaps: experts",
    "url": "https://pids.gov.ph/details/news/press-releases/ai-threatens-entry-level-jobs-exposes-ph-readiness-gaps-experts",
-   "date": "2026-05-01",
-   "acc": "2026-12-11"
+   "date": "2026-05-12",
+   "acc": "2026-12-12"
   },
   "bhrrc_remotasks": {
    "pub": "Business & Human Rights Resource Centre (Washington Post report)",
@@ -4599,10 +4511,9 @@
   "inq_bcda_power": {
    "pub": "Inquirer Business",
    "title": "BCDA names ACWA Power, I Squared, Maharlika for New Clark City power (Zapanta)",
-   "url": "https://business.inquirer.net/",
+   "url": "https://business.inquirer.net/?p=596398",
    "date": "2026-06-22",
-   "acc": "2026-08-26",
-   "exact": false
+   "acc": "2026-12-12"
   },
   "mb_ngcp_capas": {
    "pub": "Manila Bulletin",
@@ -4613,11 +4524,10 @@
   },
   "mb_foxconn": {
    "pub": "Manila Bulletin (Derco Rosal)",
-   "title": "Finance Secretary Go names Foxconn as prospective anchor locator",
-   "url": "https://mb.com.ph/",
+   "title": "Foxconn to anchor first US-led Pax Silica tech hub in Clark: Go",
+   "url": "https://mb.com.ph/2026/07/07/foxconn-to-anchor-first-us-led-pax-silica-tech-hub-in-clarkgo",
    "date": "2026-07-07",
-   "acc": "2026-08-19",
-   "exact": false
+   "acc": "2026-12-12"
   },
   "philstar_99yr": {
    "pub": "Philstar (Renalyn Ramirez)",
@@ -4682,8 +4592,8 @@
    "pub": "ISEAS–Yusof Ishak Institute (Cha Hae Won)",
    "title": "The struggle for subsea cable supremacy in Southeast Asia",
    "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2025-21-the-struggle-for-subsea-cable-supremacy-in-southeast-asia-asean-relying-on-diverse-suppliers-by-cha-hae-won/",
-   "date": "2025-03-01",
-   "acc": "2026-12-11"
+   "date": "2025-03-14",
+   "acc": "2026-12-12"
   },
   "star_vn_cables": {
    "pub": "The Star (Reuters)",
@@ -4711,7 +4621,7 @@
    "title": "Chinese vs. U.S. network infrastructure in Asia, from cloud to cables",
    "url": "https://blog.telegeography.com/chinese-vs-us-network-infrastructure-in-asia-from-cloud-to-cables",
    "date": "2024-10-17",
-   "acc": "2026-12-11"
+   "acc": "2026-12-12"
   },
   "eli_water": {
    "pub": "Environmental Law Institute (LBNL data)",
@@ -4752,15 +4662,15 @@
    "pub": "Measured AI (analyst newsletter, not audited)",
    "title": "Microsoft Fairwater Atlanta data center",
    "url": "https://measuredai.substack.com/p/microsoft-fairwater-atlanta-data-center",
-   "date": "2026-01-01",
-   "acc": "2026-08-11"
+   "date": "2026-06-02",
+   "acc": "2026-12-12"
   },
   "eesi_water": {
    "pub": "Environmental and Energy Study Institute",
    "title": "Data centers and water consumption",
    "url": "https://www.eesi.org/articles/view/data-centers-and-water-consumption",
-   "date": "2025-01-01",
-   "acc": "2026-08-11"
+   "date": "2025-06-25",
+   "acc": "2026-12-12"
   },
   "dcd_chile": {
    "pub": "DatacenterDynamics",
@@ -4773,15 +4683,15 @@
    "pub": "Uptime Institute via Data Center Knowledge",
    "title": "AI drives data center uncertainty in Uptime's 2026 survey",
    "url": "https://www.datacenterknowledge.com/ai-data-centers/ai-drives-data-center-uncertainty-in-uptime-s-2026-survey",
-   "date": "2026-06-01",
-   "acc": "2026-08-11"
+   "date": "2026-07-31",
+   "acc": "2026-12-12"
   },
   "buildinc": {
    "pub": "Build.inc",
    "title": "Training vs inference data center design differences",
    "url": "https://build.inc/insights/training-vs-inference-data-center-design-differences",
-   "date": "2025-01-01",
-   "acc": "2026-08-11"
+   "date": "2026-06-22",
+   "acc": "2026-12-12"
   },
   "fww_jobs": {
    "pub": "Food & Water Watch",
@@ -4892,8 +4802,8 @@
    "pub": "NBC Washington",
    "title": "As data centers proliferate, neighbors knock the noise",
    "url": "https://www.nbcwashington.com/news/local/northern-virginia/as-data-centers-proliferate-neighbors-knock-the-noise/3155887/",
-   "date": "2022-09-07",
-   "acc": "2026-12-11"
+   "date": "2022-09-13",
+   "acc": "2026-12-12"
   },
   "wjla_noise": {
    "pub": "WJLA",
@@ -4913,8 +4823,8 @@
    "pub": "JLL",
    "title": "How to assess a property's data center potential",
    "url": "https://www.jll.com/en-us/insights/how-to-assess-a-propertys-data-center-potential",
-   "date": "2025-01-01",
-   "acc": "2026-08-15"
+   "date": "2026-09-18",
+   "acc": "2026-12-12"
   },
   "siting_file": {
    "pub": "Project research file (operator and BCDA releases)",
@@ -5060,8 +4970,8 @@
    "pub": "Enki AI (secondary)",
    "title": "Diesel generator demand, 104-week lead times",
    "url": "https://enkiai.com/data-center/backup-generators-hyperscale-market/",
-   "date": "2026-01-01",
-   "acc": "2026-12-11"
+   "date": "2026-06-08",
+   "acc": "2026-12-12"
   },
   "dcf_generac": {
    "pub": "Data Center Frontier",
@@ -5109,8 +5019,8 @@
    "pub": "VERA Files",
    "title": "Fact sheet: The sleeping power giant — Bataan Nuclear Power Plant",
    "url": "https://verafiles.org/articles/vera-files-fact-sheet-sleeping-power-giant-bataan-nuclear-po",
-   "date": "2022-01-01",
-   "acc": "2026-08-15"
+   "date": "2020-10-25",
+   "acc": "2026-12-12"
   },
   "nei_bnpp": {
    "pub": "Nuclear Engineering International",
@@ -5151,8 +5061,8 @@
    "pub": "Utility Dive (Carbon Direct white paper)",
    "title": "Carbon capture a possible data center solution",
    "url": "https://www.utilitydive.com/news/carbon-capture-possible-data-center-solution/743744",
-   "date": "2025-01-01",
-   "acc": "2026-12-11"
+   "date": "2025-03-31",
+   "acc": "2026-12-12"
   },
   "icef_diesel": {
    "pub": "ICEF Sustainable Data Centers Roadmap",
@@ -5165,8 +5075,8 @@
    "pub": "Environment+Energy Leader",
    "title": "Sabey tests renewable diesel for data center backup power",
    "url": "https://www.environmentenergyleader.com/articles/45511-sabey-tests-renewable-diesel-for-data-center-backup-power",
-   "date": "2026-01-01",
-   "acc": "2026-12-11"
+   "date": "2026-11-09",
+   "acc": "2026-12-12"
   },
   "cat_hvo": {
    "pub": "Caterpillar",
@@ -5186,8 +5096,8 @@
    "pub": "World Nuclear News",
    "title": "OPG set to revise timeline and cost of first SMR unit",
    "url": "https://www.world-nuclear-news.org/articles/opg-to-revise-timeline-and-cost-of-first-smr-unit",
-   "date": "2026-10-01",
-   "acc": "2026-12-11"
+   "date": "2026-11-11",
+   "acc": "2026-12-12"
   },
   "oilprice_smr": {
    "pub": "OilPrice.com",
@@ -5235,15 +5145,15 @@
    "pub": "EE Times Asia",
    "title": "A look at the current Philippine electronics manufacturing landscape",
    "url": "https://www.eetasia.com/a-look-at-the-current-philippine-electronics-manufacturing-landscape-part-1/",
-   "date": "2020-01-01",
-   "acc": "2026-08-11"
+   "date": "2019-12-04",
+   "acc": "2026-12-12"
   },
   "eetimes_ap": {
    "pub": "EE Times",
    "title": "Understanding the big spend on advanced packaging facilities",
    "url": "https://www.eetimes.com/understanding-the-big-spend-on-advanced-packaging-facilities/",
-   "date": "2023-01-01",
-   "acc": "2026-08-11"
+   "date": "2023-10-20",
+   "acc": "2026-12-12"
   },
   "kenanga_ap": {
    "pub": "Kenanga Research",
@@ -5291,8 +5201,8 @@
    "pub": "Rest of World",
    "title": "Chipmaking in the Philippines: automation and employment",
    "url": "https://restofworld.org/2024/chipmaking-philippines-automation-employment/",
-   "date": "2024-06-01",
-   "acc": "2026-08-11"
+   "date": "2024-10-08",
+   "acc": "2026-12-12"
   },
   "amkor_cr": {
    "pub": "Amkor Technology",
@@ -5319,8 +5229,8 @@
    "pub": "Dallas Innovates",
    "title": "NVIDIA, Wistron kick off AI supercomputer factory in Fort Worth",
    "url": "https://dallasinnovates.com/nvidia-wistron-kick-off-start-of-ai-supercomputer-factory-in-fort-worth/",
-   "date": "2025-08-01",
-   "acc": "2026-08-11"
+   "date": "2026-07-21",
+   "acc": "2026-12-12"
   },
   "mbn_foxconn_mx": {
    "pub": "Mexico Business News",
@@ -5332,16 +5242,16 @@
   "semix_fab": {
    "pub": "SemiconductorX",
    "title": "Semiconductor fabs",
-   "url": "https://semiconductorx.com/semiconductor-fabs.php",
+   "url": "https://semiconductorx.com/fabs-leading-edge.php",
    "date": "2025-01-01",
-   "acc": "2026-08-11"
+   "acc": "2026-12-12"
   },
   "crn_intel_my": {
    "pub": "CRN Asia",
    "title": "Intel's Malaysian packaging complex set for first phase operation",
    "url": "https://www.crnasia.com/news/2026/components-and-peripherals/intel-s-malaysian-packaging-complex-set-for-first-phase-oper",
-   "date": "2026-01-01",
-   "acc": "2026-08-11"
+   "date": "2026-03-18",
+   "acc": "2026-12-12"
   },
   "sia_jobs": {
    "pub": "Semiconductor Industry Association / Oxford Economics",
@@ -5389,8 +5299,8 @@
    "pub": "IBTimes UK",
    "title": "Ten PhilSA engineers complete rocket training; launch-site requirements",
    "url": "https://www.ibtimes.co.uk/marcos-philippines-spacex-launch-site-island-reports-1833592",
-   "date": "2026-10-30",
-   "acc": "2026-12-11"
+   "date": "2026-11-20",
+   "acc": "2026-12-12"
   },
   "master_index": {
    "pub": "Project research file",
@@ -5424,8 +5334,8 @@
    "pub": "Digital in Asia",
    "title": "Who is building AI data centres in Southeast Asia in 2026",
    "url": "https://digitalinasia.com/southeast-asia-ai-data-centre-boom/",
-   "date": "2026-06-01",
-   "acc": "2026-08-11"
+   "date": "2026-04-08",
+   "acc": "2026-12-12"
   },
   "waico_c18": {
    "pub": "Project corrections log C-18 (PRC State Council, Xinhua, CGTN)",
@@ -5446,7 +5356,7 @@
    "pub": "Newswav (Philippine press report)",
    "title": "Nepomuceno to replace Bingcang as BCDA president",
    "url": "https://newswav.com/article/nepomuceno-to-replace-bingcang-as-bcda-president-A2611_POwn1R",
-   "date": "2026-11-11",
+   "date": "2026-11-13",
    "acc": "2026-12-12"
   },
   "context_nomove": {
@@ -5460,7 +5370,7 @@
    "pub": "GMA News",
    "title": "No funding for Pax Silica in BCDA's proposed 2027 budget",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1010732/no-funding-for-pax-silica-in-bcda-s-proposed-2027-budget/story/",
-   "date": "2026-12-01",
+   "date": "2026-11-25",
    "acc": "2026-12-12"
   },
   "philstar_lbi_2017": {
@@ -5474,14 +5384,14 @@
    "pub": "Inquirer Technology",
    "title": "PH internet deal with Facebook a go by September 2020 — DICT",
    "url": "https://technology.inquirer.net/?p=99611",
-   "date": "2020-06-01",
+   "date": "2020-05-18",
    "acc": "2026-12-12"
   },
   "subnet_lbi_strait": {
    "pub": "SubmarineNetworks",
    "title": "Facebook secures cable landing station for PLCN in the Philippines",
    "url": "https://www.submarinenetworks.com/en/systems/trans-pacific/plcn/facebook-secures-cable-landing-station-for-plcn-in-the-philippines",
-   "date": "2017-11-16",
+   "date": "2017-11-21",
    "acc": "2026-12-12"
   },
   "bcda_infinivan_poro": {
@@ -5516,7 +5426,7 @@
    "pub": "SubmarineNetworks",
    "title": "PLDT to activate Jupiter cable system in July 2022",
    "url": "https://www.submarinenetworks.com/en/systems/trans-pacific/jupiter/pldt-to-activate-jupiter-cable-system-in-july-2022",
-   "date": "2022-06-24",
+   "date": "2022-06-29",
    "acc": "2026-12-12"
   },
   "star_jupiter_hyperscalers": {
@@ -5537,7 +5447,7 @@
    "pub": "SubTel Forum",
    "title": "PLDT boosts international data capacity by 33% with new Apricot subsea cable deployment",
    "url": "https://subtelforum.com/pldt-expands-capacity-33-with-apricot/",
-   "date": "2025-03-13",
+   "date": "2025-03-14",
    "acc": "2026-12-12"
   },
   "mb_pldt_adc": {
@@ -5550,7 +5460,7 @@
   "dgtl_tpu": {
    "pub": "Dgtl Infra",
    "title": "Google's TPU subsea cable: landing parties and owners",
-   "url": "https://dgtlinfra.com/?p=23790",
+   "url": "https://dgtlinfra.com/tpu-subsea-cable/",
    "date": "2023-05-16",
    "acc": "2026-12-12"
   },
@@ -5579,7 +5489,7 @@
    "pub": "Light Reading",
    "title": "New subsea cables boost intra-Asia connectivity",
    "url": "https://www.lightreading.com/cable-technology/new-subsea-cables-boost-intra-asia-connectivity",
-   "date": "2026-06-01",
+   "date": "2026-07-28",
    "acc": "2026-12-12"
   },
   "subnet_ph_stations": {
@@ -5607,7 +5517,7 @@
    "pub": "Light Reading",
    "title": "Philippine telcos pool resources for $500M domestic subsea cable system",
    "url": "https://www.lightreading.com/cable-technology/philippine-telcos-pool-resources-for-500m-domestic-subsea-cable-system",
-   "date": "2026-02-01",
+   "date": "2026-08-03",
    "acc": "2026-12-12"
   },
   "pco_nfb1": {
@@ -5628,7 +5538,7 @@
    "pub": "US International Trade Administration",
    "title": "Philippines digital infrastructure (market intelligence)",
    "url": "https://www.trade.gov/market-intelligence/philippines-digital-infrastructure",
-   "date": "2026-07-01",
+   "date": "2026-07-06",
    "acc": "2026-12-12"
   },
   "pwc_kpa": {
@@ -5641,15 +5551,15 @@
   "bakermck_kpa": {
    "pub": "Baker McKenzie",
    "title": "Konektadong Pinoy Act, which removes the franchise requirement for data transmission industry participants, lapses into law",
-   "url": "https://insightplus.bakermckenzie.com/bm/data-technology/philippines-konektadong-pinoy-act-which-removes-the-franchise-requirement-for-data-transmission-industry-participants-lapses-into-law",
-   "date": "2025-08-28",
+   "url": "https://connectontech.bakermckenzie.com/philippines-konektadong-pinoy-act-which-removes-the-franchise-requirement-for-data-transmission-industry-participants-lapses-into-law/",
+   "date": "2025-08-26",
    "acc": "2026-12-12"
   },
   "subnet_kpa_landing": {
    "pub": "SubmarineNetworks",
    "title": "How regulatory liberalization is fueling the Philippines' digital infrastructure boom",
    "url": "https://www.submarinenetworks.com/en/stations/asia/philippines/how-regulatory-liberalization-is-fueling-the-philippines%E2%80%99-digital-infrastructure-boom",
-   "date": "2026-04-01",
+   "date": "2026-08-09",
    "acc": "2026-12-12"
   },
   "spglobal_pts26": {
@@ -5684,14 +5594,14 @@
    "pub": "Developing Telecoms",
    "title": "PLDT and its subsidiaries boost data centre and cable connectivity",
    "url": "https://www.developingtelecoms.com/telecom-technology/data-centres-networks/15271-pldt-and-its-subsidiaries-boost-data-centre-and-cable-connectivity.html",
-   "date": "2023-05-01",
+   "date": "2023-07-20",
    "acc": "2026-12-12"
   },
   "asti_davao_grs": {
    "pub": "DOST-ASTI",
    "title": "DOST-ASTI inaugurates Davao Ground Receiving Station",
    "url": "https://asti.dost.gov.ph/?p=13211",
-   "date": "2019-11-15",
+   "date": "2019-11-08",
    "acc": "2026-12-12"
   },
   "philsa_roots": {
@@ -5712,7 +5622,7 @@
    "pub": "Inquirer Business",
    "title": "Converge to lease fiber, earth station to SpaceX",
    "url": "https://business.inquirer.net/?p=341024",
-   "date": "2021-12-01",
+   "date": "2022-02-16",
    "acc": "2026-12-12"
   },
   "nasa_lsp_services": {
@@ -5816,8 +5726,8 @@
   "mb_capas_spec": {
    "pub": "Manila Bulletin",
    "title": "ERC approves P2.6-billion Capas substation project",
-   "url": "https://mb.com.ph/2023/2/10/erc-approves-p2-6-billion-capas-substation-project",
-   "date": "2023-02-10",
+   "url": "https://mb.com.ph/2024/12/11/erc-approves-p2-6-billion-capas-substation-project",
+   "date": "2024-12-11",
    "acc": "2026-12-12"
   },
   "mb_ngcp_7b": {
@@ -5852,7 +5762,7 @@
    "pub": "Inquirer Business",
    "title": "Pax Silica's mammoth power needs draw Maharlika, foreign interest",
    "url": "https://business.inquirer.net/?p=596398",
-   "date": "2026-07-30",
+   "date": "2026-06-22",
    "acc": "2026-12-12"
   },
   "philstar_asean_rate": {
@@ -5928,7 +5838,7 @@
   "iemop_jul": {
    "pub": "IEMOP",
    "title": "July 2026 WESM prices ease as Visayas market conditions improve",
-   "url": "https://iemop.ph/",
+   "url": "https://www.iemop.ph/?p=330284",
    "date": "2026-08-06",
    "acc": "2026-12-12"
   },
@@ -6048,7 +5958,7 @@
    "pub": "US International Trade Administration",
    "title": "Philippines liquefied natural gas market",
    "url": "https://www.trade.gov/market-intelligence/philippines-liquefied-natural-gas-market",
-   "date": "2026-01-01",
+   "date": "2025-06-20",
    "acc": "2026-12-12"
   },
   "reuters_lng60": {
@@ -6146,7 +6056,7 @@
    "pub": "InsiderPH",
    "title": "STT GDC scaling PH data center capacity to 128 MW",
    "url": "https://insiderph.com/stt-gdc-scaling-ph-data-center-capacity-to-128-mw",
-   "date": "2026-10-01",
+   "date": "2026-08-04",
    "acc": "2026-12-12"
   },
   "mb_pldt_100mw": {
@@ -6160,7 +6070,7 @@
    "pub": "Capacity Media",
    "title": "Malaysia's data centre ceiling",
    "url": "https://capacityglobal.com/news/malaysias-data-centre-ceiling/",
-   "date": "2026-10-20",
+   "date": "2026-11-05",
    "acc": "2026-12-12"
   },
   "bt_bmi_my": {
@@ -6188,14 +6098,14 @@
    "pub": "Eco-Business",
    "title": "High costs, higher risks: can the Philippines power its data centre hub ambitions?",
    "url": "https://www.eco-business.com/news/high-costs-higher-risks-can-the-philippines-power-its-data-centre-hub-ambitions",
-   "date": "2026-06-01",
+   "date": "2026-01-16",
    "acc": "2026-12-12"
   },
   "tnw_capex": {
    "pub": "The Next Web",
    "title": "Southeast Asia is planning four times the data centre capacity it runs",
    "url": "https://thenextweb.com/news/southeast-asia-data-centre-investment-malaysia-johor-2031",
-   "date": "2026-06-01",
+   "date": "2026-08-25",
    "acc": "2026-12-12"
   },
   "chambers_createmore": {
@@ -6238,6 +6148,258 @@
    "title": "Philippines says over 1 GW of power capacity added in 2025",
    "url": "https://www.rigzone.com/news/philippines_says_over_1_gw_of_power_capacity_added_in_2025-01-jan-2026-182663-article/",
    "date": "2026-01-01",
+   "acc": "2026-12-12"
+  },
+  "ngcp_hsj_2024": {
+   "pub": "NGCP",
+   "title": "Mariveles-Hermosa-San Jose 500kV line now at full 8,000MW capacity",
+   "url": "https://www.ngcp.ph/article?cid=16897",
+   "date": "2024-06-25",
+   "acc": "2026-12-12"
+  },
+  "gma_yellow_apr16": {
+   "pub": "GMA News",
+   "title": "Luzon power grid under yellow alert",
+   "url": "https://www.gmanetwork.com/news/money/economy/984192/luzon-power-grid-yellow-alert/story/",
+   "date": "2026-04-16",
+   "acc": "2026-12-12"
+  },
+  "mb_eeri_2025": {
+   "pub": "Manila Bulletin",
+   "title": "EERI's natural gas plant delayed amid other facilities back online",
+   "url": "https://mb.com.ph/2025/3/31/eeri-s-natural-gas-plant-delayed-amid-other-facilities-back-online",
+   "date": "2025-03-31",
+   "acc": "2026-12-12"
+  },
+  "devtel_seah2x_rfs": {
+   "pub": "Developing Telecoms (HMN Tech)",
+   "title": "SEA-H2X cable linking China and Southeast Asia is ready for service",
+   "url": "https://developingtelecoms.com/telecom-technology/optical-fixed-networks/20328-sea-h2x-cable-linking-china-and-southeast-asia-is-ready-for-service.html",
+   "date": "2026-06-02",
+   "acc": "2026-12-12"
+  },
+  "mgb_mis": {
+   "pub": "Mines and Geosciences Bureau",
+   "title": "Mineral Industry Statistics 2022–2024",
+   "url": "https://mgb.gov.ph/attachments/article/162/2022to2024-MIS-as-of-MAR11-2025-final%20for%20posting.pdf",
+   "date": "2025-03-11",
+   "acc": "2026-12-12"
+  },
+  "seipi_dec2025": {
+   "pub": "SEIPI",
+   "title": "Philippine electronics export performance, December 2025",
+   "url": "https://seipi.org.ph/philippine-electronics-export-performance-december-2025/",
+   "date": "2026-02-01",
+   "acc": "2026-12-12"
+  },
+  "techspot_2nm": {
+   "pub": "TechSpot (International Business Strategies)",
+   "title": "2nm-capable wafer fab to come with $28 billion price tag",
+   "url": "https://www.techspot.com/news/101319-2nm-capable-wafer-fab-come-28-billion-tag.html",
+   "date": "2023-12-27",
+   "acc": "2026-12-12"
+  },
+  "udn_quanta": {
+   "pub": "United Daily News (UDN)",
+   "title": "Quanta first-quarter 2026 gross margin",
+   "url": "https://udn.com/news/story/7240/9503748",
+   "date": "2026-05-14",
+   "acc": "2026-12-12"
+  },
+  "dg_sws": {
+   "pub": "Daily Guardian (DOE/SWS survey)",
+   "title": "DOE: Filipinos show strong support for nuclear energy future",
+   "url": "https://www.dailyguardian.com.ph/blog/doe-filipinos-show-strong-support-for-nuclear-energy-future",
+   "date": "2024-07-01",
+   "acc": "2026-12-12"
+  },
+  "pp_sws": {
+   "pub": "Power Philippines (DOE/SWS survey)",
+   "title": "Over 70% of Filipinos back nuclear energy as future power source: DOE survey",
+   "url": "https://powerphilippines.com/over-70-of-filipinos-back-nuclear-energy-as-future-power-source-doe-survey/",
+   "date": "2024-07-01",
+   "acc": "2026-12-12"
+  },
+  "mb_khnp": {
+   "pub": "Manila Bulletin",
+   "title": "Meralco deepens nuclear bet with South Korean utility partnership",
+   "url": "https://mb.com.ph/2026/03/09/meralco-deepens-nuclear-bet-with-south-korean-utility-partnership",
+   "date": "2026-03-09",
+   "acc": "2026-12-12"
+  },
+  "interaksyon_lbi": {
+   "pub": "Interaksyon",
+   "title": "PH agencies ink deal with Facebook for government internet project",
+   "url": "https://interaksyon.philstar.com/breaking-news/2017/11/15/109105/ph-agencies-ink-deal-with-facebook-for-government-internet-project/",
+   "date": "2017-11-15",
+   "acc": "2026-12-12"
+  },
+  "mb_converge_activate": {
+   "pub": "Manila Bulletin",
+   "title": "Converge to activate two subsea cables for quicker internet by year-end",
+   "url": "https://mb.com.ph/2025/10/20/converge-to-activate-two-subsea-cables-for-quicker-internet-by-year-end",
+   "date": "2025-10-20",
+   "acc": "2026-12-12"
+  },
+  "pldt_aag": {
+   "pub": "PLDT",
+   "title": "PLDT release on the Asia-America Gateway (AAG) cable system",
+   "url": "https://cms.pldt.com/drupal/node/870",
+   "date": "2008-01-01",
+   "acc": "2026-12-12"
+  },
+  "tribune_seah2x": {
+   "pub": "Daily Tribune",
+   "title": "Converge sees capacity boost with cable systems' PHL landing",
+   "url": "https://tribune.net.ph/2024/09/06/converge-sees-capacity-boost-with-cable-systems-phl-landing",
+   "date": "2024-09-06",
+   "acc": "2026-12-12"
+  },
+  "wiki_plcn": {
+   "pub": "Wikipedia (citing FCC filings)",
+   "title": "Pacific Light Cable Network",
+   "url": "https://en.wikipedia.org/wiki/Pacific_Light_Cable_Network",
+   "date": "2026-12-12",
+   "acc": "2026-12-12"
+  },
+  "malaymail_my": {
+   "pub": "Malay Mail",
+   "title": "Malaysia freezes new non-AI data centres over power and water concerns, says Anwar",
+   "url": "https://www.malaymail.com/news/malaysia/2026/02/24/malaysia-freezes-new-non-ai-data-centres-over-power-and-water-concerns-says-anwar/210287",
+   "date": "2026-02-24",
+   "acc": "2026-12-12"
+  },
+  "gulftimes_my": {
+   "pub": "Gulf Times (AFP)",
+   "title": "Malaysia curbs non-AI data centres as power squeeze looms",
+   "url": "https://www.gulf-times.com/article/721276/international/aseanphilippines/malaysia-curbs-non-ai-data-centres-as-power-squeeze-looms",
+   "date": "2026-02-25",
+   "acc": "2026-12-12"
+  },
+  "macknick": {
+   "pub": "Environmental Research Letters (Macknick et al., NREL)",
+   "title": "Operational water consumption and withdrawal factors for electricity generating technologies: a review of existing literature",
+   "url": "https://openei.org/datasets/files/969/pub/1748-9326_7_4_045802.pdf",
+   "date": "2012-12-01",
+   "acc": "2026-12-12"
+  },
+  "tt_2026": {
+   "pub": "Turner & Townsend",
+   "title": "Asia Pacific home to world's costliest and most cost-effective data centre markets (Data Centre Construction Cost Index 2026–27)",
+   "url": "https://www.turnerandtownsend.com/insights/asia-pacific-home-to-worlds-costliest-and-most-cost-effective-data-centre-markets/",
+   "date": "2026-10-29",
+   "acc": "2026-12-12"
+  },
+  "standard_tt": {
+   "pub": "The Standard (Hong Kong)",
+   "title": "Asia emerges as data center hotspot, Japan ranks priciest for construction",
+   "url": "https://www.thestandard.com.hk/finance/article/346763/Asia-emerges-as-data-center-hotspot-Japan-ranks-priciest-for-construction",
+   "date": "2026-10-28",
+   "acc": "2026-12-12"
+  },
+  "tribune_water90": {
+   "pub": "Daily Tribune",
+   "title": "Up to 90 million liters of water per day needed for US-backed Pax Silica, says BCDA",
+   "url": "https://tribune.net.ph/2026/08/14/up-90-million-liters-of-water-per-day-needed-for-us-backed-pax-silica-says-bcda",
+   "date": "2026-08-14",
+   "acc": "2026-12-12"
+  },
+  "sunstar_bcda_water": {
+   "pub": "SunStar Pampanga (BCDA release)",
+   "title": "BCDA says Pax Silica project could generate over 130,000 high-quality jobs",
+   "url": "https://www.sunstar.com.ph/pampanga/local-news/bcda-says-pax-silica-project-could-generate-over-130000-high-quality-jobs",
+   "date": "2026-07-26",
+   "acc": "2026-12-12"
+  },
+  "govinfo_s4570": {
+   "pub": "US Government Publishing Office",
+   "title": "S.4570 (reported in Senate): U.S. Technology Procurement and Access to Trusted Hardware Act",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4570rs/html/BILLS-119s4570rs.htm",
+   "date": "2026-07-27",
+   "acc": "2026-12-12"
+  },
+  "industry_gov_decl": {
+   "pub": "Australian Department of Industry, Science and Resources",
+   "title": "Pax Silica Declaration: countries attending Pax Silica Summit, 12 December 2025",
+   "url": "https://www.industry.gov.au/publications/pax-silica-declaration-countries-attending-pax-silica-summit-12-december-2025",
+   "date": "2025-12-12",
+   "acc": "2026-12-12"
+  },
+  "bhfs_summit2": {
+   "pub": "Brownstein Hyatt Farber Schreck",
+   "title": "State Department expands Pax Silica initiative at 2026 summit",
+   "url": "https://www.bhfs.com/insight/state-department-expands-pax-silica-initiative-at-2026-summit/",
+   "date": "2026-06-29",
+   "acc": "2026-12-12"
+  },
+  "mirage_ps": {
+   "pub": "Mirage News (US State Department release)",
+   "title": "Pax Silica (outcomes of the second summit, reprinted)",
+   "url": "https://www.miragenews.com/pax-silica-1700308/",
+   "date": "2026-06-26",
+   "acc": "2026-12-12"
+  },
+  "itif_timeline": {
+   "pub": "Information Technology and Innovation Foundation",
+   "title": "Pax Silica timeline",
+   "url": "https://itif.org/publications/2026/11/16/pax-silica-timeline/",
+   "date": "2026-11-16",
+   "acc": "2026-12-12"
+  },
+  "grants_dfop": {
+   "pub": "Grants.gov (US State Department)",
+   "title": "Pax Silica AI Assistance Project, funding opportunity DFOP0019193",
+   "url": "https://simpler.grants.gov/opportunity/6bac9d7a-80c6-4cf8-acc9-cccadfac0ce1",
+   "date": "2026-08-20",
+   "acc": "2026-12-12"
+  },
+  "rfa_aeta": {
+   "pub": "Radio Free Asia",
+   "title": "Aeta communities and the Philippines’ Pax Silica tech hub",
+   "url": "https://rfa.org/english/southchinasea/2026/09/22/aeta-philippines-pax-silica-tech-hub/",
+   "date": "2026-09-22",
+   "acc": "2026-12-12"
+  },
+  "grist_ncc": {
+   "pub": "Grist",
+   "title": "America's AI ambitions threaten Indigenous lands in the Philippines",
+   "url": "https://grist.org/indigenous/americas-ai-ambitions-threaten-indigenous-lands-in-the-philippines/",
+   "date": "2026-10-01",
+   "acc": "2026-12-12"
+  },
+  "gma_3gw": {
+   "pub": "GMA News",
+   "title": "Pax Silica AI hub to consume 3 gigawatts at full development: BCDA",
+   "url": "https://www.gmanetwork.com/news/money/economy/995915/pax-silica-ai-hub-to-consume-3-gigawatts-at-full-development-bcda/story/",
+   "date": "2026-07-23",
+   "acc": "2026-12-12"
+  },
+  "inq_site_3to5": {
+   "pub": "Inquirer Business",
+   "title": "Pax Silica site development eyed in 3 to 5 years",
+   "url": "https://business.inquirer.net/604771/pax-silica-site-development-eyed-in-3-to-5-years",
+   "date": "2026-08-08",
+   "acc": "2026-12-12"
+  },
+  "tnw_99yr": {
+   "pub": "The Next Web (Bloomberg)",
+   "title": "US and Philippines weigh $10bn AI hub on a lease of up to 99 years",
+   "url": "https://thenextweb.com/news/us-philippines-ai-hub-10bn-99-year-lease",
+   "date": "2026-06-11",
+   "acc": "2026-12-12"
+  },
+  "lawphil_12252": {
+   "pub": "Lawphil (Republic Act No. 12252)",
+   "title": "Republic Act No. 12252, September 03, 2025",
+   "url": "https://lawphil.net/statutes/repacts/ra2025/ra_12252_2025.html",
+   "date": "2025-09-03",
+   "acc": "2026-12-12"
+  },
+  "phivolcs_sarangani": {
+   "pub": "PHIVOLCS",
+   "title": "Primer on the 08 June 2026 magnitude Mw 7.8 offshore Sarangani earthquake",
+   "url": "https://www.phivolcs.dost.gov.ph/primer-on-the-08-june-2026-magnitude-mw-7-8-offshore-sarangani-earthquake/",
+   "date": "2026-06-08",
    "acc": "2026-12-12"
   }
  }

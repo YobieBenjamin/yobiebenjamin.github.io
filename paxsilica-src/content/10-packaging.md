@@ -6,12 +6,12 @@ group: Industry
 order: 50
 card: "Back-end chip work, not wafer fabrication; margins, automation and power needs."
 asof: 2026-12-11
-summary: "Making a chip on a wafer (front end) and assembling, testing and packaging it (back end) are separate industries in separate places. The Philippines is already a back-end country; no fab is planned there."
+summary: "Making a chip on a wafer (front end) and assembling, testing and packaging it (back end) are separate industries in separate places. The Philippines is already a back-end country; no wafer fab has been set up there."
 key:
-  - {f: pk.atp_share, l: "Philippine share of chip back end"}
+  - {f: pk.atp_share, l: "Philippine share of finished-chip exports"}
   - {f: pk.fab_cost, l: "Cost of one leading-edge fab"}
   - {f: pk.m_ase, l: "ASE gross margin"}
-  - {f: pk.osat_mw, l: "Power per packaging plant"}
+  - {f: pk.amkor_energy, l: "Amkor energy use, 2024"}
 ---
 
 ## Two industries, not one
@@ -25,17 +25,17 @@ key:
 <text class="muted" x="360" y="145" text-anchor="middle">Illustrative. Each step has different capital, power, water and labour needs.</text>
 </svg></figure>
 
-## No fab is coming
+## No fab so far
 
-A leading-edge fab costs {{f:pk.fab_cost}}. Planned new fabs worldwide: {{f:pk.fabs_89}}.
+A leading-edge fab costs {{f:pk.fab_cost}}. According to the OECD, there is {{f:pk.no_fab}}.
 
 ## The Philippines is already back end
 
-Semiconductor manufacturing services are {{f:econ.sms_share}} of Philippine electronics output. The country holds {{f:pk.atp_share}} and imports {{f:pk.import_share}} of the components it assembles. Malaysia, for comparison, holds {{f:pk.my_atp}}.
+Semiconductor manufacturing services are {{f:econ.sms_share}}. The Philippines accounts for {{f:pk.atp_share}} and imports {{f:pk.import_share}} of the components it assembles. Malaysia's share of worldwide assembly, packaging and test is {{f:pk.my_atp}}; that is a different measure, so the two are not directly comparable.
 
 ## Where the growth is
 
-Conventional packaging grows {{f:pk.conv_growth}}; advanced packaging {{f:pk.adv_growth}}. Industry leaders already earn {{f:pk.adv_rev_share}} of revenue from advanced products. Advanced packaging tends to locate near wafer fabs and needs fab-grade utilities, vibration control and large cleanrooms.
+Conventional packaging grows {{f:pk.conv_growth}}; advanced packaging {{f:pk.adv_growth}}. Amkor already earns {{f:pk.adv_rev_share}} of revenue from advanced products.
 
 ## Margins
 
@@ -45,12 +45,12 @@ Conventional packaging grows {{f:pk.conv_growth}}; advanced packaging {{f:pk.adv
 
 Amkor's Vietnam plant: {{f:pk.amkor_vn}} workers. Nexperia Philippines has cut {{f:pk.nexperia}} workers since September 2023.
 
-## Per-plant footprint
+## Footprint
 
-A packaging plant uses {{f:pk.osat_mw}} of power and {{f:pk.osat_water}} of water, roughly {{f:pk.osat_vs_fab}} of one fab.
+Per-plant figures are not published. Across all its sites, Amkor used {{f:pk.amkor_energy}} of energy and withdrew {{f:pk.amkor_water}} of water in 2024.
 
 {{box:steelman}}
-A packaging investment tied to a US supply-chain initiative could move the Philippines toward higher-value advanced packaging, which existing plants do not do at scale. Supporters argue that a supplier base built for conventional work is a starting point that Vietnam and Malaysia used.
+A packaging investment tied to a US supply-chain initiative could move the Philippines toward higher-value advanced packaging. Supporters argue that a supplier base built for conventional work is a starting point that Vietnam and Malaysia used.
 {{/box}}
 
 {{box:change}}

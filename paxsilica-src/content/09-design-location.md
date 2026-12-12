@@ -29,7 +29,7 @@ key:
 - Typhoon: the country ranks {{f:dc.wri}} on the WorldRiskIndex; roofs, cooling yards and substations need hardening.
 - Flood and liquefaction: site above floodplains and check each parcel with PHIVOLCS HazardHunterPH and geotechnical tests.
 - Climate: hot, humid air reduces dry-cooler efficiency, so cooling uses more electricity.
-- Gap: no published seismic or typhoon design basis exists for any Philippine data center or for New Clark City.
+- Gap: this site found no published seismic or typhoon design basis for any Philippine data center or for New Clark City.
 
 ## Candidate locations
 
@@ -37,13 +37,11 @@ key:
 
 | Location | Strengths | Constraints |
 | --- | --- | --- |
-| New Clark City, Tarlac | {{f:ps.nccity_ha}} under one BCDA title; {{f:site.ncc_elev}}; airport, expressway and Subic port | 230 kV connection {{f:ps.ngcp_date}}; water questions; BCDA says {{f:status.nohyper}}; no cable landing |
-| PHIVIDEC, Misamis Oriental | {{f:site.phividec}}; deepwater port | No cable landing; small technical workforce |
-| Freeport Area of Bataan | {{f:site.fab_coal}}; harbor | Coal power conflicts with buyers' clean-energy targets |
-| Davao | Three trans-Pacific systems; low typhoon frequency | {{f:site.cotabato}} |
+| New Clark City, Tarlac | {{f:ps.nccity_ha}} under one BCDA title; airport, expressway and Subic port | 230 kV connection {{f:ps.ngcp_date}}; water questions; BCDA says {{f:status.nohyper}}; no cable landing |
+| PHIVIDEC, Misamis Oriental | Deepwater port | No cable landing; small technical workforce |
+| Freeport Area of Bataan | Harbor | Coal power conflicts with buyers' clean-energy targets |
+| Davao | Two trans-Pacific systems in service (SEA-US, Bifrost); low typhoon frequency | {{f:site.cotabato}} |
 | Manila ring (Sta. Rosa, Cainta, General Trias, Malvar) | Near customers; proven builds; suited to {{f:dc.inference_mw}} inference | Not sized for 1 GW; fault and volcano exposure |
-
-Published criteria rule out Metro Manila's core (the West Valley Fault) and Hacienda Luisita ({{f:site.luisita}}).
 
 Weight the criteria yourself in the [site comparison calculator]({{u:/calculators/sites}}).
 

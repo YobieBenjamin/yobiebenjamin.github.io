@@ -1,12 +1,12 @@
-- {claim: "The zone will create 190,000 jobs and ₱180 billion in government income", who: BCDA, date: "Apr–Jul 2026", ruling: "Official projection", facts: [ps.jobs_claim, ps.income_claim]}
+- {claim: "The zone will create 190,000 jobs and ₱180 billion in government income", who: BCDA, date: "Apr–Aug 2026", ruling: "Official projection; inconsistent figures (130,000–190,000 direct jobs; ₱180 billion reported as annual revenue)", facts: [ps.jobs_claim, ps.income_claim]}
 - {claim: "180,000–500,000 digital jobs", who: "Reported in coverage", date: "2026", ruling: "Not a data-center figure", facts: [dc.jobs_mw, dc.jobs_350]}
-- {claim: "About 20,000 Aeta and farmers will be displaced", who: "Activist groups", date: "Jul 2026", ruling: Disputed, facts: [ps.displaced_activists, ps.farmers_bcda, ps.farmers_da, ps.aeta]}
-- {claim: "No farmers will be affected", who: "Malacañang", date: "Aug 2026", ruling: "Contradicted", facts: [ps.farmers_da]}
-- {claim: "The zone will use up to 5 million gallons of water a day", who: Critics, date: "Jul 2026", ruling: "Misapplied", facts: [ps.water_claim, dc.5mgd_mw, dc.wue_aws]}
+- {claim: "About 20,000 Aeta and farmers will be displaced", who: "Kalikasan (activist group)", date: "Jul 2026", ruling: Disputed, facts: [ps.displaced_activists, ps.farmers_bcda, ps.aeta]}
+- {claim: "No farmers will be affected", who: "Malacañang", date: "Aug 2026", ruling: "Contradicted", facts: [ps.farmers_bcda]}
+- {claim: "Large data centers can use up to 5 million gallons of water a day", who: "GMA explainer (generic figure)", date: "Jul 2026", ruling: "Misapplied if read as a zone estimate: BCDA's own zone estimate is higher", facts: [ps.water_claim, dc.zone_water, dc.5mgd_mw]}
 - {claim: "The zone needs 5 GW of power", who: BCDA, date: "Jun 2026", ruling: "Superseded", facts: [ps.power_5gw, ps.power_3gw]}
-- {claim: "The framework will be signed at the ASEAN Summit", who: "BCDA target", date: "Jul 2026", ruling: "Did not happen", facts: [status.framework]}
-- {claim: "Hyperscale AI data centers will anchor the zone", who: "Early coverage", date: "Apr 2026", ruling: "Contradicted", facts: [status.nohyper, status.bcda_desc]}
-- {claim: "Pax Silica will bring chip fabrication to the Philippines", who: "Popular framing", date: "2026", ruling: "Not supported", facts: [pk.fabs_89, ps.foxconn]}
+- {claim: "The framework will be signed within 2026", who: "Finance Secretary (Jul 2026); Palace (Oct 2026)", date: "Jul–Oct 2026", ruling: "Not signed as of 12 Dec 2026", facts: [status.framework, status.palace_target]}
+- {claim: "Hyperscale AI data centers will anchor the zone", who: "Early coverage", date: "Apr 2026", ruling: "Disputed between agencies (BCDA vs DICT)", facts: [status.nohyper, dc2.zone_dict, status.bcda_desc]}
+- {claim: "Pax Silica will bring chip fabrication to the Philippines", who: "Popular framing", date: "2026", ruling: "Not supported", facts: [pk.no_fab, ps.foxconn]}
 - {claim: "Modern data centers consume large amounts of water on site", who: "Popular framing", date: "2026", ruling: "Outdated for new designs", facts: [dc.wue_aws, dc.fw_wue, dc.us_offsite]}
 - {claim: "Mount Pinatubo's eruption ended the Bataan nuclear plant", who: "Popular belief", date: "—", ruling: "False", facts: [pw.bnpp]}
 - {claim: "Pax Silica has started construction projects", who: "Popular framing", date: "2026", ruling: "Not supported", facts: [status.groundbreakings]}

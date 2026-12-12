@@ -7,7 +7,7 @@ export const SITES = [
   { name: 'New Clark City, Tarlac', note: 'Single-title land, lower assessed seismic risk; 230 kV by end-2028; no cable landing; water questions.', scores: { grid: 2, seismic: 4, typhoon: 3, cable: 1, water: 2, land: 5, workforce: 3 } },
   { name: 'PHIVIDEC, Misamis Oriental', note: 'Mindanao reserve margin; best seismic profile of the candidates; no cable landing; small technical workforce.', scores: { grid: 4, seismic: 5, typhoon: 4, cable: 1, water: 3, land: 4, workforce: 2 } },
   { name: 'Freeport Area of Bataan', note: 'Dedicated coal plant and harbor water; coal conflicts with buyers’ clean-energy targets.', scores: { grid: 4, seismic: 3, typhoon: 3, cable: 2, water: 4, land: 3, workforce: 3 } },
-  { name: 'Davao', note: 'Three trans-Pacific cables; low typhoon frequency; Cotabato Trench seismic exposure.', scores: { grid: 3, seismic: 2, typhoon: 5, cable: 5, water: 3, land: 3, workforce: 3 } },
+  { name: 'Davao', note: 'Two trans-Pacific cables to the US mainland; Cotabato Trench seismic exposure.', scores: { grid: 3, seismic: 2, typhoon: 5, cable: 5, water: 3, land: 3, workforce: 3 } },
   { name: 'Manila ring (Sta. Rosa, Cainta, Gen. Trias, Malvar)', note: 'Near customers and proven builds; not sized for 1 GW; fault and volcano exposure.', scores: { grid: 3, seismic: 1, typhoon: 3, cable: 4, water: 3, land: 1, workforce: 5 } },
 ];
 export const CRITERIA = { grid: 'Grid readiness', seismic: 'Seismic safety', typhoon: 'Typhoon exposure (5 = least)', cable: 'Cable access', water: 'Water availability', land: 'Land in one parcel', workforce: 'Technical workforce' };
@@ -38,10 +38,10 @@ ${inp('it_mw', 'IT load', 1000, { unit: 'MW' })}
 </select><small>${note('dc.wue_aws', 'AWS')} · ${note('dc.wue_meta', 'Meta')} · ${note('dc.wue_ms', 'Microsoft')} · ${note('dc.fw_wue', 'Fairwater')} · ${note('dc.wue_evap', 'Evaporative')}</small></label>
 ${inp('pue', 'PUE', 1.19, { step: 0.01, min: 1 })}
 <label class="ci"><span>Power source (water used at the power plant)</span><select name="grid_l_per_kwh">
-<option value="4.0" selected>Coal-heavy grid (about 4 L/kWh)</option>
-<option value="0.038">Flash geothermal (about 0.038 L/kWh)</option>
+<option value="4.5" selected>US average grid (about 4.5 L/kWh)</option>
+<option value="0.057">Flash geothermal (about 0.057 L/kWh)</option>
 <option value="0">Solar or wind (near zero; not modelled)</option>
-</select><small>${note('gw.offsite_coal', 'Coal-heavy grid')} · ${note('pw.geo_water', 'Geothermal')}</small></label>
+</select><small>${note('gw.offsite_coal', 'Grid average')} · ${note('pw.geo_water', 'Geothermal')}</small></label>
 <output class="res" aria-live="polite"></output></form>`;
   }
   if (id === 'firm') {
@@ -55,10 +55,10 @@ ${inp('diesel_pct', 'Diesel', 0, { unit: '%', max: 100 })}
 </fieldset>
 ${inp('solar_cf', 'Solar capacity factor', 18.5, { unit: '%', step: 0.1, max: 100, hint: note('pw.solar_cf', 'Philippines, AC basis:') })}
 ${inp('storage_hours', 'Hours of storage for the solar share', 14, { unit: 'hours', hint: 'Night hours to carry. Monsoon weeks need far more; see the overbuild note on the power page.' })}
-${inp('ha_per_mwac', 'Land per MWac of solar', 1.2, { step: 0.1, unit: 'ha', hint: note('pw.mterra', 'Dense Philippine example:') + ' ' + note('pw.nrel_acres', 'US benchmark:') })}
+${inp('ha_per_mwac', 'Land per MWac of solar', 1.0, { step: 0.1, unit: 'ha', hint: note('pw.mterra', 'Dense Philippine example:') + ' ' + note('pw.nrel_acres', 'US benchmark:') })}
 ${inp('gas_t_mwh', 'Gas emissions', 0.35, { step: 0.01, unit: 't CO2 per MWh', hint: note('cc.ngcc_em', 'Combined cycle:') })}
 ${inp('diesel_t_mwh', 'Diesel emissions', 0.79, { step: 0.01, unit: 't CO2 per MWh', hint: note('cc.diesel_em', 'Backup diesel:') })}
-${inp('geo_l_mwh', 'Geothermal water', 38, { unit: 'L per MWh', hint: note('pw.geo_water', 'Flash geothermal:') })}
+${inp('geo_l_mwh', 'Geothermal water', 57, { unit: 'L per MWh', hint: note('pw.geo_water', 'Flash geothermal:') })}
 <p class="nmeta">Geothermal and solar lifecycle emissions are not included: this site has no sourced Philippine figure for them (NO DATA).</p>
 <output class="res" aria-live="polite"></output></form>`;
   }

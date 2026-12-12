@@ -18,7 +18,7 @@ key:
 
 Pax Silica was announced by the US State Department on {{f:ps.announced}} and its Declaration was signed on {{f:ps.declaration}} by {{f:ps.founding_n}} founding signatories: {{f:ps.founding}}. A second summit was held on {{f:ps.summit2}}.
 
-It is a declaration, not a treaty. Under Secretary {{f:ps.principal}} leads it. His term, and the current administration's, runs to {{f:ps.tenure}}. He has said on the record that there is {{f:ps.nosecretariat}}. The enabling bill in the US Senate, S.4570, sits at {{f:ps.s4570}}.
+It is a declaration, not a treaty. {{f:ps.principal}}, leads it. He serves at the President's pleasure; the current administration's term ends in January 2029. A Senate bill that references Pax Silica, S.4570 (the U.S. Technology Procurement and Access to Trusted Hardware Act), sits at {{f:ps.s4570}}; it would authorize {{f:ps.s4570_auth}} for a program that "may support Pax Silica".
 
 <figure><svg class="diagram" viewBox="0 0 720 210" role="img" aria-label="Diagram: the Pax Silica Declaration sits above bilateral arrangements. The US–Philippine zone framework is a separate, unsigned document.">
 <rect class="bx hl" x="230" y="10" width="260" height="50" rx="6"/><text x="360" y="32" text-anchor="middle">Pax Silica Declaration</text><text class="muted" x="360" y="50" text-anchor="middle">non-binding · signed</text>
@@ -30,7 +30,7 @@ It is a declaration, not a treaty. Under Secretary {{f:ps.principal}} leads it. 
 
 ## Signatories
 
-The Philippines signed on {{f:status.ph_joined}} as the {{f:status.ph_order}} signatory. The total is {{f:status.signatories}}: the State Department's statement and its own signatory page do not match, and this site shows both rather than choose.
+The Philippines signed on {{f:status.ph_joined}} as the {{f:status.ph_order}} signatory. Counts differ by date and source: {{f:status.signatories}}.
 
 ## Promised and delivered
 
@@ -39,23 +39,22 @@ The Philippines signed on {{f:status.ph_joined}} as the {{f:status.ph_order}} si
 | Pax Silica AI Assistance Project funding notice | {{f:ps.panama_nofo}} |
 | Groundbreakings in any member country | {{f:status.groundbreakings}} |
 | US–Philippine zone framework | {{f:status.framework}} |
-| Secretariat | {{f:ps.nosecretariat}} |
 | BCDA funding | {{f:status.no_budget}} |
 
 ## The Philippine zone
 
 BCDA's president since November is {{f:status.bcda_head}}; in December he said {{f:status.no_movement}}. The outgoing president said the lead would pass to {{f:status.ph_lead}}.
 
-The proposed zone covers {{f:ps.zone_ha}} inside New Clark City, which spans {{f:ps.nccity_ha}} in Capas and Bamban, Tarlac. BCDA runs it. Locators would get leases of {{f:ps.lease}} and a {{f:ps.grace}} grace period on lease payments.
+The proposed zone covers {{f:ps.zone_ha}} inside New Clark City, which spans {{f:ps.nccity_ha}} in Capas and Bamban, Tarlac. BCDA runs it. Manila has weighed leases of {{f:ps.lease}}.
 
 Named counterparties come only from Philippine agency statements:
 
 - {{f:ps.foxconn}}
 - ACWA Power solar plus storage: {{f:ps.acwa}}
-- Over thirty interested firms, per BCDA: {{f:ps.firms}}
+- Interested firms, per BCDA: {{f:ps.firms}}
 - NGCP's Capas 230 kV substation: {{f:ps.ngcp_capex}}, target {{f:ps.ngcp_date}}
 
-BCDA projects {{f:ps.jobs_claim}} jobs, {{f:ps.income_claim}} in government income and {{f:ps.tax_claim}} in taxes. No feasibility study behind these figures has been published.
+BCDA projects {{f:ps.jobs_claim}} jobs, {{f:ps.income_claim}} in annual revenue and {{f:ps.tax_claim}} in taxes. No feasibility study behind these figures has been published.
 
 {{box:steelman}}
 Supporters point out that a declaration costs little, aligns the Philippines with the countries that buy most of its electronics exports, and creates a channel for US financing and attention. Non-binding frameworks have preceded investment before; the absence of construction after one year does not show that none will follow.

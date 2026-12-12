@@ -7,7 +7,7 @@ order: 31
 asof: 2026-11-24
 summary: "A common claim is that other Asian countries are heavily cabled to China while the Philippines is cabled to the US. This page tests it. The Philippine tally is complete; for other countries, comparable ownership data is mostly missing."
 key:
-  - {f: cab.us_n, l: "US-hyperscaler systems, Philippines"}
+  - {f: cab.us_tbps, l: "US-hyperscaler capacity, Philippines"}
   - {f: cab.cn_n, l: "PRC-carrier systems, Philippines"}
   - {f: cab.vn_10, l: "Vietnam plan"}
 ---
@@ -25,7 +25,6 @@ The claim tested: neighbouring countries depend on Chinese-owned cables while th
 - Thailand: in 2024, {{f:cab.telegeo}}.
 - Vietnam: {{f:cab.vn_10}}.
 - Malaysia, Vietnam, Singapore and Thailand: {{f:cab.mvst}}.
-- Regional routes: {{f:cab.routing}}.
 
 ## Verdict on the claim
 

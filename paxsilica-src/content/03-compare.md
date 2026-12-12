@@ -46,7 +46,7 @@ Indonesia is also a member of the China-backed World AI Cooperation Organization
 | Philippines | {{f:cmp.dcmw.ph}} |
 | Vietnam, Japan, South Korea | NO DATA on the same basis |
 
-Policy differs. Singapore releases capacity selectively: {{f:cmp.mor.sg}}. Malaysia has an {{f:cmp.mor.my}}. The Philippines has no moratorium.
+Policy differs. Singapore releases capacity selectively: {{f:cmp.mor.sg}}. Malaysia: {{f:cmp.mor.my}}.
 
 ## Electricity prices
 
@@ -54,13 +54,14 @@ Policy differs. Singapore releases capacity selectively: {{f:cmp.mor.sg}}. Malay
 
 {{chart:cmp_ll}}
 
-Building cost per watt where published: Japan {{f:cmp.capex.jp}}, Singapore {{f:cmp.capex.sg}}. Other countries: NO DATA from the same survey.
+Building cost per watt in the latest Turner & Townsend index: Japan {{f:cmp.capex.jp}}, Singapore {{f:cmp.capex.sg}}, Vietnam {{f:cmp.capex.vn}}. The index adds Manila, Bangkok and Johor, but its published summary gives no figure for them, so they are NO DATA here.
 
 ## Chip back end and AI exposure
 
 | Measure | Philippines | Others |
 | --- | --- | --- |
-| Share of global chip assembly, test and packaging | {{f:cmp.atp.ph}} | Malaysia {{f:cmp.atp.my}}; others NO DATA on the same basis |
+| Share of global chip assembly, test and packaging | NO DATA on the same basis | Malaysia {{f:cmp.atp.my}}; others NO DATA |
+| Share of global finished-semiconductor exports | {{f:cmp.atp.ph}} | NO DATA on the same basis |
 | Jobs in the ILO's highest generative-AI exposure band | {{f:cmp.ilo.ph}} | Indonesia {{f:cmp.ilo.id}}; Thailand {{f:cmp.ilo.th}}; Vietnam {{f:cmp.ilo.vn}} |
 | WorldRiskIndex rank | {{f:cmp.wri.ph}} | Not compiled here |
 

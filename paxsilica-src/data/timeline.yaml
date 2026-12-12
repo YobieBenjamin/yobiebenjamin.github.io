@@ -1,40 +1,38 @@
 - {date: 2019-08-08, actor: Philippines, event: "Philippine Space Agency created under RA 11363.", s: [inq_philsa_mou]}
-- {date: 2024-12-02, actor: Industry, event: "SEA-ME-WE 3 cable retired; twelve international systems remain in service.", s: [cable_register]}
-- {date: 2025-09-15, actor: Philippines, event: "Amended Investors' Lease Act (RA 12252) allows leases of up to 99 years.", s: [philstar_99yr]}
+- {date: 2024-12-02, actor: Industry, event: "SEA-ME-WE 3 cable retired; twelve international systems then remained in service.", s: [cable_register]}
+- {date: 2025-09-03, actor: Philippines, event: "Amended Investors' Lease Act (RA 12252) allows leases of private land of up to 99 years.", s: [lawphil_12252]}
 - {date: 2025-10-14, actor: Philippines, event: "DOE advisory allows own-use coal plants for PEZA-registered locators.", s: [cruz_coal]}
-- {date: 2025-10-15, actor: Industry, event: "Bifrost cable enters service at Davao.", s: [cable_register]}
-- {date: 2025-12-11, actor: "United States", event: "State Department announces Pax Silica.", s: [master_index]}
-- {date: 2025-12-12, actor: Signatories, event: "Pax Silica Declaration signed by seven founding signatories.", s: [inq_founding7]}
+- {date: 2025-10-02, actor: Industry, event: "Bifrost system declared ready for service; Converge expected Philippine activation in December 2025.", s: [subnet_bifrost, mb_converge_activate]}
+- {date: 2025-12-11, actor: "United States", event: "State Department announces Pax Silica.", s: [govinfo_s4570]}
+- {date: 2025-12-12, actor: Signatories, event: "Pax Silica Declaration signed by seven founding signatories.", s: [industry_gov_decl]}
 - {date: 2026-03-04, actor: Philippines, event: "PhilSA signs MOU with Perigee Aerospace for a sounding rocket launch.", s: [inq_philsa_mou]}
-- {date: 2026-04-17, actor: Philippines, event: "Philippines signs the Declaration as the 13th signatory.", s: [pna_ph_joins, star_ph_13th]}
+- {date: 2026-04-17, actor: Philippines, event: "Philippines signs the Declaration as the 13th signatory; State announces a 4,000-acre economic security zone.", s: [pna_ph_joins, star_ph_13th, inq_founding7, state_ph_zone]}
 - {date: 2026-05-25, actor: Philippines, event: "NGCP plans a 230 kV Capas substation, targeted end-2028.", s: [mb_ngcp_capas]}
-- {date: 2026-06-22, actor: BCDA, event: "BCDA cites 5 GW of power needs and ACWA Power solar plus storage.", s: [inq_bcda_power]}
+- {date: 2026-06-22, actor: BCDA, event: "BCDA cites power needs of at least 5 GW and ACWA Power solar plus storage.", s: [inq_bcda_power]}
 - {date: 2026-06-26, actor: "United States", event: "Second Pax Silica summit concludes.", s: [state_ps_outcomes]}
 - {date: 2026-07-07, actor: Philippines, event: "Finance Secretary names Foxconn as prospective anchor locator.", s: [mb_foxconn]}
-- {date: 2026-07-15, actor: "United States", event: "State Department describes the Philippine economic security zone.", s: [state_ph_zone]}
-- {date: 2026-07-24, actor: BCDA, event: "BCDA outlines 99-year leases, a rent grace period and a 190,000-job projection.", s: [philstar_30firms]}
+- {date: 2026-07-23, actor: BCDA, event: "BCDA (Palace briefing) projects 130,000–190,000 direct jobs and about 30 interested firms, and puts zone power at about 3 GW at full development.", s: [philstar_30firms, gma_3gw]}
 - {date: 2026-08-07, actor: BCDA, event: "BCDA rules out hyperscale data centers at the site.", s: [mb_bcda_nohyper]}
-- {date: 2026-08-14, actor: BCDA, event: "BCDA testimony puts zone power at about 3 GW.", s: [corrections_file]}
-- {date: 2026-08-20, actor: "United States", event: "Pax Silica AI Assistance Project funding notice (Panama ports) closes.", s: [master_index]}
-- {date: 2026-09-03, actor: "United States", event: "Under Secretary Helberg confirms no secretariat.", s: [supp_2026_11]}
-- {date: 2026-09-15, actor: "United States", event: "USTDA-funded study of a Thailand–US cable via Manila reported.", s: [inq_thus]}
-- {date: 2026-09-30, actor: Philippines, event: "Department of Agriculture assessment counts 266 affected farmers.", s: [bm_da266]}
+- {date: 2026-08-14, actor: BCDA, event: "BCDA tells a Senate committee the zone needs 65–90 million litres of water a day.", s: [tribune_water90]}
+- {date: 2026-08-20, actor: "United States", event: "Pax Silica AI Assistance Project funding notice (Panama ports) closes.", s: [grants_dfop]}
+- {date: 2026-09-15, actor: "United States", event: "USTDA-funded study of a Thailand–US cable that could pass through the Philippines reported.", s: [inq_thus]}
 - {date: 2026-10-13, actor: Philippines, event: "Palace targets framework signing before year-end; EO 127 on carbon markets issued.", s: [pna_yearend, chambers_eo127]}
-- {date: 2026-10-23, actor: "United States", event: "Paraguay signs; State claims 26 signatories.", s: [supp_2026_11]}
-- {date: 2026-11-03, actor: BCDA, event: "BCDA says about 200 Aetas will be relocated.", s: [ga_bcda_aeta]}
-- {date: 2026-11-08, actor: Philippines, event: "No zone announcement at the ASEAN Summit.", s: [star_noannounce]}
-- {date: 2026-11-14, actor: BCDA, event: "Ariel Nepomuceno succeeds Joshua Bingcang as BCDA president.", s: [tribune_bcda_new]}
-- {date: 2026-11-18, actor: Philippines, event: "President says signing is not on the agenda of the US President's visit.", s: [verafiles_nosign]}
-- {date: 2026-12-01, actor: Philippines, event: "GEA-5 offshore wind auction scheduled (result to be checked).", s: [splash_wind]}
-- {date: 2026-12-01, actor: Philippines, event: "Budget deliberations: no Pax Silica funding in BCDA's proposed 2027 budget.", s: [gma_nobudget]}
+- {date: 2026-10-23, actor: "United States", event: "Paraguay signs; reported as the 26th signatory.", s: [itif_timeline]}
+- {date: 2026-09-22, actor: BCDA, event: "BCDA estimates relocations would affect about 200 people in 40 households.", s: [rfa_aeta]}
+- {date: 2026-11-08, actor: Philippines, event: "No Pax Silica zone announcement planned for the 49th ASEAN Summit (15–17 Nov).", s: [star_noannounce]}
+- {date: 2026-11-13, actor: BCDA, event: "Ariel Nepomuceno succeeds Joshua Bingcang as BCDA president.", s: [tribune_bcda_new]}
+- {date: 2026-11-17, actor: Philippines, event: "President says signing is not on the agenda of the US President's visit.", s: [verafiles_nosign]}
+- {date: 2026-12-01, actor: Philippines, event: "GEA-5 offshore wind auction indicatively targeted; no result found as of 12 Dec 2026.", s: [riviera_gea5]}
+- {date: 2026-11-25, actor: Philippines, event: "Sen. Bam Aquino (BCDA budget sponsor): no Pax Silica funding in BCDA's proposed 2027 budget.", s: [gma_nobudget]}
 - {date: 2026-12-07, actor: BCDA, event: "BCDA president says there is no movement on Pax Silica.", s: [context_nomove]}
-- {date: 2017-08-27, actor: Industry, event: "Typhoon Hato cuts at least five Philippines–Hong Kong cables.", s: [inq_hato_2017]}
-- {date: 2017-11-15, actor: Philippines, event: "DICT, BCDA and Facebook sign the Luzon Bypass landing agreement.", s: [philstar_lbi_2017]}
-- {date: 2022-07-22, actor: Industry, event: "Jupiter cable activated; PLDT holds a trunk fibre pair.", s: [subnet_jupiter_pldt]}
-- {date: 2024-02-15, actor: Industry, event: "Domestic PDSCN subsea network (Globe, ETPI, InfiniVAN) completed.", s: [subnet_pdscn]}
-- {date: 2024-09-05, actor: Industry, event: "SEA-H2X lands at Bauang, La Union (Converge).", s: [lightreading_seah2x]}
+- {date: 2017-08-27, actor: Industry, event: "At least five Philippines–Hong Kong cables cut after a strong typhoon in late August.", s: [inq_hato_2017]}
+- {date: 2017-11-15, actor: Philippines, event: "DICT, BCDA and Facebook sign the Luzon Bypass landing agreement.", s: [interaksyon_lbi, philstar_lbi_2017]}
+- {date: 2022-07-29, actor: Industry, event: "PLDT launches the Jupiter cable; it holds a trunk fibre pair.", s: [subnet_jupiter_pldt, star_jupiter_hyperscalers]}
+- {date: 2024-02-15, actor: Industry, event: "Express Route of the domestic PDSCN subsea network (Globe, ETPI, InfiniVAN) lit up.", s: [subnet_pdscn]}
+- {date: 2024-09-06, actor: Industry, event: "SEA-H2X landing at Bauang, La Union (Converge) reported.", s: [tribune_seah2x]}
 - {date: 2025-08-07, actor: Industry, event: "Bifrost lands at Converge's Davao station.", s: [mb_converge_davao_cls]}
-- {date: 2025-08-24, actor: Philippines, event: "Konektadong Pinoy Act (RA 12234) lapses into law; franchise rule for data transmission ends.", s: [bakermck_kpa]}
+- {date: 2025-08-23, actor: Philippines, event: "Konektadong Pinoy Act (RA 12234) lapses into law; franchise rule for data transmission ends.", s: [bakermck_kpa]}
 - {date: 2026-03-24, actor: BCDA, event: "BCDA leases the Poro Point landing station to InfiniVAN as an open gateway.", s: [bcda_infinivan_poro]}
 - {date: 2026-04-06, actor: Industry, event: "Globe joins the Candle consortium as investor and Nasugbu landing party.", s: [mb_globe_candle]}
-- {date: 2026-10-02, actor: Industry, event: "Philippines–Singapore cable cut; carriers reroute traffic.", s: [newsbytes_sg_cut]}
+- {date: 2026-10-02, actor: Industry, event: "Philippines–Singapore cable cut (1–2 October); carriers reroute traffic.", s: [newsbytes_sg_cut]}
+- {date: 2026-06-02, actor: Industry, event: "SEA-H2X declared ready for service (HMN Tech).", s: [devtel_seah2x_rfs]}

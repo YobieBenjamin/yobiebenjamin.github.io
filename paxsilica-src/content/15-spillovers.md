@@ -5,7 +5,7 @@ slug: /spillovers
 group: People and spillovers
 order: 71
 asof: 2026-12-11
-summary: "No Pax Silica document links the initiative to space launch or AI model development. This page covers those industries on their own facts, with any link stated as indirect."
+summary: "This site found no Pax Silica document that links the initiative to space launch or AI model development. This page covers those industries on their own facts, with any link stated as indirect."
 key:
   - {f: sp.sia, l: "US jobs per chip job"}
   - {f: sp.rocket_year, l: "First sounding rocket"}
@@ -14,7 +14,7 @@ key:
 
 ## Supplier ecosystems
 
-In the US, each direct semiconductor job supports {{f:sp.sia}} more jobs in suppliers and spending. Penang has {{f:sp.penang}}; that is a company count, not a jobs ratio. Gas suppliers, cleanroom builders and calibration labs already operate in the Philippines; the precision tooling and automation tier is thin.
+In the US, each direct semiconductor job supports {{f:sp.sia}} more jobs in suppliers and spending. Penang has {{f:sp.penang}}; that is a company count, not a jobs ratio.
 
 ## Space launch
 
@@ -30,7 +30,7 @@ Human-in-the-loop AI work already exists in the Philippines, including data labe
 
 Higher-skill roles are growing. PIDS projects the Philippine AI sector at {{f:ai.pids_market}}.
 
-AI systems that write code, generate training data and evaluate other models reduce demand for routine human labelling. This trend has not been measured for the Philippines; that is a gap.
+Whether AI systems that write code, generate training data and evaluate other models reduce demand for routine human labelling has not been measured for the Philippines; that is a gap.
 
 {{box:change}}
 A named supplier investment tied to a Pax Silica locator, or a measured change in Philippine AI-labelling employment, would change this page.

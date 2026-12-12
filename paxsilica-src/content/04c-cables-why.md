@@ -20,21 +20,21 @@ A data center sells two things: power and connectivity. Without international ca
 
 Three practical consequences follow:
 
-1. **Distance to a landing station adds cost and risk.** Every kilometre of land fibre between a landing station and a data center is a route that can be dug up. The Philippines' modern trans-Pacific systems land in Bicol, Aurora, La Union, Batangas and Davao, while most data center capacity is in Metro Manila and Calabarzon.
+1. **Distance to a landing station adds cost and risk.** Every kilometre of land fibre between a landing station and a data center is a route that can be dug up. The Philippines' modern trans-Pacific systems land in Camarines Norte (Bicol), Aurora, La Union, Cagayan and Davao; Batangas hosts the main intra-Asian systems; while most data center capacity is in Metro Manila and Calabarzon.
 2. **Diversity matters more than raw capacity.** A data center serving cloud customers needs at least two systems on separate routes. Capacity on one cable is not resilience.
-3. **The domestic backbone decides which sites work.** Cables land on the coast; the land network carries the traffic inland. The proposed Pax Silica zone in Central Luzon has no landing of its own and depends on land links to La Union, Baler or Batangas.
+3. **The domestic backbone decides which sites work.** Cables land on the coast; the land network carries the traffic inland. The proposed Pax Silica zone in Tarlac has no landing of its own and depends on land links to La Union, Baler or Batangas.
 
 ## The record of failures
 
-- During Typhoon Hato in August 2017, {{f:cab2.hato}} cables to Hong Kong were cut.
-- On {{f:cab2.sg_cut}}.
+- After a strong typhoon in late August 2017, {{f:cab2.hato}} cables to Hong Kong were cut.
+- On {{f:cab2.sg_cut}}, a Philippines–Singapore cable cut disrupted service nationwide, and Globe, PLDT and Converge rerouted traffic over other systems.
 - A cable damaged in the September 2025 Cebu earthquake was repaired {{f:cab2.cebu_repair}}.
 
-Repairs need one of a small number of cable ships, which serve the whole region. The Luzon Strait is both an earthquake zone and a typhoon track, and it is the shortest path north. The Luzon Bypass was built for exactly this reason: {{f:cab2.lbi_strait}}.
+The Luzon Bypass was built because of {{f:cab2.lbi_strait}}.
 
 ## The domestic backbone
 
-The country is about seven thousand islands, so much of its "domestic" fibre is also under the sea:
+The country is an archipelago, so much of its "domestic" fibre is also under the sea:
 
 - {{f:cab2.pdscn}}.
 - Converge's own network has {{f:cab2.cdscn}}.

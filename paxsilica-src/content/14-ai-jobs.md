@@ -16,7 +16,7 @@ key:
 
 ## The case that the threat is overstated
 
-IT-BPM still grew in 2025, to {{f:econ.itbpm_jobs}} workers and {{f:econ.itbpm_rev}} in revenue. The industry association says AI-affected entry-level staff were redeployed. Cavell projects global demand for human contact-center agents rising from {{f:ai.cavell}}. The Socioeconomic Planning Secretary has said the threat may be overstated.
+IT-BPM still grew in 2025, to {{f:econ.itbpm_jobs}} workers and {{f:econ.itbpm_rev}} in revenue. Cavell projects global demand for human contact-center agents rising from {{f:ai.cavell}}. The Economy, Planning and Development Secretary, Arsenio Balisacan, said in August 2026 that the threat may be overstated.
 
 ## United States: the entry level
 
@@ -27,7 +27,7 @@ Stanford's payroll study finds employment of workers aged {{f:ai.ages}} in the m
 ## The Philippines
 
 - ILO: {{f:ai.ilo_exposed}} jobs are exposed to generative AI; {{f:ai.ilo_top}} are in the highest band. Clerical work: {{f:ai.ilo_clerical}}. Women: {{f:ai.ilo_women}}.
-- IMF: {{f:ai.imf_exposed}} of workers are highly exposed; {{f:ai.imf_risk}} combine high exposure with low complementarity. In BPO the figure is {{f:ai.imf_bpo}}.
+- IMF: {{f:ai.imf_exposed}} of workers are highly exposed; {{f:ai.imf_risk}} combine high exposure with low complementarity. {{f:ai.imf_bpo}} of BPO workers are contact-centre clerks, a high-exposure, low-complementarity occupation.
 - Capital Economics cites {{f:ai.capecon}} vulnerable jobs.
 - Adoption: {{f:ai.chatbots}} of Philippine BPO firms use chatbots and {{f:ai.speech}} speech analytics.
 

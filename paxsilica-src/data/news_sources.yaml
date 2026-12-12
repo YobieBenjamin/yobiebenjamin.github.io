@@ -1,0 +1,11 @@
+# The news feed fetches these and keeps items whose headline or summary mentions the query.
+query: "Pax Silica"
+max_items: 200
+live_fact_keywords: [signed, signing, groundbreaking, signatory, signatories, BCDA, Foxconn, "New Clark"]
+sources:
+  - {name: "Google News search: Pax Silica", type: rss, url: "https://news.google.com/rss/search?q=%22Pax+Silica%22&hl=en-PH&gl=PH&ceid=PH:en"}
+  - {name: "Philippine News Agency", type: rss, url: "https://www.pna.gov.ph/latest.rss"}
+  - {name: "Inquirer.net", type: rss, url: "https://www.inquirer.net/fullfeed"}
+  - {name: "Philstar Business", type: rss, url: "https://www.philstar.com/rss/business"}
+  - {name: "BusinessWorld", type: rss, url: "https://www.bworldonline.com/feed/"}
+  - {name: "US State Department press releases", type: rss, url: "https://www.state.gov/rss-feed/press-releases/feed/"}

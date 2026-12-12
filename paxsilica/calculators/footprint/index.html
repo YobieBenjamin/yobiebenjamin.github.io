@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator: data-center footprint — Pax Silica and the Philippines</title>
+<meta name="description" content="Calculator: data-center footprint. Electricity use, power bill and share of the grid for a data center of any size.">
+<meta property="og:title" content="Calculator: data-center footprint — Pax Silica and the Philippines">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yobiebenjamin.github.io/paxsilica/calculators/footprint/">
+<link rel="canonical" href="https://yobiebenjamin.github.io/paxsilica/calculators/footprint/">
+<link rel="stylesheet" href="/paxsilica/assets/vendor/fonts.css">
+<link rel="stylesheet" href="/paxsilica/assets/site.css">
+<link rel="icon" href="/paxsilica/assets/favicon.svg" type="image/svg+xml">
+<script defer src="/paxsilica/assets/calc-core.js"></script><script defer src="/paxsilica/assets/calc-ui.js"></script>
+<script defer src="/paxsilica/assets/site.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mastin">
+    <a class="brand" href="/paxsilica/"><span class="tab" aria-hidden="true">PS</span><span><b>Pax Silica</b> and the Philippines</span></a>
+    <button class="navbtn" aria-expanded="false" aria-controls="topnav">Sections</button>
+  </div>
+  <nav id="topnav" class="topnav" aria-label="Sections"><div class="wrap scroll"><a href="/paxsilica/what-it-is/">The framework</a><a href="/paxsilica/economy/">The economy</a><a href="/paxsilica/cables/">Infrastructure</a><a href="/paxsilica/data-centers/">Data centers</a><a href="/paxsilica/packaging/">Industry</a><a href="/paxsilica/power/">Power</a><a href="/paxsilica/ai-and-jobs/">People and spillovers</a><a href="/paxsilica/claims/">Reference</a><a href="/paxsilica/calculators/" aria-current="true">Tools</a></div></nav>
+</header>
+<header class="band">
+  <div class="wrap bandin">
+    <div class="bandtext">
+      <p class="kicker"><a href="/paxsilica/">Home</a><span aria-hidden="true"> / </span>Tools</p>
+      <h1>Calculator: data-center footprint</h1>
+      <p class="summary">Electricity use, power bill and share of the grid for a data center of any size.</p>
+      <p class="asof">As of 11 Dec 2026 · <a href="/paxsilica/method/">How to read the evidence labels</a></p>
+    </div>
+    <svg class="gi" viewBox="0 0 128 128" aria-hidden="true"><path d="M24 34h80M24 64h80M24 94h80"/><circle cx="48" cy="34" r="8"/><circle cx="84" cy="64" r="8"/><circle cx="58" cy="94" r="8"/></svg>
+  </div>
+  
+</header>
+<div class="wrap grid">
+  <aside class="rail"><nav class="side" aria-label="Tools"><p class="sidet">Tools</p><ul><li><a href="/paxsilica/calculators/">Calculators</a></li><li><a href="/paxsilica/maps/">Maps</a></li><li><a href="/paxsilica/news/">News</a></li></ul></nav></aside>
+  <main id="main">
+    <article class="body"><form class="calc" data-calc="footprint" novalidate>
+<label class="ci"><span>IT load <i>(MW)</i></span><input type="number" name="it_mw" value="1000" step="any" min="0" inputmode="decimal"><small>Inference campuses: 20–100 MW. <a href="#fn-1">[1]</a></small></label>
+<label class="ci"><span>PUE (power usage effectiveness)</span><input type="number" name="pue" value="1.2" step="0.01" min="1" inputmode="decimal"><small>Total power ÷ IT power. 1.2–1.3 is typical for new AI builds.</small></label>
+<label class="ci"><span>Average load <i>(% of capacity)</i></span><input type="number" name="load_factor" value="90" step="any" min="0" max="100" inputmode="decimal"></label>
+<label class="ci"><span>Electricity price <i>(US$ per kWh)</i></span><input type="number" name="price_kwh" value="0.11" step="0.001" min="0" inputmode="decimal"><small>Philippine large-load range: <a href="#fn-2">[2]</a></small></label>
+<label class="ci"><span>National generation <i>(TWh a year)</i></span><input type="number" name="national_twh" value="126.9" step="any" min="0" inputmode="decimal"><small>Philippines, 2024. <a href="#fn-3">[3]</a></small></label>
+<label class="ci"><span>Grid peak demand <i>(MW)</i></span><input type="number" name="peak_mw" value="14016" step="any" min="0" inputmode="decimal"><small>Luzon peak. <a href="#fn-4">[4]</a></small></label>
+<output class="res" aria-live="polite"></output></form>
+<section class="notes" aria-labelledby="notes-h"><h2 id="notes-h">Notes and sources</h2><ol><li id="fn-1"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>20–100 MW</b> — as of 1 Jan 2025. <div class="src">Source: <a href="https://build.inc/insights/training-vs-inference-data-center-design-differences" rel="noopener">Build.inc, “Training vs inference data center design differences”</a> (1 Jan 2025)</div></li><li id="fn-2"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>$0.110–0.121 per kWh</b> — as of 1 Feb 2026. Philippine contracted large-load prices in an interested party's paper. <div class="src">Source: <a href="https://meralcomain.s3.ap-southeast-1.amazonaws.com/2026-02/positioning_the_philippines_for_hyperscale_data_center_growth.pdf" rel="noopener">Meralco (interested party), “Positioning the Philippines for Hyperscale Data Center Growth”</a> (1 Feb 2026)</div></li><li id="fn-3"><span class="tb tb-M">MEASURED</span> <b>126.9 TWh</b> — as of 31 Dec 2024. <div class="src">Source: <a href="https://prod-cms.doe.gov.ph/documents/d/guest/2024-philippine-energy-situationer-and-key-energy-statistics-pdf" rel="noopener">Department of Energy, “2024 Philippine Energy Situationer and Key Energy Statistics”</a> (1 Jun 2025)</div></li><li id="fn-4"><span class="tb tb-M">MEASURED</span> <b>about 14 GW</b> — as of 31 Dec 2025. <div class="src">Source: <a href="https://caseforsea.org/when-demand-climbed-and-prices-fell-renewable-energy-in-the-philippine-power-system-2023-to-2025/" rel="noopener">CASE for SEA, “When demand climbed and prices fell”</a> (1 Jun 2025)</div></li></ol></section></article>
+    <nav class="pn" aria-label="Previous and next"><a rel="prev" href="/paxsilica/calculators/"><small>Previous</small>Calculators</a></nav>
+  </main>
+</div>
+<footer class="foot">
+  <div class="wrap footin">
+    <div>
+      <p class="fbrand"><span class="tab" aria-hidden="true">PS</span> <b>Pax Silica</b> and the Philippines</p>
+      <p>A fact-only reference. Every number links to its source and carries a label for the kind of evidence behind it.</p>
+      <p class="legend2"><span class="tb tb-M">MEASURED</span> <span class="tb tb-P">OFFICIAL PROJECTION</span> <span class="tb tb-E">INDUSTRY ESTIMATE</span> <span class="tb tb-D">DISPUTED</span> <span class="tb tb-X">DERIVED</span> <span class="tb tb-N">NO DATA</span></p>
+    </div>
+    <div>
+      <p>Found an error? Write to yobie AT ieee DOT org. Every change is logged on the <a href="/paxsilica/corrections/">corrections page</a>.</p>
+      <p><a href="/paxsilica/sources/">Sources</a> · <a href="/paxsilica/method/">Method</a> · <a href="/paxsilica/glossary/">Glossary</a> · <a href="/paxsilica/data/facts.json">All facts (JSON)</a></p>
+      <p class="small">By Yobie Benjamin. Coastlines: Natural Earth (public domain). Interactive maps: Leaflet.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

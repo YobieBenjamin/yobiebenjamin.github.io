@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"LineString","coordinates":[[121.12,14.8],[121.09,14.62],[121.06,14.45],[121.02,14.25]]},"properties":{"name":"West Valley Fault (approximate trace)","detail":"PHIVOLCS scenario: M7.2, about 168,000 buildings, 33,000–48,000 deaths.","tier":"P","source":"PHIVOLCS West Valley Fault scenario"}}]}

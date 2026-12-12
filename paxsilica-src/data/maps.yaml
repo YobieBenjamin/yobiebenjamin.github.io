@@ -1,0 +1,35 @@
+ph_cables:
+  title: "Philippine submarine cable landings and trans-Pacific systems"
+  page: /cables
+  center: [12.5, 123.5]
+  zoom: 5
+  note: "Built from this site's cable register, not from any copyrighted cable map."
+  layers:
+    - {name: "Cable landing areas", file: cables_ph.geojson, color: "#2e6f8e"}
+    - {name: "Trans-Pacific systems (direction only)", file: transpacific.geojson, color: "#e3120b", dash: "6 4"}
+asia_cables:
+  title: "Asia: what is known about cable ownership by country"
+  page: /cables/asia
+  center: [12, 115]
+  zoom: 3
+  note: "Only the Philippines has a full ownership tally on this site; other countries show NO DATA for the split."
+  open: true
+  layers:
+    - {name: "Countries compared", file: asia_cables.geojson, color: "#2e6f8e"}
+sites:
+  title: "Candidate locations, cable landings and hazard"
+  page: /data-centers/design-and-location
+  center: [12.5, 122.5]
+  zoom: 5
+  layers:
+    - {name: "Candidate locations", file: sites.geojson, color: "#e3120b"}
+    - {name: "Cable landing areas", file: cables_ph.geojson, color: "#2e6f8e"}
+    - {name: "West Valley Fault", file: hazard.geojson, color: "#a66300"}
+power:
+  title: "Where firm power sources are"
+  page: /power
+  center: [12.5, 122.5]
+  zoom: 5
+  layers:
+    - {name: "Power sources", file: power.geojson, color: "#1c7a4a"}
+    - {name: "Candidate data-center locations", file: sites.geojson, color: "#e3120b"}

@@ -1,0 +1,33 @@
+{
+  "name": "paxsilica-ph",
+  "version": "1.0.0",
+  "description": "Pax Silica and the Philippines — fact-only static site for yobie.com/paxsilica",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs && node scripts/selftest.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "selftest": "node scripts/selftest.mjs",
+    "news": "node scripts/fetch-news.mjs",
+    "geo": "node scripts/make-geo.mjs",
+    "serve": "node scripts/serve.mjs",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "author": "Yobie Benjamin",
+  "license": "ISC",
+  "dependencies": {
+    "js-yaml": "^5.6.0",
+    "markdown-it": "^15.0.3"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/source-serif-4": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

@@ -1,0 +1,136 @@
+gdp_vs_jobs:
+  title: "Share of GDP vs share of jobs, by sector (2025)"
+  note: "GDP share at current prices (BSP); jobs share December 2025 (PSA Labor Force Survey)."
+  series:
+    - {label: Agriculture, group: "Share of GDP", f: econ.sh.agri25}
+    - {label: Agriculture, group: "Share of jobs", f: econ.jobs.agri}
+    - {label: Industry, group: "Share of GDP", f: econ.sh.ind25}
+    - {label: Industry, group: "Share of jobs", f: econ.jobs.ind}
+    - {label: Services, group: "Share of GDP", f: econ.sh.svc25}
+    - {label: Services, group: "Share of jobs", f: econ.jobs.svc}
+pillars:
+  title: "The three dollar pillars, 2025 (US$ billion)"
+  series:
+    - {label: Electronics exports, f: econ.elec_exports}
+    - {label: IT-BPM export revenue, f: econ.itbpm_rev}
+    - {label: OFW personal remittances, f: econ.remit_personal}
+services_split:
+  title: "Largest service and industry sub-sectors, share of GDP (2023)"
+  series:
+    - {label: Wholesale and retail trade, f: econ.sh.trade23}
+    - {label: Manufacturing, f: econ.sh.mfg23}
+    - {label: Finance and insurance, f: econ.sh.fin23}
+    - {label: Construction, f: econ.sh.con23}
+    - {label: Professional and business services, f: econ.sh.pbs23}
+    - {label: Real estate, f: econ.sh.re23}
+    - {label: Public administration, f: econ.sh.pa23}
+    - {label: Transport and storage, f: econ.sh.trans23}
+    - {label: Education, f: econ.sh.edu23}
+    - {label: Utilities, f: econ.sh.util23}
+    - {label: Information and communication, f: econ.sh.ict23}
+    - {label: Accommodation and food service, f: econ.sh.acc23}
+    - {label: Human health, f: econ.sh.health23}
+    - {label: Mining, f: econ.sh.min23}
+cable_owners:
+  title: "Design capacity of Philippine-landing systems, by owner group (Tbps)"
+  note: "Active and planned systems. SJC appears in both groups."
+  series:
+    - {label: "US hyperscaler owners", f: cab.us_tbps}
+    - {label: "PRC state-carrier owners", f: cab.cn_tbps}
+cable_largest:
+  title: "Largest systems landing in the Philippines (design Tbps)"
+  series:
+    - {label: Candle (planned), f: cab.candle}
+    - {label: Bifrost, f: cab.bifrost}
+    - {label: TPU (under construction), f: cab.tpu}
+    - {label: Apricot, f: cab.apricot}
+    - {label: PLCN, f: cab.plcn}
+wue:
+  title: "On-site water per kWh of IT energy (litres)"
+  note: "Evaporative bar drawn at the low end of its range. Fairwater figure is too small to see at this scale."
+  series:
+    - {label: Legacy evaporative tower, f: dc.wue_evap}
+    - {label: Microsoft fleet FY2024, f: dc.wue_ms}
+    - {label: Meta new facilities, f: dc.wue_meta}
+    - {label: AWS fleet 2025, f: dc.wue_aws}
+    - {label: Fairwater Atlanta (derived), f: dc.fw_wue}
+us_water:
+  title: "US data centers, water in 2023 (billion litres)"
+  series:
+    - {label: On site (cooling), f: dc.us_onsite}
+    - {label: At the power plants, f: dc.us_offsite}
+gw_water:
+  title: "1 GW campus: water per day (million litres)"
+  series:
+    - {label: Power plants, coal-heavy grid, f: gw.offsite_coal}
+    - {label: On site, AWS-level cooling, f: gw.onsite}
+    - {label: Power plants, flash geothermal, f: gw.offsite_geo}
+margins:
+  title: "Gross margin by step of the chain (2025)"
+  series:
+    - {label: ASE assembly and test, f: pk.m_ase}
+    - {label: Amkor, f: pk.m_amkor}
+    - {label: EMS industry, f: pk.m_ems}
+    - {label: Foxconn, f: pk.m_foxconn}
+    - {label: Quanta, f: pk.m_quanta}
+genmix:
+  title: "Philippine power generation by source, 2024 (%)"
+  series:
+    - {label: Coal, f: pw.coal_share}
+    - {label: Renewables, f: pw.re_share}
+    - {label: Natural gas, f: pw.gas_share}
+    - {label: Oil, f: pw.oil_share}
+co2:
+  title: "CO2 per MWh (kg); bars at the midpoint of each range"
+  series:
+    - {label: Backup diesel, f: cc.diesel_em}
+    - {label: Global grid average, f: cc.grid_em}
+    - {label: Combined-cycle gas, f: cc.ngcc_em}
+    - {label: Combined-cycle gas with capture, f: cc.ngcc_ccs}
+stanford:
+  title: "Employment of 22–25-year-olds in the most AI-exposed jobs, gap below trend (%)"
+  series:
+    - {label: "July 2025 study", f: ai.stanford_prev}
+    - {label: "June 2026 data", f: ai.stanford_gap}
+ibpap:
+  title: "IT-BPM revenue: 2025 actual vs 2028 targets (US$ billion)"
+  series:
+    - {label: "Old 2028 target", f: ai.ibpap_old_rev}
+    - {label: "Revised 2028 target", f: ai.ibpap_new_rev}
+    - {label: "2025 actual", f: ai.ibpap_now_rev}
+cmp_dc:
+  title: "Data-center electricity use (TWh): 2024 measured vs 2030 projection"
+  note: "Ember. Projections shown lighter with dashed outline."
+  series:
+    - {label: Malaysia, group: "2024", f: cmp.dc24.my}
+    - {label: Malaysia, group: "2030 projection", f: cmp.dc30.my}
+    - {label: Indonesia, group: "2024", f: cmp.dc24.id}
+    - {label: Indonesia, group: "2030 projection", f: cmp.dc30.id}
+    - {label: Philippines, group: "2024", f: cmp.dc24.ph}
+    - {label: Philippines, group: "2030 projection", f: cmp.dc30.ph}
+    - {label: Singapore, group: "2024", f: cmp.dc24.sg}
+    - {label: Singapore, group: "2030 projection", f: cmp.dc30.sg}
+    - {label: Thailand, group: "2024", f: cmp.dc24.th}
+    - {label: Thailand, group: "2030 projection", f: cmp.dc30.th}
+    - {label: Vietnam, group: "2024", f: cmp.dc24.vn}
+    - {label: Vietnam, group: "2030 projection", f: cmp.dc30.vn}
+cmp_res:
+  title: "Residential electricity price, June 2026 (₱ per kWh)"
+  series:
+    - {label: Singapore, f: cmp.res.sg}
+    - {label: Philippines, f: cmp.res.ph}
+    - {label: Japan, f: cmp.res.jp}
+    - {label: Thailand, f: cmp.res.th}
+    - {label: Indonesia, f: cmp.res.id}
+    - {label: Vietnam, f: cmp.res.vn}
+    - {label: Malaysia, f: cmp.res.my}
+cmp_ll:
+  title: "Large-load electricity price (US$ per kWh); Philippine bar at midpoint of its range"
+  note: "Figures from a paper by an interested party (Meralco)."
+  series:
+    - {label: Singapore, f: cmp.ll.sg}
+    - {label: Malaysia, f: cmp.ll.my}
+    - {label: Thailand, f: cmp.ll.th}
+    - {label: Philippines, f: cmp.ll.ph}
+    - {label: Vietnam, f: cmp.ll.vn}
+    - {label: Indonesia, f: cmp.ll.id}

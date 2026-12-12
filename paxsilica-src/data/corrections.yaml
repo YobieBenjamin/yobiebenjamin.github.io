@@ -1,0 +1,2 @@
+# Each entry: {date, fact, old, new, reason}. The build fails if a published fact changes without an entry here.
+[]

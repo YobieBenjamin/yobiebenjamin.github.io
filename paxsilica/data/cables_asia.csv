@@ -1,0 +1,11 @@
+country,us_hyperscaler_owned_systems,us_tbps,prc_carrier_owned_systems,prc_tbps,context,sources
+Philippines,8,1533,5,689,"Full tally from this site's register (active and planned).",cable_register
+Vietnam,NO DATA,NO DATA,NO DATA,NO DATA,"Plans 10 new cables by 2030; US urged it to avoid HMN Tech.",star_vn_cables
+Malaysia,NO DATA,NO DATA,NO DATA,NO DATA,"US-backed MY-VN-SG-TH cable to choose NEC or Alcatel (Oct 2026).",nst_newcable
+Indonesia,NO DATA,NO DATA,NO DATA,NO DATA,"ISEAS reports Chinese firms present in the cable sector.",iseas_cables
+Singapore,NO DATA,NO DATA,NO DATA,NO DATA,"Regional landing hub; Pax Silica founding signatory.",inq_founding7
+Thailand,NO DATA,NO DATA,NO DATA,NO DATA,"Cloud regions all Chinese-owned in 2024 (TeleGeography); THUS cable via Manila under study.",telegeo_cloud;inq_thus
+Cambodia,NO DATA,NO DATA,NO DATA,NO DATA,"ISEAS reports a strong Chinese presence in the cable sector.",iseas_cables
+Taiwan,NO DATA,NO DATA,NO DATA,NO DATA,"PLCN and TPU connect Taiwan and the Philippines to the US.",cable_register
+Japan,NO DATA,NO DATA,NO DATA,NO DATA,"Pax Silica founding signatory.",inq_founding7
+South Korea,NO DATA,NO DATA,NO DATA,NO DATA,"Pax Silica founding signatory.",inq_founding7

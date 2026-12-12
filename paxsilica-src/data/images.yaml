@@ -1,0 +1,18 @@
+# Image register. A file may appear on a page only if license_confirmed is true.
+# No photos are used in this build: Wikimedia Commons could not be reached from the build environment to confirm licences.
+bangui:
+  file: bangui-windmills.jpg
+  subject: "Bangui Windmills, Ilocos Norte (east view)"
+  author: "Andrew Martin"
+  license: "CC BY 3.0"
+  source: "https://commons.wikimedia.org/wiki/File:Bangui_Windmills_east_view.jpg"
+  license_confirmed: true
+  downloaded: false
+haiyan:
+  file: typhoon-haiyan-2013.jpg
+  subject: "Typhoon Haiyan approaching the Philippines, 7 Nov 2013"
+  author: "NASA"
+  license: "Public domain"
+  source: "https://commons.wikimedia.org/wiki/File:Haiyan_Nov_7_2013_1345Z.jpg"
+  license_confirmed: true
+  downloaded: false

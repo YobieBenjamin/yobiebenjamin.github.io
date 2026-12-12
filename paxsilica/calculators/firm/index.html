@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator: firm-power mix — Pax Silica and the Philippines</title>
+<meta name="description" content="Calculator: firm-power mix. Split a continuous load among solar with storage, geothermal, gas and diesel, and see panels, storage, land, emissions and water.">
+<meta property="og:title" content="Calculator: firm-power mix — Pax Silica and the Philippines">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yobiebenjamin.github.io/paxsilica/calculators/firm/">
+<link rel="canonical" href="https://yobiebenjamin.github.io/paxsilica/calculators/firm/">
+<link rel="stylesheet" href="/paxsilica/assets/vendor/fonts.css">
+<link rel="stylesheet" href="/paxsilica/assets/site.css">
+<link rel="icon" href="/paxsilica/assets/favicon.svg" type="image/svg+xml">
+<script defer src="/paxsilica/assets/calc-core.js"></script><script defer src="/paxsilica/assets/calc-ui.js"></script>
+<script defer src="/paxsilica/assets/site.js"></script>
+</head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mastin">
+    <a class="brand" href="/paxsilica/"><span class="tab" aria-hidden="true">PS</span><span><b>Pax Silica</b> and the Philippines</span></a>
+    <button class="navbtn" aria-expanded="false" aria-controls="topnav">Sections</button>
+  </div>
+  <nav id="topnav" class="topnav" aria-label="Sections"><div class="wrap scroll"><a href="/paxsilica/what-it-is/">The framework</a><a href="/paxsilica/economy/">The economy</a><a href="/paxsilica/cables/">Infrastructure</a><a href="/paxsilica/data-centers/">Data centers</a><a href="/paxsilica/packaging/">Industry</a><a href="/paxsilica/power/">Power</a><a href="/paxsilica/ai-and-jobs/">People and spillovers</a><a href="/paxsilica/claims/">Reference</a><a href="/paxsilica/calculators/" aria-current="true">Tools</a></div></nav>
+</header>
+<header class="band">
+  <div class="wrap bandin">
+    <div class="bandtext">
+      <p class="kicker"><a href="/paxsilica/">Home</a><span aria-hidden="true"> / </span>Tools</p>
+      <h1>Calculator: firm-power mix</h1>
+      <p class="summary">Split a continuous load among solar with storage, geothermal, gas and diesel, and see panels, storage, land, emissions and water.</p>
+      <p class="asof">As of 11 Dec 2026 · <a href="/paxsilica/method/">How to read the evidence labels</a></p>
+    </div>
+    <svg class="gi" viewBox="0 0 128 128" aria-hidden="true"><path d="M24 34h80M24 64h80M24 94h80"/><circle cx="48" cy="34" r="8"/><circle cx="84" cy="64" r="8"/><circle cx="58" cy="94" r="8"/></svg>
+  </div>
+  
+</header>
+<div class="wrap grid">
+  <aside class="rail"><nav class="side" aria-label="Tools"><p class="sidet">Tools</p><ul><li><a href="/paxsilica/calculators/">Calculators</a></li><li><a href="/paxsilica/maps/">Maps</a></li><li><a href="/paxsilica/news/">News</a></li></ul></nav></aside>
+  <main id="main">
+    <article class="body"><form class="calc" data-calc="firm" novalidate>
+<label class="ci"><span>Continuous load to serve <i>(MW)</i></span><input type="number" name="load_mw" value="1000" step="any" min="0" inputmode="decimal"></label>
+<fieldset><legend>Share of annual energy from each source (must add up to 100%)</legend>
+<label class="ci"><span>Solar with storage <i>(%)</i></span><input type="number" name="solar_pct" value="50" step="any" min="0" max="100" inputmode="decimal"></label>
+<label class="ci"><span>Geothermal <i>(%)</i></span><input type="number" name="geo_pct" value="20" step="any" min="0" max="100" inputmode="decimal"></label>
+<label class="ci"><span>Gas (combined cycle, no capture) <i>(%)</i></span><input type="number" name="gas_pct" value="30" step="any" min="0" max="100" inputmode="decimal"></label>
+<label class="ci"><span>Diesel <i>(%)</i></span><input type="number" name="diesel_pct" value="0" step="any" min="0" max="100" inputmode="decimal"></label>
+</fieldset>
+<label class="ci"><span>Solar capacity factor <i>(%)</i></span><input type="number" name="solar_cf" value="18.5" step="0.1" min="0" max="100" inputmode="decimal"><small>Philippines, AC basis: <a href="#fn-1">[1]</a></small></label>
+<label class="ci"><span>Hours of storage for the solar share <i>(hours)</i></span><input type="number" name="storage_hours" value="14" step="any" min="0" inputmode="decimal"><small>Night hours to carry. Monsoon weeks need far more; see the overbuild note on the power page.</small></label>
+<label class="ci"><span>Land per MWac of solar <i>(ha)</i></span><input type="number" name="ha_per_mwac" value="1.2" step="0.1" min="0" inputmode="decimal"><small>Dense Philippine example: <a href="#fn-2">[2]</a> US benchmark: <a href="#fn-3">[3]</a></small></label>
+<label class="ci"><span>Gas emissions <i>(t CO2 per MWh)</i></span><input type="number" name="gas_t_mwh" value="0.35" step="0.01" min="0" inputmode="decimal"><small>Combined cycle: <a href="#fn-4">[4]</a></small></label>
+<label class="ci"><span>Diesel emissions <i>(t CO2 per MWh)</i></span><input type="number" name="diesel_t_mwh" value="0.79" step="0.01" min="0" inputmode="decimal"><small>Backup diesel: <a href="#fn-5">[5]</a></small></label>
+<label class="ci"><span>Geothermal water <i>(L per MWh)</i></span><input type="number" name="geo_l_mwh" value="38" step="any" min="0" inputmode="decimal"><small>Flash geothermal: <a href="#fn-6">[6]</a></small></label>
+<p class="nmeta">Geothermal and solar lifecycle emissions are not included: this site has no sourced Philippine figure for them (NO DATA).</p>
+<output class="res" aria-live="polite"></output></form>
+<aside class="box box-caveat"><h3>Caveats</h3>
+<p>This is an energy-balance sketch. It does not model monsoon weeks, transmission, reserve margins or costs; see the power page for the firm-power analysis.</p>
+</aside>
+<section class="notes" aria-labelledby="notes-h"><h2 id="notes-h">Notes and sources</h2><ol><li id="fn-1"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>about 16–20% (AC basis)</b> — as of 3 Jun 2015. <div class="src">Source: <a href="https://asiacleanenergyforum.adb.org/wp-content/uploads/2015/06/Iban-Vendrell_Mott-MacDonald-ASEF-Solar-Energy-Forum-Session-2_03062015.pdf" rel="noopener">Mott MacDonald (ADB Asia Clean Energy Forum), “Solar resource and capacity factors in the Philippines”</a> (3 Jun 2015)</div></li><li id="fn-2"><span class="tb tb-P">OFFICIAL PROJECTION</span> <b>3,500 MWdc on about 3,500 ha</b> — as of 1 Jan 2026. <div class="src">Source: <a href="https://en.wikipedia.org/wiki/Meralco_Terra_Solar_Farm" rel="noopener">Wikipedia (citing Meralco/Terra Solar releases), “Meralco Terra Solar Farm”</a> (1 Jan 2026)</div></li><li id="fn-3"><span class="tb tb-M">MEASURED</span> <b>about 7.9 acres per MWac (about 3.2 ha)</b> — as of 1 Jun 2013. <div class="src">Source: <a href="https://www.osti.gov/biblio/1086349" rel="noopener">National Renewable Energy Laboratory, “Land-Use Requirements for Solar Power Plants in the United States (TP-6A20-56290)”</a> (1 Jun 2013)</div></li><li id="fn-4"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>about 330–370 kg CO2 per MWh</b> — as of 1 May 2026. <div class="src">Source: <a href="https://www.globalccsinstitute.com/wp-content/uploads/2026/08/GCCSI-Briefing-NGCC-w-CCS-20260501.pdf" rel="noopener">Global CCS Institute, “Briefing: natural gas combined cycle power generation with CCS”</a> (1 May 2026)</div></li><li id="fn-5"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>about 0.79 kg CO2 per kWh</b> — as of 1 Oct 2025. <div class="src">Source: <a href="https://icef.go.jp/wp-content/themes/icef_new/pdf/roadmap/2025/11_CHAPTER%20%E2%85%A2%20%E2%80%93%201.%20ON-SITE%20GREENHOUSE%20GAS%20EMISSIONS%20(SCOPE%201)%20.pdf" rel="noopener">ICEF Sustainable Data Centers Roadmap, “Chapter III-1: On-site greenhouse gas emissions”</a> (1 Oct 2025)</div></li><li id="fn-6"><span class="tb tb-E">INDUSTRY ESTIMATE</span> <b>about 38 L per MWh</b> — as of 17 Aug 2026. <div class="src">Source: <a href="https://www.state.gov/pax-silica" rel="noopener">Project research file, “Pax Silica project master index (framework facts, decisions, live facts list)”</a> (6 Nov 2026)</div></li></ol></section></article>
+    <nav class="pn" aria-label="Previous and next"><span></span></nav>
+  </main>
+</div>
+<footer class="foot">
+  <div class="wrap footin">
+    <div>
+      <p class="fbrand"><span class="tab" aria-hidden="true">PS</span> <b>Pax Silica</b> and the Philippines</p>
+      <p>A fact-only reference. Every number links to its source and carries a label for the kind of evidence behind it.</p>
+      <p class="legend2"><span class="tb tb-M">MEASURED</span> <span class="tb tb-P">OFFICIAL PROJECTION</span> <span class="tb tb-E">INDUSTRY ESTIMATE</span> <span class="tb tb-D">DISPUTED</span> <span class="tb tb-X">DERIVED</span> <span class="tb tb-N">NO DATA</span></p>
+    </div>
+    <div>
+      <p>Found an error? Write to yobie AT ieee DOT org. Every change is logged on the <a href="/paxsilica/corrections/">corrections page</a>.</p>
+      <p><a href="/paxsilica/sources/">Sources</a> · <a href="/paxsilica/method/">Method</a> · <a href="/paxsilica/glossary/">Glossary</a> · <a href="/paxsilica/data/facts.json">All facts (JSON)</a></p>
+      <p class="small">By Yobie Benjamin. Coastlines: Natural Earth (public domain). Interactive maps: Leaflet.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -23,5 +23,8 @@
 - {date: 2026-10-23, actor: "United States", event: "Paraguay signs; State claims 26 signatories.", s: [supp_2026_11]}
 - {date: 2026-11-03, actor: BCDA, event: "BCDA says about 200 Aetas will be relocated.", s: [ga_bcda_aeta]}
 - {date: 2026-11-08, actor: Philippines, event: "No zone announcement at the ASEAN Summit.", s: [star_noannounce]}
+- {date: 2026-11-14, actor: BCDA, event: "Ariel Nepomuceno succeeds Joshua Bingcang as BCDA president.", s: [tribune_bcda_new]}
 - {date: 2026-11-18, actor: Philippines, event: "President says signing is not on the agenda of the US President's visit.", s: [verafiles_nosign]}
 - {date: 2026-12-01, actor: Philippines, event: "GEA-5 offshore wind auction scheduled (result to be checked).", s: [splash_wind]}
+- {date: 2026-12-01, actor: Philippines, event: "Budget deliberations: no Pax Silica funding in BCDA's proposed 2027 budget.", s: [gma_nobudget]}
+- {date: 2026-12-07, actor: BCDA, event: "BCDA president says there is no movement on Pax Silica.", s: [context_nomove]}

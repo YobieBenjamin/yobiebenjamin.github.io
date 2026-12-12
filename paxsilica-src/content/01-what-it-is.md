@@ -40,8 +40,11 @@ The Philippines signed on {{f:status.ph_joined}} as the {{f:status.ph_order}} si
 | Groundbreakings in any member country | {{f:status.groundbreakings}} |
 | US–Philippine zone framework | {{f:status.framework}} |
 | Secretariat | {{f:ps.nosecretariat}} |
+| BCDA funding | {{f:status.no_budget}} |
 
 ## The Philippine zone
+
+BCDA's president since November is {{f:status.bcda_head}}; in December he said {{f:status.no_movement}}. The outgoing president said the lead would pass to {{f:status.ph_lead}}.
 
 The proposed zone covers {{f:ps.zone_ha}} inside New Clark City, which spans {{f:ps.nccity_ha}} in Capas and Bamban, Tarlac. BCDA runs it. Locators would get leases of {{f:ps.lease}} and a {{f:ps.grace}} grace period on lease payments.
 

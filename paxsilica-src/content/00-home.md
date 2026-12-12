@@ -14,7 +14,8 @@ summary: "A fact-only reference on the US-led Pax Silica initiative and the Phil
 - Pax Silica is a US State Department-led, non-binding declaration on semiconductor and AI supply chains, announced on {{f:ps.announced}}. It has no treaty, budget or dispute mechanism, and its principal official has said {{f:ps.nosecretariat}}.
 - The Philippines signed the Declaration on {{f:status.ph_joined}}, the {{f:status.ph_order}} signatory.
 - The separate US–Philippine framework for a zone in New Clark City, Tarlac, is {{f:status.framework}}. The Palace target is {{f:status.palace_target}}.
-- The Bases Conversion and Development Authority (BCDA) now describes the site as a {{f:status.bcda_desc}}. Its president said in August 2026: {{f:status.nohyper}}.
+- The Bases Conversion and Development Authority (BCDA) describes the site as a {{f:status.bcda_desc}}. Its then-president said in August 2026: {{f:status.nohyper}}.
+- BCDA changed leadership in November 2026: {{f:status.bcda_head}}. In December he said: {{f:status.no_movement}}. There is {{f:status.no_budget}}.
 - Groundbreakings under Pax Silica in any member country so far: {{f:status.groundbreakings}}.
 
 ## How to use this site

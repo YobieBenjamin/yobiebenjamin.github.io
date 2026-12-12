@@ -22,13 +22,14 @@ export function parseRSS(xml, fallbackOutlet) {
   }).filter(i => i.title && /^https?:\/\//.test(i.url));
 }
 
+const excluded = new Set((cfg.exclude_outlets || []).map(o => o.toLowerCase()));
 const q = new RegExp(cfg.query.replace(/\s+/g, '\\s+'), 'i');
 let ok = 0; const fetched = [];
 const feeds = fixture ? [{ name: 'fixture', xml: fs.readFileSync(fixture, 'utf8') }] : cfg.sources;
 for (const s of feeds) {
   try {
     const xml = s.xml ?? await (await fetch(s.url, { headers: { 'user-agent': 'yobie.com/paxsilica news bot' }, signal: AbortSignal.timeout(20000) })).text();
-    const items = parseRSS(xml, s.name).filter(i => q.test(i.title) || q.test(i.summary));
+    const items = parseRSS(xml, s.name).filter(i => (q.test(i.title) || q.test(i.summary)) && !excluded.has(i.outlet.toLowerCase()));
     fetched.push(...items); ok++;
   } catch (e) { console.warn(`news: ${s.name} failed: ${e.message}`); }
 }
@@ -37,7 +38,7 @@ if (!ok) { console.warn('news: every source failed; keeping existing news.json')
 const norm = t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const seen = new Set(current.items.flatMap(i => [i.url, norm(i.title)]));
 const fresh = fetched.filter(i => !seen.has(i.url) && !seen.has(norm(i.title)) && (seen.add(i.url), seen.add(norm(i.title)), true));
-const items = [...fresh.map(({ summary, ...rest }) => rest), ...current.items].sort((a, b) => b.published.localeCompare(a.published)).slice(0, cfg.max_items);
+const items = [...fresh.map(({ summary, ...rest }) => rest), ...current.items.filter(i => !excluded.has(String(i.outlet).toLowerCase()))].sort((a, b) => b.published.localeCompare(a.published)).slice(0, cfg.max_items);
 const kw = new RegExp(`\\b(${cfg.live_fact_keywords.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'i');
 const review = fresh.filter(i => kw.test(i.title) || kw.test(i.summary)).map(i => ({ title: i.title, outlet: i.outlet, url: i.url, published: i.published }));
 fs.writeFileSync(newsPath, JSON.stringify({ updated: new Date().toISOString(), items }, null, 1));

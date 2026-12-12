@@ -1,7 +1,8 @@
 # The news feed fetches these and keeps items whose headline or summary mentions the query.
 query: "Pax Silica"
 max_items: 200
-live_fact_keywords: [signed, signing, groundbreaking, signatory, signatories, BCDA, Foxconn, "New Clark"]
+exclude_outlets: [Facebook, Instagram, X, Twitter, TikTok, YouTube, LinkedIn, Reddit, Threads]
+live_fact_keywords: [signed, signing, Nepomuceno, budget, funding, groundbreaking, signatory, signatories, BCDA, Foxconn, "New Clark"]
 sources:
   - {name: "Google News search: Pax Silica", type: rss, url: "https://news.google.com/rss/search?q=%22Pax+Silica%22&hl=en-PH&gl=PH&ceid=PH:en"}
   - {name: "Philippine News Agency", type: rss, url: "https://www.pna.gov.ph/latest.rss"}

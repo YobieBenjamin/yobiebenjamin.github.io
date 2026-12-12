@@ -366,3 +366,9 @@ cab.routing: {v: "US scrutiny of China-linked landings adds cost and delay to re
 cab.iseas: {v: "Chinese firms hold a strong position in the cable sectors of Cambodia and Indonesia", t: E, d: 2024-01-01, s: [iseas_cables]}
 cab.mvst: {v: "US-backed Malaysia–Vietnam–Singapore–Thailand cable choosing NEC or Alcatel", t: M, d: 2026-10-22, s: [nst_newcable]}
 ai.ages: {v: "22–25", t: M, d: 2026-06-30, s: [stanford_canaries], n: "Age band studied."}
+
+# ---------------- STATUS UPDATE, 12 Dec 2026 ----------------
+status.bcda_head: {v: "Ariel Nepomuceno, BCDA president since November 2026", t: M, d: 2026-11-14, s: [tribune_bcda_new, newswav_rodolfo], live: true, reviewed: 2026-12-12, n: "Replaced Joshua Bingcang, who moved to the Philippine Economic Zone Authority."}
+status.no_movement: {v: "\"As of today, there's no movement or development on Pax Silica\"", t: M, d: 2026-12-07, s: [context_nomove], live: true, reviewed: 2026-12-12, n: "BCDA President Ariel Nepomuceno, who also said no specific Pax Silica agreement had been discussed with the US or any other state."}
+status.no_budget: {v: "No funding for Pax Silica in BCDA's proposed 2027 budget", t: M, d: 2026-12-01, s: [gma_nobudget], live: true, reviewed: 2026-12-12, n: "Stated during Philippine budget deliberations; BCDA also committed to hold off on any displacement pending funds."}
+status.ph_lead: {v: "Trade Undersecretary Ceferino Rodolfo", t: E, d: 2026-11-11, s: [newswav_rodolfo], live: true, reviewed: 2026-12-12, n: "Named by outgoing BCDA president Bingcang as taking the lead on the initiative; no official order located."}

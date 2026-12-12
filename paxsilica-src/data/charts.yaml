@@ -145,3 +145,13 @@ wesm_2026:
     - {label: May, f: pw2.wesm_may}
     - {label: Jun, f: pw2.wesm_jun}
     - {label: Jul, f: pw2.wesm_jul}
+gas_need:
+  title: "Gas a year: round-the-clock power plants vs Philippine supply (billion cubic feet)"
+  note: "Plant figures derived by this site at full load all year: combined cycle at 6,500 Btu per kWh; aeroderivatives at 9,000 (a lower bound). Supply bars are measured: national extraction (PSA, 2025) and Malampaya output (DOE, 2024)."
+  series:
+    - {label: "1 GW combined cycle", f: gas.ncc_1gw_ccgt}
+    - {label: "1 GW aeroderivatives", f: gas.ncc_1gw_aero}
+    - {label: "3 GW combined cycle", f: gas.ncc_3gw_ccgt}
+    - {label: "3 GW aeroderivatives", f: gas.ncc_3gw_aero}
+    - {label: "Philippine extraction, 2025", f: gas.extract_2025}
+    - {label: "Malampaya output, 2024", f: gas.mlp_2024}

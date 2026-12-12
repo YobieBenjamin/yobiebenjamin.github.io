@@ -68,8 +68,10 @@
    "t": "M",
    "d": "2026-04-17",
    "s": [
-    "star_ph_13th"
-   ]
+    "star_ph_13th",
+    "star_bernama_apr17"
+   ],
+   "n": "13th excluding the Netherlands, listed as a non-signing partner from Dec 2025; 14th if it is counted. The Bernama-PNA report itself says thirteenth in its body and 14 states in its lead."
   },
   "status.nohyper": {
    "v": "\"Even if we invite hyperscalers, they will not go here\"",
@@ -271,7 +273,7 @@
    "s": [
     "mb_foxconn"
    ],
-   "n": "Named by Finance Secretary Frederick Go; corroborated in unnamed form by BCDA. No Foxconn statement or filing located."
+   "n": "Reported by Manila Bulletin citing Finance Secretary Frederick Go (Hon Hai 'may serve as the anchor locator'); the article has no direct quote from Go on Foxconn. No Foxconn statement or filing located; BCDA reported no firm commitments as of 7 Dec 2026."
   },
   "ps.acwa": {
    "v": "up to $200 million",
@@ -1663,39 +1665,45 @@
    "n": "Median operational consumption: coal with cooling towers 687 gal/MWh vs flash geothermal 15 gal/MWh."
   },
   "pw.gev_backlog": {
-   "v": "116 GW",
+   "v": "122 GW of firm backlog plus slot reservations (end of Q3 2026)",
    "t": "M",
-   "d": "2026-06-30",
+   "d": "2026-09-30",
    "s": [
-    "oilprice_turbines",
-    "turbomach"
+    "gev_3q26",
+    "tm_gev_q3"
    ],
-   "n": "Includes about 63 GW of slot reservations; about 53 GW is firm."
+   "x": 122,
+   "n": "64 GW firm equipment backlog plus 58 GW slot reservations, reported 28 Oct 2026; up from 116 GW at the end of Q2."
   },
   "pw.gev_slots": {
-   "v": "2029–2031",
+   "v": "2030–2032",
    "t": "E",
-   "d": "2026-08-18",
+   "d": "2026-12-03",
    "s": [
-    "turbomach",
-    "oilprice_turbines"
-   ]
+    "gev_gs_dec26"
+   ],
+   "n": "GE Vernova's chief executive said slots were being sold for 2030, 2031 and 'multiple slots into' 2032."
   },
   "pw.siemens_backlog": {
-   "v": "69 GW",
+   "v": "104 GW at the end of FY2026 (65 GW firm plus 39 GW slot reservations)",
    "t": "M",
-   "d": "2026-06-30",
+   "d": "2026-09-30",
    "s": [
-    "oilprice_turbines"
-   ]
+    "tm_siemens_fy26"
+   ],
+   "x": 104,
+   "n": "Fiscal year to 30 Sep 2026, reported 13 Nov 2026. The earlier 69 GW figure was for 30 Jun 2026. Group backlog €164 billion (company release)."
   },
   "pw.mhi_backlog": {
-   "v": "35 GW",
+   "v": "37 GW (83 units) of large-frame backlog at 30 Sep 2026",
    "t": "M",
-   "d": "2026-06-30",
+   "d": "2026-09-30",
    "s": [
-    "turbomach"
-   ]
+    "mhi_h1fy26",
+    "ud_mhi_aug26"
+   ],
+   "x": 37,
+   "n": "Up from 33 GW at the end of FY2025 and 35 GW at 30 Jun 2026; 19 units (8 GW) ordered in the first half of FY2026."
   },
   "pw.pe6000_mw": {
    "v": "about 48 MW per unit",
@@ -3804,19 +3812,33 @@
    "n": "President's figures; no published cost basis."
   },
   "pw2.lng_cap": {
-   "v": "about 8.26 million tonnes a year across two terminals",
+   "v": "8.26 million tonnes a year: FGEN LNG 5.26 and PHLNG 3.0, both in Batangas City",
    "t": "M",
-   "d": "2025-06-20",
+   "d": "2023-05-24",
    "s": [
+    "ia_lng_factbox",
     "ita_lng"
-   ]
+   ],
+   "x": 8.26,
+   "n": "Nameplate regasification capacity. The ITA page (20 Jun 2025) gives the same total but places the terminals in the 'Southern Philippines'; both are in Batangas, Luzon."
   },
   "pw2.lng_use": {
-   "v": "about 60% of regasification capacity in use",
-   "t": "E",
+   "v": "\"about 60%\" in Reuters' text, or about 23% on this site's annualising of Kpler volumes in the same article",
+   "t": "D",
    "d": "2025-10-29",
    "s": [
     "reuters_lng60"
+   ],
+   "n": "The two figures cannot both describe nameplate utilisation; the 60% may use another basis, which the article does not state. Neither is averaged here.",
+   "pos": [
+    {
+     "who": "Reuters (29 Oct 2025), article text",
+     "v": "the country is using 'only about 60%' of its existing regasification capacity"
+    },
+    {
+     "who": "Kpler data in the same article, annualised by this site (derived)",
+     "v": "1.58 million tonnes to late October 2025, about 1.9 million tonnes a year, about 23% of 8.26 million tonnes a year"
+    }
    ]
   },
   "pw2.dc_load_doe": {
@@ -4267,6 +4289,2336 @@
     "govinfo_s4570"
    ],
    "n": "Authorization, not appropriation, for a program that 'may support Pax Silica'; the bill has not been enacted."
+  },
+  "gt.global_orders_2025": {
+   "v": "over 100 GW of gas turbine orders worldwide in 2025",
+   "t": "M",
+   "d": "2026-08-25",
+   "s": [
+    "spg_gt_cycle"
+   ],
+   "n": "S&P Global calls 2025 the second-strongest year on record."
+  },
+  "gt.us_orders_2025": {
+   "v": "51 GW of US heavy-duty gas turbine orders in 2025",
+   "t": "M",
+   "d": "2026-08-25",
+   "s": [
+    "spg_gt_cycle"
+   ]
+  },
+  "gt.sea_adds_2030": {
+   "v": "about 20 GW of new gas capacity in Indonesia, Malaysia, the Philippines and Vietnam by 2030",
+   "t": "E",
+   "d": "2026-08-25",
+   "s": [
+    "spg_gt_cycle"
+   ]
+  },
+  "gt.big3_share": {
+   "v": "about 66% of global gas turbine manufacturing capacity, rising to about 70% by 2030",
+   "t": "E",
+   "d": "2026-09-10",
+   "s": [
+    "bnef_gt_mfg"
+   ],
+   "n": "Share held by GE Vernova, Siemens Energy and Mitsubishi Heavy Industries."
+  },
+  "gt.mfg_capacity": {
+   "v": "more than 50%, to 102 GW by 2030",
+   "t": "E",
+   "d": "2026-09-10",
+   "s": [
+    "bnef_gt_mfg"
+   ],
+   "n": "BloombergNEF projection of global gas turbine assembly capacity."
+  },
+  "gt.bottlenecks": {
+   "v": "single-crystal blades and vanes, structural forgings, specialty alloys, rare-earth feedstock, generators, controls, heat-recovery steam generators and skilled labour",
+   "t": "E",
+   "d": "2026-09-10",
+   "s": [
+    "bnef_gt_mfg"
+   ]
+  },
+  "gt.us_h1_orders": {
+   "v": "29 large US orders (215 MW or more) in H1 2026: GE Vernova 13, Mitsubishi 8, Doosan Enerbility 7, Siemens Energy 1",
+   "t": "M",
+   "d": "2026-06-30",
+   "s": [
+    "herald_mccoy"
+   ],
+   "n": "McCoy Power Reports data as reported by Herald Business."
+  },
+  "gt.price_wm": {
+   "v": "about $600 per kW by the end of 2027, nearly triple the 2019 level",
+   "t": "E",
+   "d": "2026-04-01",
+   "s": [
+    "pe_195pct"
+   ],
+   "n": "Wood Mackenzie forecast of gas turbine prices."
+  },
+  "gt.ccgt_cost": {
+   "v": "$2,157 per kW in 2025, against under $1,500 in 2023",
+   "t": "E",
+   "d": "2026-08-22",
+   "s": [
+    "oilprice_turbines"
+   ],
+   "n": "BloombergNEF estimate of average combined-cycle project cost, as quoted by OilPrice."
+  },
+  "gt.leadtime": {
+   "v": "about five years for large turbines; manufacturers advise planning for seven to eight years",
+   "t": "E",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "n": "Global figures, not specific to the Philippines. IEEFA report dated October 2025."
+  },
+  "gt.slot_fee": {
+   "v": "one developer reportedly paid GE Vernova $25 million to reserve a turbine for 2030 delivery",
+   "t": "E",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ]
+  },
+  "gt.gev_ye26_guide": {
+   "v": "\"north of 130 gigawatts\" by the end of 2026, and at least 150 GW by the end of 2027",
+   "t": "E",
+   "d": "2026-12-03",
+   "s": [
+    "gev_gs_dec26"
+   ],
+   "n": "GE Vernova chief executive's forecast of gas backlog plus slot reservations; at least 90 GW of the 2027 figure in firm backlog."
+  },
+  "gt.gev_price": {
+   "v": "10 to 20 points above end-2025 prices, like for like",
+   "t": "E",
+   "d": "2026-12-03",
+   "s": [
+    "gev_gs_dec26"
+   ],
+   "n": "GE Vernova chief executive on pricing of new gas contracts."
+  },
+  "gt.gev_capacity": {
+   "v": "20 GW a year by mid-2026, able to stretch to 24 GW a year by mid-2028",
+   "t": "P",
+   "d": "2025-12-09",
+   "s": [
+    "ud_gev_dec25"
+   ],
+   "n": "GE Vernova production plan for its existing plants (investor update, 9 Dec 2025)."
+  },
+  "gt.gev_q3_units": {
+   "v": "55 heavy-duty units (21 of them HA-class) and 57 aeroderivatives ordered in Q3 2026",
+   "t": "M",
+   "d": "2026-09-30",
+   "s": [
+    "gev_3q26"
+   ]
+  },
+  "gt.siemens_fy26_orders": {
+   "v": "a record 42 GW of gas turbine orders in FY2026",
+   "t": "M",
+   "d": "2026-09-30",
+   "s": [
+    "tm_siemens_fy26"
+   ]
+  },
+  "gt.siemens_dc_share": {
+   "v": "about €15 billion, under 10% of the Gas Services backlog",
+   "t": "M",
+   "d": "2026-11-11",
+   "s": [
+    "tm_siemens_fy26",
+    "ud_siemens_nov26"
+   ],
+   "n": "Share of Siemens Energy's Gas Services backlog linked to data centers."
+  },
+  "gt.mhi_delivery": {
+   "v": "orders booked in mid-2026 are scheduled for delivery between 2028 and 2030",
+   "t": "M",
+   "d": "2026-08-06",
+   "s": [
+    "ud_mhi_aug26"
+   ],
+   "n": "Mitsubishi says it is being 'selective in the projects we contract'."
+  },
+  "gt.mhi_double": {
+   "v": "plans to double gas turbine production capacity relative to 2024",
+   "t": "P",
+   "d": "2026-08-06",
+   "s": [
+    "ud_mhi_aug26",
+    "bbg_mhi_double"
+   ]
+  },
+  "gt.china_dongfang": {
+   "v": "a 2.1 GW turbine order from a Canadian data-center developer (November 2026)",
+   "t": "M",
+   "d": "2026-11-12",
+   "s": [
+    "ec_china_gt"
+   ],
+   "n": "Dongfang Electric."
+  },
+  "gt.china_sarawak": {
+   "v": "a turnkey contract for the Samalaju combined-cycle plant in Sarawak, Malaysia",
+   "t": "M",
+   "d": "2026-09-28",
+   "s": [
+    "scmp_shanghai_sarawak"
+   ],
+   "n": "Shanghai Electric."
+  },
+  "gt.wartsila_tx": {
+   "v": "42 gas engines (790 MW) for an off-grid Texas data center, delivered from 2028 and fully operational in late 2029",
+   "t": "M",
+   "d": "2026-04-23",
+   "s": [
+    "wartsila_790"
+   ],
+   "n": "Wärtsilä 50SG engines; the release gives a heat rate of about 6,800 Btu per kWh."
+  },
+  "gt.cat_backlog": {
+   "v": "a record $78 billion backlog; large engine orders extend to 2029 and turbine orders into 2030",
+   "t": "M",
+   "d": "2026-09-30",
+   "s": [
+    "baxtel_cat"
+   ],
+   "n": "Caterpillar, end of September 2026."
+  },
+  "gt.ph_no_turbines": {
+   "v": "10.7 GW of proposed Philippine gas plants, none with secured turbines",
+   "t": "E",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "n": "IEEFA Table 1; IEEFA calls these plants 'unlikely to have secured gas turbine orders'."
+  },
+  "gt.ph_fleet_oem": {
+   "v": "the five older plants IEEFA lists use Siemens, Mitsubishi and GE turbines",
+   "t": "M",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "n": "Sta. Rita and San Lorenzo: Siemens SGT6-4000F; San Gabriel: Siemens SCC6-8000H; Ilijan: Mitsubishi M501G1; Avion: GE LM6000PC. The newer EERI plant is not in IEEFA's table."
+  },
+  "gt.qpl_doosan": {
+   "v": "an engineering, procurement and construction memorandum with Doosan Enerbility for Quezon Power's proposed 1,200 MW plant",
+   "t": "E",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "n": "A memorandum, not a turbine order."
+  },
+  "gt.omon": {
+   "v": "two Mitsubishi JAC heavy-duty turbines for Vietnam's O Mon IV plant",
+   "t": "M",
+   "d": "2025-10-01",
+   "s": [
+    "ieefa_gt_oct25"
+   ]
+  },
+  "gt.ilijan_ltpsa": {
+   "v": "a long-term parts and services agreement for Ilijan's 2002-vintage Mitsubishi M501G units",
+   "t": "M",
+   "d": "2026-07-01",
+   "s": [
+    "tm_ilijan_ltpsa"
+   ],
+   "n": "A service contract, not a new turbine order."
+  },
+  "gas.eeri": {
+   "v": "Units 1–2 (850 MW) cleared to connect; Unit 3 (425 MW) still awaiting clearance (April 2025)",
+   "t": "M",
+   "d": "2025-04-16",
+   "s": [
+    "inq_eeri"
+   ],
+   "n": "EERI combined-cycle plant, Batangas. The DOE committed-projects list (30 Apr 2025) gives Unit 3 as 440 MW."
+  },
+  "gas.primeinfra_fgen": {
+   "v": "60% of First Gen's four Batangas gas plants (over 2,000 MW) and of its LNG terminal, for ₱50 billion",
+   "t": "M",
+   "d": "2025-11-20",
+   "s": [
+    "star_primeinfra_fgen"
+   ],
+   "n": "Prime Infrastructure; the deal includes the proposed 1,200 MW Santa Maria plant. No turbine order for Santa Maria was found."
+  },
+  "gas.mlp_orig": {
+   "v": "2.5–3.5 trillion cubic feet of original proven reserves",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "doe_mlp_history",
+    "mb_mlp_reality"
+   ],
+   "n": "Undated DOE history page; Manila Bulletin gives 2.7–3.0 trillion cubic feet. About 85 million barrels of condensate."
+  },
+  "gas.mlp_owners": {
+   "v": "Prime Energy 40% (operator), UC38 45%, PNOC Exploration 10%, Prime Oil and Gas 5%",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "pnocec_sc38"
+   ],
+   "n": "Service Contract 38."
+  },
+  "gas.sc38_expiry": {
+   "v": "22 February 2039",
+   "t": "M",
+   "d": "2023-05-01",
+   "s": [
+    "pnocec_sc38"
+   ],
+   "n": "Service Contract 38 was renewed in May 2023 for 15 years."
+  },
+  "gas.mlp_2024": {
+   "v": "70.3 billion cubic feet in 2024",
+   "t": "M",
+   "d": "2024-12-31",
+   "s": [
+    "doe_prod_2024"
+   ],
+   "x": 70.34,
+   "n": "Malampaya production; DOE figures provisional."
+  },
+  "gas.reserves_2025": {
+   "v": "195 billion cubic feet in 2025, down from 232 billion",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "sunstar_psa_reserves"
+   ],
+   "x": 195,
+   "n": "Philippine Class A gas reserves, PSA data."
+  },
+  "gas.extract_2025": {
+   "v": "63.56 billion cubic feet in 2025, down 9.6%",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "sunstar_psa_reserves"
+   ],
+   "x": 63.56,
+   "n": "National gas extraction, PSA data."
+  },
+  "gas.mae1": {
+   "v": "about 98 billion cubic feet of gas in place, tested at about 60 million cubic feet a day",
+   "t": "M",
+   "d": "2026-01-19",
+   "s": [
+    "spg_mae1"
+   ],
+   "n": "Malampaya East-1 well."
+  },
+  "gas.mae1_weeks": {
+   "v": "roughly two weeks of Malaysian or Indonesian output",
+   "t": "E",
+   "d": "2026-01-26",
+   "s": [
+    "mb_mlp_reality"
+   ],
+   "n": "Manila Bulletin's comparison for Malampaya East-1's gas in place."
+  },
+  "gas.camago3": {
+   "v": "up to 60 million cubic feet a day, with about 2.5 times Malampaya East-1's recoverable gas",
+   "t": "M",
+   "d": "2026-03-26",
+   "s": [
+    "star_camago_price"
+   ],
+   "n": "Camago-3 well."
+  },
+  "gas.mp4_first": {
+   "v": "5 November 2026",
+   "t": "M",
+   "d": "2026-11-05",
+   "s": [
+    "wo_mp4",
+    "ot_mp4"
+   ],
+   "n": "First gas from the Malampaya East-1 and Camago-3 wells."
+  },
+  "gas.mp4_capex": {
+   "v": "nearly $1 billion, completed 27 months after the investment decision and five months early",
+   "t": "M",
+   "d": "2026-11-06",
+   "s": [
+    "ot_mp4"
+   ],
+   "n": "Philstar (Mar 2026) gave $893 million for the drilling campaign."
+  },
+  "gas.mp4_life": {
+   "v": "about six years, \"depending on future gas use\"",
+   "t": "E",
+   "d": "2026-11-06",
+   "s": [
+    "ot_mp4"
+   ],
+   "n": "Field life extension from Phase 4."
+  },
+  "gas.mp4_vs_output": {
+   "v": "about 3.5 times",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4",
+    "sunstar_psa_reserves"
+   ],
+   "x": 3.49,
+   "calc": "222/F('gas.extract_2025')",
+   "n": "Phase 4's 222 billion cubic feet divided by total 2025 Philippine extraction."
+  },
+  "gas.mix_2025": {
+   "v": "55% imported LNG, 45% Malampaya",
+   "t": "M",
+   "d": "2026-09-18",
+   "s": [
+    "gn_surveys"
+   ],
+   "n": "Share of 2025 gas supply; government data cited by the Presidential Communications Office, reported by Gulf News. The ITA earlier put LNG at 46%."
+  },
+  "gas.pcecp_2025": {
+   "v": "eight petroleum and hydrogen service contracts (PSC 80–87), October 2025",
+   "t": "M",
+   "d": "2025-10-09",
+   "s": [
+    "star_psc_207m",
+    "ot_psc8"
+   ],
+   "n": "Philippine Conventional Energy Contracting Program award. PSC 83–84 are native hydrogen blocks in Central Luzon."
+  },
+  "gas.pcecp_inv": {
+   "v": "about $207 million or about $65.7 million, by source",
+   "t": "D",
+   "d": "2025-10-09",
+   "s": [
+    "star_psc_207m",
+    "ot_psc8"
+   ],
+   "pos": [
+    {
+     "who": "The Philippine Star, 9 Oct 2025",
+     "v": "around $207 million"
+    },
+    {
+     "who": "Offshore Technology, 9 Oct 2025",
+     "v": "roughly $65.7 million (₱3.83 billion)"
+    }
+   ]
+  },
+  "gas.halcon": {
+   "v": "8.0 trillion cubic feet of unrisked prospective resources (best estimate), with a 24% geological chance of success; not drilled",
+   "t": "E",
+   "d": "2026-09-03",
+   "s": [
+    "wo_halcon"
+   ],
+   "n": "Halcon prospect, SC 80, Sulu Sea. Raised from 2.6 trillion cubic feet; range 1.7 to 22.6. A prospective resource, not a discovery; drilling is unfunded."
+  },
+  "gas.survey": {
+   "v": "₱2.789 billion, four-year gravity and seismic survey over about 120,000 square km",
+   "t": "P",
+   "d": "2026-09-18",
+   "s": [
+    "gn_surveys"
+   ],
+   "n": "DOE programme; first stage in the Agusan-Davao Basin. Described as the first government survey since the 1980s."
+  },
+  "gas.sc72_fm": {
+   "v": "SC 72 (Reed Bank) and SC 75 remain under force majeure",
+   "t": "M",
+   "d": "2026-08-03",
+   "s": [
+    "star_pxp_aug26"
+   ],
+   "n": "Start date of the force majeure not given in the sources."
+  },
+  "gas.reed_capex": {
+   "v": "$6 billion (2014 estimate), which PXP says it \"can't afford\"",
+   "t": "E",
+   "d": "2026-02-25",
+   "s": [
+    "wo_reedbank"
+   ],
+   "n": "PXP chairman Manuel V. Pangilinan."
+  },
+  "gas.china_jd": {
+   "v": "\"I can see the distinct possibility that there will be such joint exploration\"",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "ia_china_jd"
+   ],
+   "n": "President Marcos on oil and gas exploration with China; terms of reference unresolved. Earlier talks broke down over sovereign rights. The article notes that the 2016 arbitral ruling invalidated China's sweeping claims."
+  },
+  "gas.ra12120": {
+   "v": "RA 12120, the Philippine Natural Gas Industry Development Act, approved 8 January 2025",
+   "t": "M",
+   "d": "2025-01-08",
+   "s": [
+    "lawphil_ra12120",
+    "star_ra12120"
+   ]
+  },
+  "gas.ra12120_priority": {
+   "v": "power from indigenous gas has \"priority over other conventional energy sources\", and the DOE sets a mandated minimum share of indigenous gas (Sec. 23)",
+   "t": "M",
+   "d": "2025-01-08",
+   "s": [
+    "lawphil_ra12120"
+   ]
+  },
+  "gas.ra12120_vat": {
+   "v": "VAT exemption for indigenous gas, the indigenous portion of aggregated gas, and power made from them (Sec. 38)",
+   "t": "M",
+   "d": "2025-01-08",
+   "s": [
+    "lawphil_ra12120"
+   ]
+  },
+  "gas.lng_2023": {
+   "v": "about 0.6 million tonnes in 2023",
+   "t": "M",
+   "d": "2025-10-29",
+   "s": [
+    "reuters_lng60"
+   ],
+   "n": "Kpler data."
+  },
+  "gas.lng_2024": {
+   "v": "about 2.3 million tonnes, or about 1.4 million implied, by source",
+   "t": "D",
+   "d": "2025-08-18",
+   "s": [
+    "go_lng_ph"
+   ],
+   "pos": [
+    {
+     "who": "Jonathan Stern, via Gas Outlook (18 Aug 2025)",
+     "v": "2024 imports rose 'only to 2.3mt'"
+    },
+    {
+     "who": "Energy Aspects, via Gas Outlook (18 Aug 2025)",
+     "v": "2025 imports to rise more than 50% to 2.1 million tonnes, which implies about 1.4 million tonnes in 2024"
+    }
+   ]
+  },
+  "gas.lng_2025ytd": {
+   "v": "1.58 million tonnes in 2025 to late October",
+   "t": "M",
+   "d": "2025-10-29",
+   "s": [
+    "reuters_lng60"
+   ],
+   "x": 1.58,
+   "n": "Kpler data reported by Reuters."
+  },
+  "gas.lng_2025_ann": {
+   "v": "about 1.9 million tonnes",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "reuters_lng60"
+   ],
+   "x": 1.91,
+   "calc": "1.58*365/302",
+   "n": "2025 imports to about 29 October (day 302) scaled to a full year. An estimate; actual full-year imports were not found."
+  },
+  "gas.lng_util_ann": {
+   "v": "about 23%",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "reuters_lng60",
+    "ia_lng_factbox"
+   ],
+   "x": 23.1,
+   "calc": "F('gas.lng_2025_ann')/F('pw2.lng_cap')*100",
+   "n": "Annualised 2025 imports as a share of nameplate regasification capacity."
+  },
+  "gas.lng_vitol": {
+   "v": "LNGPH with Vitol, signed March 2025",
+   "t": "M",
+   "d": "2025-07-22",
+   "s": [
+    "ia_coal_decline"
+   ],
+   "n": "First long-term LNG supply contract."
+  },
+  "gas.gas_share_h1_25": {
+   "v": "17.5% of generation in H1 2025",
+   "t": "M",
+   "d": "2025-07-22",
+   "s": [
+    "ia_coal_decline"
+   ]
+  },
+  "gas.agp_mou": {
+   "v": "a memorandum with AG&P on LNG power and AI infrastructure; capacity not disclosed",
+   "t": "P",
+   "d": "2026-10-14",
+   "s": [
+    "ctx_bcda_agp"
+   ]
+  },
+  "gas.bluevista": {
+   "v": "a memorandum for a 40 MW LNG plant in New Clark City (Blue Vista and Westfield Resources)",
+   "t": "P",
+   "d": "2026-11-05",
+   "s": [
+    "tribune_bcda_lng40"
+   ],
+   "n": "Exploratory."
+  },
+  "gas.dedicated": {
+   "v": "BCDA is \"studying the establishment of a dedicated power plant\"; fuel not stated",
+   "t": "P",
+   "d": "2026-08-09",
+   "s": [
+    "gma_ps_dedicated"
+   ]
+  },
+  "gas.batman": {
+   "v": "121 km, shelved in 2017 and presumed cancelled, with no updates as of August 2023",
+   "t": "M",
+   "d": "2023-08-01",
+   "s": [
+    "gem_batman",
+    "pp_batman"
+   ],
+   "n": "Batangas–Manila gas pipeline (DOE/PNOC), ₱10.53 billion in 2016. Status per Global Energy Monitor; no 2025–26 revival found."
+  },
+  "gas.batangas_ncc_km": {
+   "v": "about 184 km in a straight line from Batangas City; about 60–65 km from Subic",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "ia_lng_factbox",
+    "grist_ncc"
+   ],
+   "x": 184,
+   "n": "Great-circle distances to New Clark City computed by this site; any pipeline route would be longer."
+  },
+  "gas.peer_reserves": {
+   "v": "Indonesia 44 trillion cubic feet, Malaysia 32, Vietnam 23, Brunei 8",
+   "t": "M",
+   "d": "2020-12-31",
+   "s": [
+    "star_ee_reserves"
+   ],
+   "x": 32,
+   "n": "Energy Institute data for end-2020, via The Philippine Star. Thailand not given. The x value is Malaysia's."
+  },
+  "gas.peer_output": {
+   "v": "Malaysia about 7 billion cubic feet a day; Indonesia 6.69 (2023)",
+   "t": "M",
+   "d": "2023-12-31",
+   "s": [
+    "ace_oilgas_2024"
+   ],
+   "x": 7,
+   "n": "The x value is Malaysia's."
+  },
+  "gas.ph_bscfd": {
+   "v": "about 0.17 billion cubic feet a day",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "sunstar_psa_reserves"
+   ],
+   "x": 0.174,
+   "calc": "F('gas.extract_2025')/365",
+   "n": "2025 Philippine extraction expressed per day."
+  },
+  "gas.ph_vs_my_output": {
+   "v": "about 2.5% of Malaysia's",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "sunstar_psa_reserves",
+    "ace_oilgas_2024"
+   ],
+   "x": 2.49,
+   "calc": "F('gas.ph_bscfd')/F('gas.peer_output')*100",
+   "n": "Different years: Philippines 2025, Malaysia 2023."
+  },
+  "gas.ph_vs_my_res": {
+   "v": "under 1% of Malaysia's",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "sunstar_psa_reserves",
+    "star_ee_reserves"
+   ],
+   "x": 0.61,
+   "calc": "F('gas.reserves_2025')/1000/F('gas.peer_reserves')*100",
+   "n": "Philippine 2025 Class A reserves against Malaysia's end-2020 reserves; the definitions are not identical."
+  },
+  "gas.ncc_1gw_ccgt": {
+   "v": "about 55 billion cubic feet a year (about 150 million cubic feet a day)",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 54.9,
+   "calc": "1e6*8760*6500/1037/1e9",
+   "n": "Assumptions: 1 GW at full load all year; combined-cycle heat rate 6,500 Btu per kWh (higher heating value, tropical conditions); 1,037 Btu per cubic foot. World Oil's conversion of Phase 4 gas to energy implies about 7,300 Btu per kWh, so real needs may be higher."
+  },
+  "gas.ncc_3gw_ccgt": {
+   "v": "about 165 billion cubic feet a year (about 451 million cubic feet a day)",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 164.7,
+   "calc": "3*F('gas.ncc_1gw_ccgt')",
+   "n": "Same assumptions as for 1 GW."
+  },
+  "gas.ncc_1gw_aero": {
+   "v": "about 76 billion cubic feet a year",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "eepower_pe6000"
+   ],
+   "x": 76,
+   "calc": "1e6*8760*9000/1037/1e9",
+   "n": "Simple-cycle aeroderivatives at an assumed 9,000 Btu per kWh; a lower bound, since such units often run at 9,400–10,000."
+  },
+  "gas.ncc_3gw_aero": {
+   "v": "about 228 billion cubic feet a year",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "eepower_pe6000"
+   ],
+   "x": 228.1,
+   "calc": "3*F('gas.ncc_1gw_aero')",
+   "n": "Same assumptions as for 1 GW; a lower bound."
+  },
+  "gas.ncc_1gw_lng": {
+   "v": "about 1.1 million tonnes of LNG a year",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 1.095,
+   "calc": "1e6*8760*6500/52e6/1e6",
+   "n": "Combined cycle at 6,500 Btu per kWh; about 52 million Btu per tonne of LNG."
+  },
+  "gas.ncc_3gw_lng": {
+   "v": "about 3.3 million tonnes of LNG a year",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 3.29,
+   "calc": "3*F('gas.ncc_1gw_lng')",
+   "n": "Same assumptions as for 1 GW."
+  },
+  "gas.mp4_1gw_years": {
+   "v": "about 4 years",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 4.04,
+   "calc": "222/F('gas.ncc_1gw_ccgt')",
+   "n": "Phase 4's 222 billion cubic feet divided by a 1 GW combined-cycle plant's annual need at 6,500 Btu per kWh. Using World Oil's own energy conversion gives about 3.6 years."
+  },
+  "gas.mp4_3gw_years": {
+   "v": "about 1.35 years",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 1.35,
+   "calc": "222/F('gas.ncc_3gw_ccgt')",
+   "n": "Phase 4's 222 billion cubic feet divided by a 3 GW combined-cycle plant's annual need."
+  },
+  "gas.ncc_vs_output": {
+   "v": "about 2.6 times",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "sunstar_psa_reserves"
+   ],
+   "x": 2.59,
+   "calc": "F('gas.ncc_3gw_ccgt')/F('gas.extract_2025')",
+   "n": "A 3 GW combined-cycle plant's annual gas need divided by total 2025 Philippine extraction."
+  },
+  "gas.ncc_wells": {
+   "v": "about 7–8 wells at the test rates of the two newest wells",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "spg_mae1",
+    "star_camago_price"
+   ],
+   "x": 7.52,
+   "calc": "F('gas.ncc_3gw_ccgt')*1000/365/60",
+   "n": "3 GW daily need divided by 60 million cubic feet a day per well. Test rates are not sustained production rates."
+  },
+  "gas.ncc_lng_share": {
+   "v": "about 40% of nameplate capacity",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "ia_lng_factbox"
+   ],
+   "x": 39.8,
+   "calc": "F('gas.ncc_3gw_lng')/F('pw2.lng_cap')*100",
+   "n": "A 3 GW plant's LNG need against 8.26 million tonnes a year of regasification capacity."
+  },
+  "gas.ncc_vs_imports": {
+   "v": "about 1.7 times",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "reuters_lng60"
+   ],
+   "x": 1.72,
+   "calc": "F('gas.ncc_3gw_lng')/F('gas.lng_2025_ann')",
+   "n": "A 3 GW plant's LNG need against annualised 2025 imports."
+  },
+  "gas.ncc_hd_3gw": {
+   "v": "6 gas turbines (5 running plus 1 spare)",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "x": 6,
+   "calc": "Math.ceil(3000/600)+1",
+   "n": "Assumes H/J-class one-on-one combined-cycle blocks of about 600 MW net at site, an unverified rating; each block also needs a steam turbine."
+  },
+  "gas.ncc_hd_1gw": {
+   "v": "3 gas turbines (2 running plus 1 spare)",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "ieefa_gt_oct25"
+   ],
+   "x": 3,
+   "calc": "Math.ceil(1000/600)+1",
+   "n": "Same block assumption as for 3 GW."
+  },
+  "gas.ncc_aero_3gw": {
+   "v": "about 70 units (about 63 running plus about 10% spares)",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "eepower_pe6000"
+   ],
+   "x": 70,
+   "calc": "Math.ceil(Math.ceil(3000/48)*1.1)",
+   "n": "Units of up to 48 MW (PE6000 class)."
+  },
+  "gas.ncc_aero_1gw": {
+   "v": "about 23–24 units",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "eepower_pe6000"
+   ],
+   "x": 24,
+   "calc": "Math.ceil(Math.ceil(1000/48)*1.1)",
+   "n": "Units of up to 48 MW, plus about 10% spares."
+  },
+  "gas.ncc_recip_3gw": {
+   "v": "about 160 engines, plus spares",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wartsila_790"
+   ],
+   "x": 159.5,
+   "calc": "3000/(790/42)",
+   "n": "At about 18.8 MW per engine, derived from Wärtsilä's 790 MW, 42-engine order."
+  },
+  "gas.ncc_recip_1gw": {
+   "v": "about 53 engines, plus spares",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wartsila_790"
+   ],
+   "x": 53.2,
+   "calc": "1000/(790/42)",
+   "n": "At about 18.8 MW per engine."
+  },
+  "fw.nonbinding": {
+   "v": "non-binding, in every characterisation located",
+   "t": "M",
+   "d": "2026-10-01",
+   "s": [
+    "elcano_ps",
+    "citizen_ps",
+    "lowy_camba"
+   ],
+   "n": "Elcano: 'a non-binding declaration of intent'; Public Citizen: 'non-binding political and economic security coalition'; Lowy (Camba): about two pages, non-binding, no enforcement mechanism."
+  },
+  "fw.no_institutions": {
+   "v": "no secretariat, statutory basis or enacted appropriation",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "covington_sf",
+    "citizen_ps",
+    "govinfo_s4570"
+   ],
+   "n": "Absence of evidence in the sources reviewed, not proof of absence. Public Citizen describes it as assembled through executive-branch action."
+  },
+  "fw.decl_form": {
+   "v": "about two pages, without numbered operative paragraphs or an enforcement mechanism",
+   "t": "M",
+   "d": "2026-06-12",
+   "s": [
+    "industry_gov_decl",
+    "lowy_camba"
+   ],
+   "n": "The full text was not obtained; description from Australia's summary and Lowy."
+  },
+  "fw.eu_basis": {
+   "v": "signed \"on behalf of the EU\", with no legal basis stated",
+   "t": "M",
+   "d": "2026-06-25",
+   "s": [
+    "ec_signs"
+   ]
+  },
+  "fw.sign_date": {
+   "v": "12 December 2025 or 11 December 2025, by source",
+   "t": "D",
+   "d": "2026-01-14",
+   "s": [
+    "industry_gov_decl",
+    "elcano_ps"
+   ],
+   "pos": [
+    {
+     "who": "Australian government",
+     "v": "12 December 2025"
+    },
+    {
+     "who": "Real Instituto Elcano (14 Jan 2026)",
+     "v": "11 December 2025"
+    }
+   ]
+  },
+  "fw.founding_dispute": {
+   "v": "7 or 9, by source",
+   "t": "D",
+   "d": "2026-11-16",
+   "s": [
+    "industry_gov_decl",
+    "itif_timeline",
+    "elcano_ps"
+   ],
+   "pos": [
+    {
+     "who": "Australian government; ITIF (16 Nov 2026)",
+     "v": "seven: Australia, Israel, Japan, Republic of Korea, Singapore, UK, US"
+    },
+    {
+     "who": "Real Instituto Elcano (14 Jan 2026)",
+     "v": "nine: the seven plus the Netherlands and the UAE, with Taiwan, the EU, Canada and the OECD as guests"
+    }
+   ]
+  },
+  "fw.acc_early": {
+   "v": "Netherlands (17 Dec 2025, \"non-signing partner\"); Qatar (13 Jan 2026); UAE (14 Jan); India (20 Feb); Sweden (17 Mar)",
+   "t": "M",
+   "d": "2026-03-17",
+   "s": [
+    "wiki_ps"
+   ],
+   "n": "Wikipedia's list. The Netherlands' status is disputed: see the note on the Netherlands."
+  },
+  "fw.acc_spring": {
+   "v": "Finland (16 Apr 2026); Philippines (17 Apr); Norway (6 May)",
+   "t": "M",
+   "d": "2026-05-06",
+   "s": [
+    "wiki_ps"
+   ]
+  },
+  "fw.acc_june": {
+   "v": "EU, Germany, Greece (23 Jun 2026); Argentina, Chile, Costa Rica, El Salvador, Kazakhstan, Panama (26 Jun); Estonia as \"observer\" (26 Jun)",
+   "t": "M",
+   "d": "2026-06-26",
+   "s": [
+    "wiki_ps",
+    "bhfs_summit2"
+   ]
+  },
+  "fw.acc_py": {
+   "v": "Paraguay (23 Oct 2026)",
+   "t": "M",
+   "d": "2026-10-23",
+   "s": [
+    "riotimes_py"
+   ],
+   "n": "Signed by Foreign Minister Rubén Ramírez Lezcano with Helberg."
+  },
+  "fw.nl_dispute": {
+   "v": "founding member, non-signing partner, or June 2026 signer, by source",
+   "t": "D",
+   "d": "2026-06-29",
+   "s": [
+    "elcano_ps",
+    "wiki_ps",
+    "bhfs_summit2",
+    "govnl_join"
+   ],
+   "pos": [
+    {
+     "who": "Real Instituto Elcano (Jan 2026)",
+     "v": "founding member"
+    },
+    {
+     "who": "Wikipedia",
+     "v": "'non-signing partner' from 17 Dec 2025"
+    },
+    {
+     "who": "BHFS (29 Jun 2026)",
+     "v": "signed at the June 2026 summit"
+    },
+    {
+     "who": "Government of the Netherlands (24 Jun 2026)",
+     "v": "announced accession on 24 June 2026"
+    }
+   ]
+  },
+  "fw.count_june": {
+   "v": "24 after the June summit",
+   "t": "M",
+   "d": "2026-06-29",
+   "s": [
+    "bhfs_summit2",
+    "covington_sf"
+   ]
+  },
+  "fw.count_oct": {
+   "v": "25 listed in October, including Italy",
+   "t": "M",
+   "d": "2026-10-01",
+   "s": [
+    "citizen_ps",
+    "bhfs_summit2"
+   ],
+   "n": "Public Citizen's list; BHFS (29 Jun) said Italy had not signed but intended to join."
+  },
+  "fw.count_nov": {
+   "v": "26 after Paraguay",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "riotimes_py",
+    "itif_timeline"
+   ],
+   "n": "The Rio Times calls Paraguay the 26th signatory; ITIF gives 26 without naming Paraguay."
+  },
+  "fw.count_recon": {
+   "v": "24 full signatories including the EU; 26 if the Netherlands (non-signing partner) and Estonia (observer) are counted",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "wiki_ps",
+    "riotimes_py"
+   ],
+   "x": 24,
+   "calc": "7+16+1",
+   "n": "Seven founders, 16 later full signatories in Wikipedia's sequence, and Paraguay. The EU is a signatory but not a country, so '26 countries' is inaccurate on any count."
+  },
+  "fw.ph_order": {
+   "v": "13th excluding the Netherlands, 14th including it",
+   "t": "D",
+   "d": "2026-04-17",
+   "s": [
+    "star_bernama_apr17",
+    "wiki_ps"
+   ],
+   "pos": [
+    {
+     "who": "Bernama-PNA via The Star (17 Apr 2026), body text",
+     "v": "thirteenth"
+    },
+    {
+     "who": "Same article, lead",
+     "v": "'14 states'"
+    }
+   ]
+  },
+  "fw.summit2_outcomes": {
+   "v": "a Panama pilot to verify the movement of sensitive AI goods, a Foundry School with Stanford, the proposed fund, and a planned US–Kazakhstan economic security zone",
+   "t": "M",
+   "d": "2026-06-29",
+   "s": [
+    "bhfs_summit2"
+   ]
+  },
+  "fw.ai_stmt": {
+   "v": "35, 54 or \"three dozen\" signers, by source",
+   "t": "D",
+   "d": "2026-11-16",
+   "s": [
+    "bhfs_summit2",
+    "itif_timeline",
+    "citizen_ps"
+   ],
+   "n": "Joint Statement on AI Opportunity. The difference may reflect later accessions.",
+   "pos": [
+    {
+     "who": "BHFS (June 2026)",
+     "v": "the US plus 34 others (35)"
+    },
+    {
+     "who": "ITIF (16 Nov 2026)",
+     "v": "54"
+    },
+    {
+     "who": "Public Citizen (Oct 2026)",
+     "v": "'three dozen'; its footnote lists 35"
+    }
+   ]
+  },
+  "fw.fund250": {
+   "v": "$250 million US contribution to a Pax Silica Fund, to be sought \"working with Congress\"; no appropriation found",
+   "t": "P",
+   "d": "2026-06-29",
+   "s": [
+    "bbg_fund250",
+    "bhfs_summit2",
+    "citizen_ps"
+   ],
+   "n": "Bloomberg (23 Mar 2026): consortium with SoftBank, Temasek and Mubadala; Congress 'would soon be notified'."
+  },
+  "fw.shaheen_bill": {
+   "v": "a $500 million fund for a State Department office to subsidise allied purchases of US technology",
+   "t": "P",
+   "d": "2026-05-19",
+   "s": [
+    "whtc_shaheen"
+   ],
+   "n": "Unveiled by Senators Shaheen and Ricketts on 19 May 2026; later reported as S.4570."
+  },
+  "fw.sf_date": {
+   "v": "15 November 2026",
+   "t": "M",
+   "d": "2026-11-15",
+   "s": [
+    "covington_sf",
+    "voa_sf",
+    "industry_sf"
+   ],
+   "n": "San Francisco Declaration on the Secure Foundations of Enduring Prosperity."
+  },
+  "fw.sf_n": {
+   "v": "10",
+   "t": "M",
+   "d": "2026-11-15",
+   "s": [
+    "covington_sf",
+    "voa_sf"
+   ]
+  },
+  "fw.sf_signers": {
+   "v": "Australia, India, Israel, Japan, Korea, Qatar, Singapore, the UAE, the UK and the US",
+   "t": "M",
+   "d": "2026-11-15",
+   "s": [
+    "covington_sf",
+    "voa_sf"
+   ]
+  },
+  "fw.sf_ph": {
+   "v": "not a signatory",
+   "t": "M",
+   "d": "2026-11-15",
+   "s": [
+    "covington_sf",
+    "voa_sf"
+   ],
+   "n": "The Philippines is not among the ten."
+  },
+  "fw.sf_content": {
+   "v": "five working groups, without detailed mandates",
+   "t": "M",
+   "d": "2026-12-01",
+   "s": [
+    "covington_sf"
+   ],
+   "n": "Stated aim: to move 'from a statement of shared principles toward coordinated implementation'. Covington: non-binding; no legal obligation, trade restriction, screening requirement, enforcement mechanism or appropriation."
+  },
+  "fw.sf_venue": {
+   "v": "\"Pax Silica Summit\" or \"Pax Silica Founders Retreat\", by source",
+   "t": "D",
+   "d": "2026-12-01",
+   "s": [
+    "industry_sf",
+    "covington_sf"
+   ],
+   "pos": [
+    {
+     "who": "Australian government listing",
+     "v": "'Pax Silica Summit'"
+    },
+    {
+     "who": "Covington (1 Dec 2026)",
+     "v": "'Pax Silica Founders Retreat', a 'narrower implementation track'"
+    }
+   ]
+  },
+  "fw.not_isolate": {
+   "v": "not meant to isolate any country",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "voa_sf"
+   ],
+   "n": "State Department framing (December 2025), as reported by VOA, which also notes that State's November 2026 statement did not name China."
+  },
+  "geo.gallium_share": {
+   "v": "99% of world primary low-purity gallium production in 2025",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "usgs_gallium"
+   ],
+   "n": "China's share. The USGS table lists China at the rounded world total."
+  },
+  "geo.gallium_world": {
+   "v": "about 900 tonnes",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "usgs_gallium"
+   ],
+   "n": "World primary gallium production, 2025."
+  },
+  "geo.gallium_us": {
+   "v": "100% in every year from 2021 to 2025",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "usgs_gallium"
+   ],
+   "n": "US net import reliance for gallium."
+  },
+  "geo.gallium_controls": {
+   "v": "export controls from August 2023; a ban on exports to the US in December 2024; the ban lifted for one year in November 2025",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "usgs_gallium"
+   ]
+  },
+  "geo.iea_refining": {
+   "v": "72% in 2025, up from 70% in 2023",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "iea_gcmo26"
+   ],
+   "x": 72,
+   "n": "Average share of the top refining country in refined supply of key energy minerals, excluding rare earths."
+  },
+  "geo.iea_rare": {
+   "v": "seven heavy rare earths restricted in April 2025; in October 2025 controls extended to foreign products containing Chinese rare earths, then suspended for one year to November 2026",
+   "t": "M",
+   "d": "2025-12-31",
+   "s": [
+    "iea_gcmo26"
+   ]
+  },
+  "geo.iea_risk": {
+   "v": "$6.5 trillion a year of downstream production outside China",
+   "t": "E",
+   "d": "2026-05-01",
+   "s": [
+    "iea_gcmo26"
+   ],
+   "n": "IEA estimate of output at risk under full implementation of the controls."
+  },
+  "geo.iea_price": {
+   "v": "about five times Chinese domestic prices for gallium and heavy rare earths, almost three times for germanium",
+   "t": "M",
+   "d": "2026-05-01",
+   "s": [
+    "iea_gcmo26"
+   ],
+   "n": "Prices in Europe."
+  },
+  "geo.china_none": {
+   "v": "no statement by China's foreign or commerce ministry naming Pax Silica",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "voa_sf",
+    "chinadaily_ly",
+    "malaymail_trip"
+   ],
+   "n": "Absence in the sources reviewed."
+  },
+  "geo.mao": {
+   "v": "one \"should not draw ideological lines\" or build exclusive \"small circles\"",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "voa_sf"
+   ],
+   "n": "Foreign ministry spokesperson Mao Ning, the day after the San Francisco Declaration."
+  },
+  "geo.guo": {
+   "v": "\"a textbook example of economic coercion and long-arm jurisdiction\"",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "chinadaily_ly"
+   ],
+   "n": "Foreign ministry spokesperson Guo Jiakun on US actions; China Daily reports it alongside a new US rule on remote access to advanced AI chips, without saying he was responding to that rule."
+  },
+  "geo.li_qiang": {
+   "v": "\"countercurrent of unilateralism and protectionism\"",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "malaymail_trip"
+   ],
+   "n": "Premier Li Qiang, without naming Pax Silica."
+  },
+  "geo.zhang": {
+   "v": "\"another minilateral coalition serving US unilateral interests\"",
+   "t": "M",
+   "d": "2026-02-26",
+   "s": [
+    "gt_roundtable"
+   ],
+   "n": "Zhang Weiwei (CIIS), Global Times roundtable; translated from Chinese. Liu Weidong (CASS) traced the term 'silicon curtain' to the Cold War 'iron curtain'."
+  },
+  "geo.li_yang": {
+   "v": "\"AI is not an island that can be fenced off by signing ceremonies\"",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "chinadaily_ly"
+   ],
+   "n": "Li Yang, China Daily op-ed."
+  },
+  "geo.no_retaliation": {
+   "v": "no Chinese trade, quarantine or tourism measure tied to Pax Silica found",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "chinadaily_ly",
+    "malaymail_trip",
+    "tribune_marcos_china"
+   ],
+   "n": "Absence in the sources reviewed, against the Philippines or any other signatory."
+  },
+  "geo.marcos_investor": {
+   "v": "China \"is one of the biggest investors still in the Philippines\"",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "tribune_marcos_china"
+   ],
+   "n": "President Marcos, who also called participation 'not a binary thing, or either or'."
+  },
+  "geo.scarborough": {
+   "v": "bananas held at quarantine and tour groups halted during the 2012 Scarborough Shoal standoff, when China took more than 30% of Philippine banana exports",
+   "t": "M",
+   "d": "2012-08-06",
+   "s": [
+    "csis_glaser"
+   ]
+  },
+  "geo.asean_signers": {
+   "v": "Singapore (founding) and the Philippines only",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "asiasoc_hedges",
+    "wiki_ps"
+   ],
+   "n": "No source reports Vietnam, Malaysia, Indonesia or Thailand as signatories by 12 Dec 2026; no ASEAN-level statement found."
+  },
+  "geo.bilateral_deals": {
+   "v": "reciprocal trade agreements with critical-mineral provisions: Malaysia (October 2025) and Indonesia (February 2026)",
+   "t": "M",
+   "d": "2026-07-08",
+   "s": [
+    "asiasoc_hedges"
+   ]
+  },
+  "geo.sg_lowcost": {
+   "v": "\"low-cost move to stay in favor of both countries\"",
+   "t": "E",
+   "d": "2026-07-08",
+   "s": [
+    "asiasoc_hedges"
+   ],
+   "n": "Asia Society's description of Singapore's signature."
+  },
+  "geo.iseas_survey": {
+   "v": "Singaporean respondents favouring China 66.3% (up from 47.1%); Filipino respondents choosing the US 76.8%",
+   "t": "M",
+   "d": "2026-07-08",
+   "s": [
+    "asiasoc_hedges"
+   ],
+   "n": "ISEAS 2026 survey figures as reported by Asia Society."
+  },
+  "geo.channer": {
+   "v": "Southeast Asia \"has never been a high priority for the United States\"",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "malaymail_trip"
+   ],
+   "n": "Hayley Channer, United States Studies Centre."
+  },
+  "geo.s232_ph1": {
+   "v": "a 25% duty on a short list of high-end AI processors (Proclamation 11002, 14 Jan 2026)",
+   "t": "M",
+   "d": "2026-01-14",
+   "s": [
+    "geomon_232",
+    "ey_232"
+   ]
+  },
+  "geo.s232_exempt": {
+   "v": "six or eight categories of exempt end use, by source",
+   "t": "D",
+   "d": "2026-02-09",
+   "s": [
+    "geomon_232",
+    "ey_232"
+   ],
+   "pos": [
+    {
+     "who": "Geopolitical Monitor",
+     "v": "six"
+    },
+    {
+     "who": "EY",
+     "v": "eight"
+    }
+   ]
+  },
+  "geo.s232_ph2": {
+   "v": "duties extended to laptops, consoles and servers, possibly with quotas tied to each firm's pledged US production",
+   "t": "P",
+   "d": "2026-09-02",
+   "s": [
+    "geomon_232"
+   ],
+   "n": "Phase 2 announced by Commerce Secretary Lutnick on 2 Sep 2026."
+  },
+  "geo.geomon_quote": {
+   "v": "\"the collision is sharpest with Pax Silica\"",
+   "t": "M",
+   "d": "2026-09-02",
+   "s": [
+    "geomon_232"
+   ],
+   "n": "Geopolitical Monitor, because Phase 2 asks Japan and Korea to move capacity to the US."
+  },
+  "geo.polysilicon": {
+   "v": "minimum import prices and a 15% tariff on polysilicon (Proclamation of 6 Aug 2026)",
+   "t": "M",
+   "d": "2026-08-06",
+   "s": [
+    "ey_poly"
+   ]
+  },
+  "geo.taiwan_terms": {
+   "v": "up to 2.5 times planned capacity imported duty-free during construction",
+   "t": "M",
+   "d": "2026-09-02",
+   "s": [
+    "geomon_232"
+   ],
+   "n": "For firms building new US fabs."
+  },
+  "geo.chips48d": {
+   "v": "35% credit, expiring for facilities not under construction by 31 Dec 2026",
+   "t": "M",
+   "d": "2026-09-02",
+   "s": [
+    "geomon_232"
+   ],
+   "n": "CHIPS 48D; a bipartisan extension was pending."
+  },
+  "geo.export_lic": {
+   "v": "special licences for high-end chip shipments to Singapore, Malaysia, Thailand and Indonesia",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "malaymail_trip"
+   ],
+   "n": "Citing 'higher-than-normal risk of diversion'."
+  },
+  "geo.ph_tariff": {
+   "v": "12.5% on Philippine exports, with Manila seeking 10%",
+   "t": "E",
+   "d": "2026-11-13",
+   "s": [
+    "tribune_ed_trump"
+   ],
+   "n": "Editorial source; not confirmed against USTR."
+  },
+  "geo.ni_china": {
+   "v": "about 78% to over 90% of Philippine nickel ore, by measure",
+   "t": "D",
+   "d": "2025-11-24",
+   "s": [
+    "argus_ni",
+    "deepdive_ni"
+   ],
+   "pos": [
+    {
+     "who": "Argus data, calculated by the monograph",
+     "v": "about 78% by volume in 2024 (35.12 of 44.97 million wet tonnes)"
+    },
+    {
+     "who": "Climate Rights International and Empower (UN Comtrade), via The Deep Dive",
+     "v": "92% of shipments, April 2020–December 2024"
+    },
+    {
+     "who": "TS Group, via The Deep Dive",
+     "v": "over 87% (July 2025)"
+    }
+   ]
+  },
+  "geo.camba_for": {
+   "v": "\"the best chance the Philippines has had since the 1970s to restructure its economy\"",
+   "t": "M",
+   "d": "2026-06-12",
+   "s": [
+    "lowy_camba"
+   ],
+   "n": "Alvin Camba, Lowy Institute; he argues the Philippines 'can credibly claim allied provenance in a way its neighbours increasingly cannot'."
+  },
+  "geo.camba_against": {
+   "v": "\"Pax Silica could deliver a glorified mineral concession with a coat of AI paint\"",
+   "t": "M",
+   "d": "2026-06-12",
+   "s": [
+    "lowy_camba"
+   ]
+  },
+  "geo.citizen_against": {
+   "v": "partners risk receiving \"second-tier or previous-generation hardware and software\"",
+   "t": "M",
+   "d": "2026-10-01",
+   "s": [
+    "citizen_ps"
+   ],
+   "n": "Public Citizen, which also notes no labour, environmental or community guarantees."
+  },
+  "geo.elcano_g7": {
+   "v": "US officials compare it to \"the G7 of the industrial era\"; Elcano calls it a \"Trump-style\" framing of \"what was already under way\"",
+   "t": "M",
+   "d": "2026-01-14",
+   "s": [
+    "elcano_ps"
+   ]
+  },
+  "geo.helberg_sov": {
+   "v": "\"digital sovereignty\" is \"backward and counterproductive\"",
+   "t": "M",
+   "d": "2026-07-08",
+   "s": [
+    "asiasoc_hedges"
+   ],
+   "n": "Jacob Helberg, as quoted by Asia Society."
+  },
+  "geo.commercial": {
+   "v": "commercial, not defence-related",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "journalnews_senate"
+   ],
+   "n": "BCDA's description of the project; no source shows a military element."
+  },
+  "geo.octa": {
+   "v": "64% of Filipinos distrust China",
+   "t": "M",
+   "d": "2026-07-22",
+   "s": [
+    "philstar_octa"
+   ],
+   "n": "OCTA survey as given in a Philstar headline; full article not read."
+  },
+  "zp.site_size": {
+   "v": "about 1,620 hectares, more than 6,000, or 20,390–20,780 at full scale, by source",
+   "t": "D",
+   "d": "2026-11-04",
+   "s": [
+    "pna_yearend",
+    "pna_spare",
+    "inq_mendoza"
+   ],
+   "pos": [
+    {
+     "who": "BCDA; Palace (13 Oct 2026)",
+     "v": "about 1,620 hectares (other reports: 1,618 or 1,619)"
+    },
+    {
+     "who": "PNA report of the Palace briefing (4 Nov 2026)",
+     "v": "'more than 6,000 hectares', 3,000 of them buildable"
+    },
+    {
+     "who": "Teodoro Mendoza, retired UPLB professor (3 Sep 2026)",
+     "v": "20,390–20,780 hectares needed at full scale, for solar farms and reservoirs"
+    }
+   ]
+  },
+  "zp.bcda_14hh": {
+   "v": "14 households, possibly about 30",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "gma_nospend"
+   ],
+   "n": "Settler households on site: BCDA (Bingcang) to the Senate."
+  },
+  "zp.hrw_92": {
+   "v": "92 \"affected persons\"",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub"
+   ],
+   "n": "In Barangay O'Donnell, in a 16 July BCDA letter cited by Human Rights Watch."
+  },
+  "zp.bcda_198": {
+   "v": "198 families, down from 400 at an earlier hearing",
+   "t": "M",
+   "d": "2026-11-25",
+   "s": [
+    "tribune_eviction"
+   ],
+   "n": "Families 'potentially affected': BCDA to the Senate."
+  },
+  "zp.chief_1000": {
+   "v": "about 1,000 indigenous people",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "newsbytes_consult",
+    "gma_nospend"
+   ],
+   "n": "Community census cited by the Sapang Kawayan chieftain at the Senate."
+  },
+  "zp.gt_1000": {
+   "v": "\"around 1,000 Aeta\" displaced",
+   "t": "M",
+   "d": "2026-09-21",
+   "s": [
+    "gt_ph"
+   ],
+   "n": "Global Times opinion piece (PRC state media)."
+  },
+  "zp.elago": {
+   "v": "about 15,000 farmers and up to 20,000 Aeta \"at risk\"",
+   "t": "M",
+   "d": "2026-09-01",
+   "s": [
+    "gma_da"
+   ],
+   "n": "Rep. Sarah Elago, citing 'reports'."
+  },
+  "zp.da_notmany": {
+   "v": "\"not that many\" farmers",
+   "t": "M",
+   "d": "2026-09-01",
+   "s": [
+    "gma_da"
+   ],
+   "n": "Agriculture Secretary Tiu-Laurel; the department was still assessing the impact."
+  },
+  "zp.palace_none": {
+   "v": "none expected if structures stay in the buildable zone",
+   "t": "M",
+   "d": "2026-11-04",
+   "s": [
+    "pna_spare"
+   ],
+   "n": "Palace, on indigenous peoples and farmers; a conditional statement."
+  },
+  "zp.displacement": {
+   "v": "from 92 affected persons to up to 20,000 people, by source and definition",
+   "t": "D",
+   "d": "2026-11-25",
+   "s": [
+    "hrw_hub",
+    "tribune_eviction",
+    "gma_da",
+    "gma_explainer"
+   ],
+   "n": "No census has been published; each count uses a different definition.",
+   "pos": [
+    {
+     "who": "BCDA letter, via HRW",
+     "v": "92 affected persons"
+    },
+    {
+     "who": "BCDA (Bingcang)",
+     "v": "about 200 people in 40 households; 14 to about 30 settler households"
+    },
+    {
+     "who": "BCDA, Senate, 25 Nov 2026",
+     "v": "198 families"
+    },
+    {
+     "who": "Sapang Kawayan chieftain",
+     "v": "about 1,000 indigenous people"
+    },
+    {
+     "who": "Activists; Rep. Elago citing reports",
+     "v": "up to 20,000 Aeta, and about 15,000 farmers"
+    }
+   ]
+  },
+  "zp.notancestral": {
+   "v": "\"not technically being built on ancestral land\"",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "gma_nospend"
+   ],
+   "n": "BCDA President Bingcang."
+  },
+  "zp.elders": {
+   "v": "Aeta elders claim ancestral domain on the basis of 1850s Spanish colonial decrees",
+   "t": "M",
+   "d": "2026-09-22",
+   "s": [
+    "rfa_aeta"
+   ]
+  },
+  "zp.cadt": {
+   "v": "applied for recognition in 1994 and refiled in 1999; no title issued",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub"
+   ],
+   "n": "Aeta Hungey ancestral-domain application, per Human Rights Watch."
+  },
+  "zp.fpic": {
+   "v": "\"available information indicates that BCDA never secured\" free, prior and informed consent",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub"
+   ],
+   "n": "Human Rights Watch."
+  },
+  "zp.ncip": {
+   "v": "census of Aeta Hungey households conducted; no count published",
+   "t": "M",
+   "d": "2026-08-21",
+   "s": [
+    "tribune_ncip"
+   ],
+   "n": "National Commission on Indigenous Peoples, after a Senate commitment."
+  },
+  "zp.dar": {
+   "v": "no land-conversion applications received; no environmental impact assessment processed (as of 3 Sep 2026)",
+   "t": "M",
+   "d": "2026-09-03",
+   "s": [
+    "gma_dar"
+   ],
+   "n": "Department of Agrarian Reform and DENR."
+  },
+  "zp.dar_cloa": {
+   "v": "would contest any expropriation of land distributed under agrarian reform",
+   "t": "M",
+   "d": "2026-09-03",
+   "s": [
+    "gma_dar"
+   ],
+   "n": "Department of Agrarian Reform, on CLOA lands."
+  },
+  "zp.capas_agri": {
+   "v": "over 30% of Capas's land area is productive agricultural land",
+   "t": "M",
+   "d": "2026-09-03",
+   "s": [
+    "gma_dar"
+   ],
+   "n": "Rep. Elago, citing the Capas municipal government."
+  },
+  "zp.mayor": {
+   "v": "\"Wala po nangyaring consultation\" (no consultation happened)",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "newsbytes_consult"
+   ],
+   "n": "Capas Mayor Roseller Rodriguez at the Senate; he said a 22 June meeting had no agenda and mentioned Pax Silica only in passing."
+  },
+  "zp.consult": {
+   "v": "with affected communities on 19 August and with Central Luzon local executives on 26 August",
+   "t": "M",
+   "d": "2026-08-15",
+   "s": [
+    "newsbytes_consult"
+   ],
+   "n": "Consultations BCDA scheduled after the Senate hearing."
+  },
+  "zp.protest_sep": {
+   "v": "five paralegals arrested and nearly 30 others detained",
+   "t": "M",
+   "d": "2026-09-22",
+   "s": [
+    "rfa_aeta"
+   ],
+   "n": "At a protest outside a Pax Silica business forum in September 2026."
+  },
+  "zp.protest_nov": {
+   "v": "about 2,000 demonstrators faced police in Manila on 17 November",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "malaymail_trip"
+   ]
+  },
+  "zp.no_court": {
+   "v": "no court case found",
+   "t": "M",
+   "d": "2026-12-12",
+   "s": [
+    "hrw_hub",
+    "tribune_eviction"
+   ],
+   "n": "Absence in the sources reviewed."
+  },
+  "zp.reloc_cost": {
+   "v": "₱25 million, possibly ₱30 million",
+   "t": "P",
+   "d": "2026-10-19",
+   "s": [
+    "gma_reloc"
+   ],
+   "n": "BCDA estimate of relocation cost."
+  },
+  "zp.reloc_hold": {
+   "v": "hold off displacement until funds are secured; no ballpark compensation figure given",
+   "t": "P",
+   "d": "2026-11-25",
+   "s": [
+    "tribune_eviction"
+   ],
+   "n": "BCDA commitment at the Senate budget debate."
+  },
+  "zp.binyayan": {
+   "v": "Sitio Binyayan, about 3 km away, without access to streams",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub"
+   ],
+   "n": "Relocation site BCDA named to the House on 11 Nov 2026, per Human Rights Watch."
+  },
+  "zp.offer": {
+   "v": "₱300,000 per hectare, or ₱300,000 for 5 hectares, by source",
+   "t": "D",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub",
+    "mb_imee"
+   ],
+   "pos": [
+    {
+     "who": "Human Rights Watch (16 Nov 2026)",
+     "v": "untitled farmers offered ₱300,000 per hectare"
+    },
+    {
+     "who": "Sen. Imee Marcos, citing reports (12 Aug 2026)",
+     "v": "₱300,000 for 5 hectares"
+    }
+   ]
+  },
+  "zp.offer_sqm": {
+   "v": "₱30 per square metre",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "hrw_hub"
+   ],
+   "x": 30,
+   "calc": "300000/10000",
+   "n": "₱300,000 per hectare; matches a tribal leader's account of ₱30 per square metre, which the community rejected (GMA, 22 Nov 2026)."
+  },
+  "zp.offer_sqm5": {
+   "v": "₱6 per square metre",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "mb_imee"
+   ],
+   "x": 6,
+   "calc": "300000/50000",
+   "n": "₱300,000 for 5 hectares; a fifth of the per-hectare figure."
+  },
+  "zp.tribal_30": {
+   "v": "₱30 per square metre, rejected by the community",
+   "t": "M",
+   "d": "2026-11-22",
+   "s": [
+    "gma_thumb"
+   ],
+   "n": "A tribal leader's account of BCDA's offer."
+  },
+  "zp.quitclaims": {
+   "v": "eviction notices, quitclaims and waivers already exist, according to Sen. Imee Marcos; BCDA denied forcing anyone to sign",
+   "t": "D",
+   "d": "2026-11-25",
+   "s": [
+    "tribune_eviction"
+   ],
+   "pos": [
+    {
+     "who": "Sen. Imee Marcos (25 Nov 2026)",
+     "v": "eviction notices, quitclaims and waivers already existed"
+    },
+    {
+     "who": "BCDA (25 Nov 2026)",
+     "v": "denied forcing anyone to sign"
+    }
+   ]
+  },
+  "zp.thumbprints": {
+   "v": "Palace called for authentication of Aeta thumbmarks on Pax Silica documents",
+   "t": "M",
+   "d": "2026-11-22",
+   "s": [
+    "gma_thumb"
+   ]
+  },
+  "zp.nospend": {
+   "v": "BCDA has \"no financial participation\"; investors fund development through a lease or joint venture",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "gma_nospend"
+   ],
+   "n": "BCDA President Bingcang to the Senate."
+  },
+  "pl.d_0707": {
+   "v": "7 Jul 2026",
+   "t": "P",
+   "d": "2026-07-07",
+   "s": [
+    "star_ph_13th",
+    "mb_foxconn"
+   ],
+   "n": "Target 'within this year' (Reuters); Finance Secretary Go: 'I hope we can get something signed within the year'."
+  },
+  "pl.d_0724": {
+   "v": "24 Jul 2026",
+   "t": "P",
+   "d": "2026-07-24",
+   "s": [
+    "philstar_30firms"
+   ],
+   "n": "BCDA target: signing in November, construction from 2028."
+  },
+  "pl.d_1013": {
+   "v": "13 Oct 2026",
+   "t": "P",
+   "d": "2026-10-13",
+   "s": [
+    "pna_yearend"
+   ],
+   "n": "Palace: signing 'before the end of 2026'."
+  },
+  "pl.d_1104": {
+   "v": "4 Nov 2026",
+   "t": "M",
+   "d": "2026-11-04",
+   "s": [
+    "pna_spare"
+   ],
+   "n": "Palace: BCDA and DTI had submitted a draft to the Office of the President and were awaiting the US response."
+  },
+  "pl.d_1108": {
+   "v": "8 Nov 2026",
+   "t": "M",
+   "d": "2026-11-08",
+   "s": [
+    "star_noannounce"
+   ],
+   "n": "No announcement planned for the 49th ASEAN Summit."
+  },
+  "pl.d_1118": {
+   "v": "17–18 Nov 2026",
+   "t": "M",
+   "d": "2026-11-18",
+   "s": [
+    "star_nosign",
+    "verafiles_nosign"
+   ],
+   "n": "US Ambassador Lipton: 'There'll be no signing'; Marcos: 'No, not on this trip'."
+  },
+  "pl.d_1120": {
+   "v": "20 Nov 2026",
+   "t": "P",
+   "d": "2026-11-20",
+   "s": [
+    "tribune_romualdez"
+   ],
+   "n": "Ambassador Romualdez: the hub will go through Congress."
+  },
+  "pl.d_1207": {
+   "v": "7 Dec 2026",
+   "t": "M",
+   "d": "2026-12-07",
+   "s": [
+    "context_nomove"
+   ],
+   "n": "BCDA: 'no movement or development'."
+  },
+  "pl.rodolfo": {
+   "v": "Trade Undersecretary Ceferino Rodolfo signed the Declaration for the Philippines",
+   "t": "M",
+   "d": "2026-04-17",
+   "s": [
+    "star_bernama_apr17"
+   ],
+   "n": "On 11 Nov 2026 he said the legal framework would be signed before end-2026 (VERA Files)."
+  },
+  "pl.aquino_pr": {
+   "v": "\"the press releases keep changing\"",
+   "t": "M",
+   "d": "2026-11-26",
+   "s": [
+    "star_hb11758"
+   ],
+   "n": "Sen. Bam Aquino."
+  },
+  "pl.romualdez": {
+   "v": "\"Gagawin nilang law. Parang idadaan yan sa ating Kongreso … Yes, that is the plan\"",
+   "t": "M",
+   "d": "2026-11-20",
+   "s": [
+    "tribune_romualdez"
+   ],
+   "n": "Ambassador Romualdez: 'They will make it law; it will go through our Congress.'"
+  },
+  "pl.mendoza": {
+   "v": "it \"cannot proceed as a mere executive agreement\"",
+   "t": "E",
+   "d": "2026-09-03",
+   "s": [
+    "inq_mendoza"
+   ],
+   "n": "Teodoro Mendoza, opinion."
+  },
+  "pl.bingcang_contract": {
+   "v": "\"a business contract\" that favours the host",
+   "t": "M",
+   "d": "2026-10-08",
+   "s": [
+    "iseas_pax"
+   ],
+   "n": "BCDA's Bingcang, as reported by ISEAS."
+  },
+  "pl.masigan": {
+   "v": "\"only a land lease with BCDA as the lessor\"",
+   "t": "E",
+   "d": "2026-12-09",
+   "s": [
+    "philstar_masigan"
+   ],
+   "n": "Columnist Andrew Masigan; subject to constitutional, investment, labour, competition, data-privacy and environmental law."
+  },
+  "pl.iseas_statutes": {
+   "v": "bound by the BCDA Charter and the Investors' Lease Act",
+   "t": "E",
+   "d": "2026-10-08",
+   "s": [
+    "iseas_pax"
+   ]
+  },
+  "pl.leak": {
+   "v": "a joint venture over government land; a 99-year lease to a foreign \"master tenant\"; protections outlasting the lease; New York arbitration; sovereign-immunity waivers",
+   "t": "E",
+   "d": "2026-08-12",
+   "s": [
+    "mb_imee"
+   ],
+   "n": "Sen. Imee Marcos's account of a leaked draft she hoped was not genuine or final. The text is not public."
+  },
+  "pl.art7": {
+   "v": "two-thirds Senate concurrence for any treaty or international agreement (Article VII, Section 21)",
+   "t": "M",
+   "d": "1987-02-02",
+   "s": [
+    "og_1987"
+   ]
+  },
+  "pl.saguisag": {
+   "v": "EDCA upheld as an executive agreement implementing existing treaties (Saguisag v. Ochoa, 2016)",
+   "t": "M",
+   "d": "2016-01-12",
+   "s": [
+    "lawphil_saguisag"
+   ]
+  },
+  "pl.senate_hearing": {
+   "v": "14 Aug 2026",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "journalnews_senate",
+    "gma_nospend"
+   ],
+   "n": "Senate environment committee, chaired by Raffy Tulfo, who asked for a multidisciplinary environmental and social study."
+  },
+  "pl.gatchalian": {
+   "v": "\"I personally support Pax Silica, but I also have a lot of conditions and caveats\"",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "journalnews_senate"
+   ],
+   "n": "Senate President Gatchalian; on the Constitution: 'There is no compromise on that'."
+  },
+  "pl.cow": {
+   "v": "formed September 2026; no report or hearing date found by 12 Dec",
+   "t": "M",
+   "d": "2026-09-09",
+   "s": [
+    "ann_cow"
+   ],
+   "n": "Senate Committee of the Whole on 'all the resolutions and topics on the Pax Silica initiative'."
+  },
+  "pl.budget_debate": {
+   "v": "25 Nov 2026",
+   "t": "M",
+   "d": "2026-11-25",
+   "s": [
+    "gma_nobudget",
+    "tribune_eviction"
+   ]
+  },
+  "pl.bcda_subsidy": {
+   "v": "₱1.14 billion subsidy, or ₱1.15 billion budget, by source",
+   "t": "D",
+   "d": "2026-11-26",
+   "s": [
+    "gma_nobudget",
+    "star_hb11758"
+   ],
+   "n": "BCDA FY2027; GMA adds a ₱322 million financial-assistance fund shared across all BCDA areas.",
+   "pos": [
+    {
+     "who": "GMA News (25 Nov 2026)",
+     "v": "FY2027 subsidy of ₱1.14 billion"
+    },
+    {
+     "who": "The Star (26 Nov 2026)",
+     "v": "BCDA budget of ₱1.15 billion, not described as a subsidy"
+    }
+   ]
+  },
+  "pl.imee_16": {
+   "v": "3 GW is about 16% of the Luzon grid",
+   "t": "M",
+   "d": "2026-11-25",
+   "s": [
+    "tribune_eviction"
+   ],
+   "n": "Sen. Imee Marcos; Sen. Aquino, relaying BCDA, said power would come from on-site generation or public–private partnerships."
+  },
+  "pl.hr1227": {
+   "v": "filed by the Akbayan bloc by 29 Jul 2026",
+   "t": "M",
+   "d": "2026-07-29",
+   "s": [
+    "mb_akbayan"
+   ],
+   "n": "House Resolution 1227; Rep. Perci Cendaña asked 'Bakit minamadali?' (Why the rush?)."
+  },
+  "pl.hb11758": {
+   "v": "filed 26 Oct 2026 by Deputy Speaker Ronaldo Puno and others",
+   "t": "M",
+   "d": "2026-10-26",
+   "s": [
+    "star_hb11758"
+   ],
+   "n": "House Bill 11758; Sec. 24(c) lists AI and high-performance-computing data centers as 'qualified enterprises'."
+  },
+  "pl.rubio": {
+   "v": "the US \"did not want to rush it\"",
+   "t": "M",
+   "d": "2026-11-22",
+   "s": [
+    "newswav_gatchalian"
+   ],
+   "n": "Gatchalian's account of what Secretary of State Rubio told him."
+  },
+  "pl.iseas_wise": {
+   "v": "\"a wise choice for the Philippines if done right\"",
+   "t": "E",
+   "d": "2026-10-08",
+   "s": [
+    "iseas_pax"
+   ],
+   "n": "Gamboa and Baladjay (ISEAS), with conditions: assertive negotiation, local mineral processing, an unbiased EIA, open tenancy for non-US firms and regulatory sovereignty."
+  },
+  "pl.masigan_fix": {
+   "v": "a public–private Pax Silica Commission, competitive bidding and published contracts",
+   "t": "E",
+   "d": "2026-12-09",
+   "s": [
+    "philstar_masigan"
+   ],
+   "n": "Masigan concedes execution has been poor and no agency is assigned power, water or freight."
+  },
+  "pl.casino": {
+   "v": "the goal is \"not [to] make the Philippines successful\" but US control of the AI industry",
+   "t": "M",
+   "d": "2026-07-27",
+   "s": [
+    "gma_peoplesona"
+   ],
+   "n": "Former Rep. Teddy Casiño at the People's SONA (GMA's translation)."
+  },
+  "pl.cendana": {
+   "v": "scepticism toward \"promises from any superpower\"",
+   "t": "M",
+   "d": "2026-07-29",
+   "s": [
+    "mb_akbayan"
+   ],
+   "n": "Rep. Perci Cendaña (Akbayan)."
+  },
+  "pl.hrw_undrip": {
+   "v": "invoked UNDRIP's participation and consent standards",
+   "t": "M",
+   "d": "2026-11-16",
+   "s": [
+    "hrw_hub"
+   ],
+   "n": "Human Rights Watch."
+  },
+  "pl.sws_meta": {
+   "v": "fielded 21–27 Sep 2026; 1,500 respondents; margin of error ±3%",
+   "t": "M",
+   "d": "2026-12-03",
+   "s": [
+    "gma_sws"
+   ],
+   "n": "Social Weather Stations; question wording and commissioner not reported."
+  },
+  "pl.sws_aware": {
+   "v": "22% had heard of Pax Silica",
+   "t": "M",
+   "d": "2026-12-03",
+   "s": [
+    "gma_sws"
+   ],
+   "x": 22
+  },
+  "pl.sws_harm": {
+   "v": "62% expected more harm than benefit",
+   "t": "M",
+   "d": "2026-12-03",
+   "s": [
+    "gma_sws"
+   ],
+   "x": 62
+  },
+  "pl.sws_support": {
+   "v": "26% supported implementation; 41% opposed",
+   "t": "M",
+   "d": "2026-12-03",
+   "s": [
+    "gma_sws"
+   ]
+  },
+  "pl.no_ai_hub": {
+   "v": "\"no AI hub\" on site, only manufacturing of components for AI hubs",
+   "t": "M",
+   "d": "2026-08-14",
+   "s": [
+    "gma_nospend"
+   ],
+   "n": "BCDA President Bingcang to the Senate."
+  },
+  "pl.marcos_nodc": {
+   "v": "no data centers",
+   "t": "M",
+   "d": "2026-11-26",
+   "s": [
+    "star_hb11758"
+   ],
+   "n": "President Marcos, speaking in Shenzhen, as reported by The Star."
+  },
+  "pl.agham": {
+   "v": "a round-the-clock load cannot run on solar and wind",
+   "t": "E",
+   "d": "2026-07-27",
+   "s": [
+    "philstar_agham"
+   ],
+   "n": "Position of the scientists' group Agham."
+  },
+  "zone.invest": {
+   "v": "about $10 billion initially; $40–70 billion at full operation",
+   "t": "P",
+   "d": "2026-07-26",
+   "s": [
+    "philstar_30firms",
+    "sunstar_bcda_water"
+   ],
+   "n": "BCDA projection; no published model."
+  },
+  "zone.jobs800": {
+   "v": "\"as many as 800,000 direct, indirect, and induced jobs\"",
+   "t": "P",
+   "d": "2026-07-30",
+   "s": [
+    "tribune_800k"
+   ],
+   "n": "Daily Tribune; attribution unclear; no method published."
+  },
+  "zone.e3gw": {
+   "v": "about 26 TWh a year",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "gma_3gw"
+   ],
+   "x": 26.28,
+   "calc": "3*8760/1000",
+   "n": "3 GW of continuous load for a year. BCDA's '3 gigawatts ... daily' mixes power with energy."
   }
  },
  "sources": {
@@ -6400,6 +8752,747 @@
    "title": "Primer on the 08 June 2026 magnitude Mw 7.8 offshore Sarangani earthquake",
    "url": "https://www.phivolcs.dost.gov.ph/primer-on-the-08-june-2026-magnitude-mw-7-8-offshore-sarangani-earthquake/",
    "date": "2026-06-08",
+   "acc": "2026-12-12"
+  },
+  "gev_3q26": {
+   "pub": "GE Vernova (SEC 8-K)",
+   "title": "GE Vernova reports third quarter 2026 financial results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
+   "date": "2026-10-28",
+   "acc": "2026-12-12"
+  },
+  "tm_gev_q3": {
+   "pub": "Turbomachinery International",
+   "title": "GE Vernova Q3 2026: gas power backlog 122 GW, Trench acquisition",
+   "url": "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
+   "date": "2026-10-29",
+   "acc": "2026-12-12"
+  },
+  "gev_gs_dec26": {
+   "pub": "GE Vernova",
+   "title": "Goldman Sachs Industrials and Materials Conference 2026 transcript",
+   "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+   "date": "2026-12-03",
+   "acc": "2026-12-12"
+  },
+  "ud_gev_dec25": {
+   "pub": "Utility Dive",
+   "title": "GE Vernova expects to end 2025 with an 80 GW gas turbine backlog that stretches into 2029",
+   "url": "https://www.utilitydive.com/news/ge-vernova-expects-to-end-2025-with-an-80-gw-gas-turbine-backlog-that-stretches-into-2029/807662/",
+   "date": "2025-12-11",
+   "acc": "2026-12-12"
+  },
+  "se_fy26": {
+   "pub": "Siemens Energy",
+   "title": "Siemens Energy reports record year and sets ambitious targets",
+   "url": "https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/press-releases/siemens-energy-reports-record-year-and-sets-ambitious-targets-fo.html",
+   "date": "2026-11-11",
+   "acc": "2026-12-12"
+  },
+  "tm_siemens_fy26": {
+   "pub": "Turbomachinery International",
+   "title": "Siemens Energy FY2026: record backlog €164 billion",
+   "url": "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders",
+   "date": "2026-11-13",
+   "acc": "2026-12-12"
+  },
+  "ud_siemens_nov26": {
+   "pub": "Utility Dive",
+   "title": "Elevated demand for gas turbines could persist through 2035: Siemens Energy",
+   "url": "https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+   "date": "2026-11-17",
+   "acc": "2026-12-12"
+  },
+  "ud_mhi_aug26": {
+   "pub": "Utility Dive",
+   "title": "Mitsubishi gas turbine backlog climbs to 35 GW",
+   "url": "https://www.utilitydive.com/news/mitsubishi-gas-turbine-backlog-earnings/827761/",
+   "date": "2026-08-13",
+   "acc": "2026-12-12"
+  },
+  "bbg_mhi_double": {
+   "pub": "Bloomberg",
+   "title": "Mitsubishi Heavy to Double Turbine Capacity as Demand Soars",
+   "url": "https://www.bloomberg.com/news/articles/2025-08-31/mitsubishi-heavy-to-double-gas-turbine-capacity-as-demand-soars",
+   "date": "2025-08-31",
+   "acc": "2026-12-12"
+  },
+  "mhi_h1fy26": {
+   "pub": "Mitsubishi Heavy Industries",
+   "title": "1H FY2026 financial results presentation",
+   "url": "https://www.mhi.com/finance/library/result/pdf/fy20262q/presentation.pdf",
+   "date": "2026-11-06",
+   "acc": "2026-12-12"
+  },
+  "spg_gt_cycle": {
+   "pub": "S&P Global Commodity Insights",
+   "title": "Global gas turbine demand enters new growth cycle",
+   "url": "https://www.spglobal.com/energy/en/news-research/blog/electric-power/082526-global-gas-turbine-demand-enters-new-growth-cycle",
+   "date": "2026-08-25",
+   "acc": "2026-12-12"
+  },
+  "bnef_gt_mfg": {
+   "pub": "BloombergNEF",
+   "title": "Global gas turbine manufacturing outlook: crunch for now",
+   "url": "https://about.bnef.com/insights/industry-and-buildings/global-gas-turbine-manufacturing-outlook-crunch-for-now/",
+   "date": "2026-09-10",
+   "acc": "2026-12-12"
+  },
+  "herald_mccoy": {
+   "pub": "Herald Business (Korea), McCoy Power Reports data",
+   "title": "29 large gas turbines ordered in US in first half of this year",
+   "url": "https://biz.heraldcorp.com/article/10883205",
+   "date": "2026-09-25",
+   "acc": "2026-12-12"
+  },
+  "pe_195pct": {
+   "pub": "Power Engineering (Wood Mackenzie)",
+   "title": "Gas turbine prices climb 195% as supply crunch reshapes power development",
+   "url": "https://www.power-eng.com/gas/turbines/gas-turbine-prices-climb-195-as-supply-crunch-reshapes-power-development/",
+   "date": "2026-04-01",
+   "acc": "2026-12-12"
+  },
+  "ieefa_gt_oct25": {
+   "pub": "IEEFA",
+   "title": "Global gas turbine shortages add to LNG challenges in Vietnam and the Philippines",
+   "url": "https://ieefa.org/sites/default/files/2025-10/IEEFA%20Report_Global%20gas%20turbine%20shortages%20add%20to%20LNG%20challenges%20in%20Vietnam%20and%20the%20Philippines_October2025.pdf",
+   "date": "2025-10-01",
+   "acc": "2026-12-12"
+  },
+  "wartsila_790": {
+   "pub": "Wärtsilä",
+   "title": "Wärtsilä continues to expand its data center footprint with new 790 MW order in Texas",
+   "url": "https://www.wartsila.com/media/news/23-04-2026-wartsila-continues-to-expand-its-data-center-footprint-with-new-790-mw-order-in-texas-the-next-data-center-alley-3743595",
+   "date": "2026-04-23",
+   "acc": "2026-12-12"
+  },
+  "baxtel_cat": {
+   "pub": "Baxtel",
+   "title": "Caterpillar ramps engine and turbine output as data center orders reach 2029",
+   "url": "https://baxtel.com/news/caterpillar-ramps-engine-and-turbine-output-as-data-center-orders-reach-2029",
+   "date": "2026-11-05",
+   "acc": "2026-12-12"
+  },
+  "ec_china_gt": {
+   "pub": "Bloomberg via Energy Connects",
+   "title": "China takes aim at Western dominance of the gas turbine industry",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/november/china-takes-aim-at-western-dominance-of-the-gas-turbine-industry/",
+   "date": "2026-11-12",
+   "acc": "2026-12-12"
+  },
+  "scmp_shanghai_sarawak": {
+   "pub": "South China Morning Post",
+   "title": "China's gas turbine makers are moving to make a global splash. Is Malaysia the first stop?",
+   "url": "https://scmp.com/economy/global-economy/article/3369029/chinas-gas-turbine-makers-aim-challenge-global-giants-malaysia-start",
+   "date": "2026-09-28",
+   "acc": "2026-12-12"
+  },
+  "tm_ilijan_ltpsa": {
+   "pub": "Turbomachinery International",
+   "title": "Mitsubishi Power secures LTPSA for Ilijan M501G gas turbines",
+   "url": "https://www.turbomachinerymag.com/view/mitsubishi-power-secures-ltpsa-for-ilihan-m501g-gas-turbines",
+   "date": "2026-07-01",
+   "acc": "2026-12-12"
+  },
+  "inq_eeri": {
+   "pub": "Inquirer Business",
+   "title": "1,200-MW gas powerhouse expects to start delivery by May",
+   "url": "https://business.inquirer.net/520030",
+   "date": "2025-04-16",
+   "acc": "2026-12-12"
+  },
+  "doe_mlp_history": {
+   "pub": "Department of Energy",
+   "title": "Malampaya history (undated page)",
+   "url": "https://legacy.doe.gov.ph/sites/default/files/pdf/downstream_natgas/malampaya_history.pdf",
+   "date": "2026-12-12",
+   "acc": "2026-12-12"
+  },
+  "pnocec_sc38": {
+   "pub": "PNOC Exploration Corp.",
+   "title": "Service Contract 38 (Malampaya project)",
+   "url": "https://www.pnoc-ec.com.ph/projects/service-contract-38-malampaya-project-0",
+   "date": "2026-12-12",
+   "acc": "2026-12-12"
+  },
+  "doe_prod_2024": {
+   "pub": "Department of Energy",
+   "title": "Petroleum Production 2024",
+   "url": "https://legacy.doe.gov.ph/sites/default/files/pdf/energy_resources/Petroleum%20Production%202024.pdf",
+   "date": "2024-12-31",
+   "acc": "2026-12-12"
+  },
+  "mb_mlp_reality": {
+   "pub": "Manila Bulletin",
+   "title": "Crunching the Malampaya discovery: reality check for PH energy sector",
+   "url": "https://mb.com.ph/2026/01/26/crunching-the-malampaya-discovery-reality-check-for-ph-energy-sector",
+   "date": "2026-01-26",
+   "acc": "2026-12-12"
+  },
+  "sunstar_psa_reserves": {
+   "pub": "SunStar Cebu (PSA data)",
+   "title": "Coal carries PH energy reserves as gas and condensate dwindle",
+   "url": "https://www.sunstar.com.ph/cebu/coal-carries-ph-energy-reserves-as-gas-and-condensate-dwindle",
+   "date": "2026-10-22",
+   "acc": "2026-12-12"
+  },
+  "spg_mae1": {
+   "pub": "S&P Global Commodity Insights",
+   "title": "Philippines makes first significant natural gas discovery in over a decade: Marcos",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/011926-philippines-makes-first-significant-natural-gas-discovery-in-over-a-decade-marcos",
+   "date": "2026-01-19",
+   "acc": "2026-12-12"
+  },
+  "ot_mp4": {
+   "pub": "Offshore Technology",
+   "title": "Prime Energy achieves first gas at Malampaya Phase 4",
+   "url": "https://www.offshore-technology.com/news/prime-energy-first-gas-malampaya-phase-4/",
+   "date": "2026-11-06",
+   "acc": "2026-12-12"
+  },
+  "star_psc_207m": {
+   "pub": "The Philippine Star",
+   "title": "Government awards $207 million petroleum contracts",
+   "url": "https://www.philstar.com/business/2025/10/09/2478462/government-awards-207-million-petroleum-contracts",
+   "date": "2025-10-09",
+   "acc": "2026-12-12"
+  },
+  "ot_psc8": {
+   "pub": "Offshore Technology",
+   "title": "Philippines awards eight petroleum service contracts",
+   "url": "https://www.offshore-technology.com/news/philippines-eight-petroleum-service-contracts/",
+   "date": "2025-10-09",
+   "acc": "2026-12-12"
+  },
+  "wo_halcon": {
+   "pub": "World Oil",
+   "title": "Philippines Halcon prospect resource estimate triples to 8 Tcf of gas",
+   "url": "https://worldoil.com/news/2026/9/3/philippines-halcon-prospect-resource-estimate-triples-to-8-tcf-of-gas/",
+   "date": "2026-09-03",
+   "acc": "2026-12-12"
+  },
+  "gn_surveys": {
+   "pub": "Gulf News",
+   "title": "Philippines: Oil, gas surveys revived after 46 years",
+   "url": "https://gulfnews.com/business/energy/philippines-oil-gas-surveys-revived-after-46-years-1.500677990",
+   "date": "2026-09-18",
+   "acc": "2026-12-12"
+  },
+  "star_pxp_aug26": {
+   "pub": "The Philippine Star",
+   "title": "PXP woos foreign partners for oil, gas exploration",
+   "url": "https://www.philstar.com/opinion/2026/08/03/2546508/pxp-woos-foreign-partners-oil-gas-exploration",
+   "date": "2026-08-03",
+   "acc": "2026-12-12"
+  },
+  "wo_reedbank": {
+   "pub": "World Oil (Bloomberg)",
+   "title": "Reed Bank gas development in South China Sea hinges on foreign partnership",
+   "url": "https://www.worldoil.com/news/2026/2/25/reed-bank-gas-development-in-south-china-sea-hinges-on-foreign-partnership",
+   "date": "2026-02-25",
+   "acc": "2026-12-12"
+  },
+  "ia_china_jd": {
+   "pub": "Reuters via Interaksyon",
+   "title": "Marcos says joint oil and gas exploration with China a 'distinct possibility'",
+   "url": "https://interaksyon.philstar.com/politics-issues/2026/08/14/317791/marcos-joint-oil-gas-exploration-china-distinct-possibility/",
+   "date": "2026-08-14",
+   "acc": "2026-12-12"
+  },
+  "lawphil_ra12120": {
+   "pub": "Lawphil (Republic Act text)",
+   "title": "Republic Act No. 12120 - Philippine Natural Gas Industry Development Act",
+   "url": "https://lawphil.net/statutes/repacts/ra2025/ra_12120_2025.html",
+   "date": "2025-01-08",
+   "acc": "2026-12-12"
+  },
+  "star_ra12120": {
+   "pub": "The Philippine Star",
+   "title": "Marcos signs law measure promoting natural gas industry",
+   "url": "https://philstar.com/business/2025/01/16/2414465/marcos-signs-law-measure-promoting-natural-gas-industry",
+   "date": "2025-01-16",
+   "acc": "2026-12-12"
+  },
+  "ia_lng_factbox": {
+   "pub": "Reuters via Interaksyon",
+   "title": "Factbox: Philippines starts LNG imports, more projects in pipeline",
+   "url": "https://interaksyon.philstar.com/politics-issues/2023/05/24/251890/factbox-philippines-starts-lng-imports-more-projects-in-pipeline/",
+   "date": "2023-05-24",
+   "acc": "2026-12-12"
+  },
+  "ia_coal_decline": {
+   "pub": "Reuters via Interaksyon",
+   "title": "Philippines set for first coal power decline in 17 years amid rising LNG use",
+   "url": "https://interaksyon.philstar.com/business/2025/07/22/299392/philippines-set-for-first-coal-power-decline-in-17-years-amid-rising-lng-use/",
+   "date": "2025-07-22",
+   "acc": "2026-12-12"
+  },
+  "go_lng_ph": {
+   "pub": "Gas Outlook",
+   "title": "LNG offsets coal reliance in Philippines but decarbonisation still an issue",
+   "url": "https://gasoutlook.com/analysis/lng-offsets-coal-reliance-in-philippines-but-decarbonisation-still-an-issue/",
+   "date": "2025-08-18",
+   "acc": "2026-12-12"
+  },
+  "star_primeinfra_fgen": {
+   "pub": "The Philippine Star",
+   "title": "Prime Infrastructure seals P50 billion First Gen gas takeover",
+   "url": "https://www.philstar.com/business/2025/11/20/2488449/prime-infrastructure-seals-p50-billion-first-gen-gas-takeover",
+   "date": "2025-11-20",
+   "acc": "2026-12-12"
+  },
+  "star_ee_reserves": {
+   "pub": "The Philippine Star (Energy Institute data)",
+   "title": "Gas power in Asia and Pacific Light",
+   "url": "https://www.philstar.com/business/2024/12/12/2406668/gas-power-asia-and-pacific-light",
+   "date": "2024-12-12",
+   "acc": "2026-12-12"
+  },
+  "ace_oilgas_2024": {
+   "pub": "ASEAN Centre for Energy",
+   "title": "ASEAN Oil and Gas Updates 2024",
+   "url": "https://aseanenergy.org/wp-content/uploads/2024/12/ASEAN-Oil-and-Gas-Updates-2024.pdf",
+   "date": "2024-12-01",
+   "acc": "2026-12-12"
+  },
+  "ctx_bcda_agp": {
+   "pub": "Context.ph",
+   "title": "BCDA, AG&P explore LNG power, AI infrastructure development",
+   "url": "https://context.ph/2026/10/14/bcda-agp-explore-lng-power-ai-infrastructure-development/",
+   "date": "2026-10-14",
+   "acc": "2026-12-12"
+  },
+  "tribune_bcda_lng40": {
+   "pub": "Daily Tribune",
+   "title": "BCDA turns to LNG to cut Clark power costs",
+   "url": "https://tribune.net.ph/2026/11/05/bcda-turns-to-lng-to-cut-clark-power-costs",
+   "date": "2026-11-05",
+   "acc": "2026-12-12"
+  },
+  "gma_ps_dedicated": {
+   "pub": "GMA News",
+   "title": "Pax Silica eyes dedicated power plant to meet energy needs: BCDA",
+   "url": "https://www.gmanetwork.com/news/money/companies/997917/pax-silica-eyes-dedicated-power-plant-to-meet-energy-needs-bcda/story/",
+   "date": "2026-08-09",
+   "acc": "2026-12-12"
+  },
+  "gem_batman": {
+   "pub": "Global Energy Monitor",
+   "title": "Batangas-Manila Gas Pipeline",
+   "url": "https://gem.wiki/Batangas-Manila_Gas_Pipeline",
+   "date": "2023-08-01",
+   "acc": "2026-12-12"
+  },
+  "pp_batman": {
+   "pub": "Power Philippines",
+   "title": "BatMan project still being looked into under PPP program",
+   "url": "https://powerphilippines.com/bat-man-project-looking-under-ppp-program/",
+   "date": "2016-11-25",
+   "acc": "2026-12-12"
+  },
+  "elcano_ps": {
+   "pub": "Real Instituto Elcano",
+   "title": "Pax Silica: alliances, frontier and markets in the geopolitics of the chip",
+   "url": "https://www.realinstitutoelcano.org/en/analyses/pax-silica-alliances-frontier-and-markets-in-the-geopolitics-of-the-chip/",
+   "date": "2026-01-14",
+   "acc": "2026-12-12"
+  },
+  "citizen_ps": {
+   "pub": "Public Citizen",
+   "title": "What is Pax Silica?",
+   "url": "https://www.citizen.org/wp-content/uploads/What-Is-Pax-Silica_.pdf",
+   "date": "2026-10-01",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "lowy_camba": {
+   "pub": "Lowy Institute, The Interpreter (Alvin Camba)",
+   "title": "The Philippines has a golden chance to get Pax Silica right",
+   "url": "https://www.lowyinstitute.org/the-interpreter/the-philippines-has-a-golden-chance-to-get-pax-silica-right",
+   "date": "2026-06-12",
+   "acc": "2026-12-12"
+  },
+  "ec_signs": {
+   "pub": "European Commission",
+   "title": "Commission signs Pax Silica Declaration",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-signs-pax-silica-declaration",
+   "date": "2026-06-25",
+   "acc": "2026-12-12"
+  },
+  "covington_sf": {
+   "pub": "Covington & Burling, Inside Government Contracts",
+   "title": "The San Francisco Declaration: a new baseline for AI supply chain security",
+   "url": "https://www.insidegovernmentcontracts.com/2026/12/the-san-francisco-declaration-a-new-baseline-for-ai-supply-chain-security/",
+   "date": "2026-12-01",
+   "acc": "2026-12-12"
+  },
+  "voa_sf": {
+   "pub": "VOA Chinese",
+   "title": "US allies sign accord to protect AI supply lines",
+   "url": "https://www.voachinese.com/a/us-allies-sign-accord-to-protect-ai-supply-lines-20261116/8224128.html",
+   "date": "2026-11-16",
+   "acc": "2026-12-12"
+  },
+  "industry_sf": {
+   "pub": "Australian Department of Industry, Science and Resources",
+   "title": "San Francisco Declaration on the Secure Foundations of Enduring Prosperity, signed by countries attending the Pax Silica Summit, 15 November 2026",
+   "url": "https://www.industry.gov.au/publications/san-francisco-declaration-secure-foundations-enduring-prosperity-signed-countries-attending-pax-silica-summit-15-november-2026",
+   "date": "2026-11-15",
+   "acc": "2026-12-12"
+  },
+  "wiki_ps": {
+   "pub": "Wikipedia (aggregator; cited as a conduit to State Department sources)",
+   "title": "Pax Silica",
+   "url": "https://en.wikipedia.org/wiki/Pax_Silica",
+   "date": "2026-12-12",
+   "acc": "2026-12-12"
+  },
+  "riotimes_py": {
+   "pub": "The Rio Times",
+   "title": "Paraguay joins Pax Silica US AI pact as 26th signatory",
+   "url": "https://riotimesonline.com/paraguay-joins-pax-silica-us-ai-pact-26th-signatory-2026",
+   "date": "2026-10-24",
+   "acc": "2026-12-12"
+  },
+  "govnl_join": {
+   "pub": "Government of the Netherlands",
+   "title": "The Netherlands joins Pax Silica alliance and boosts cooperation on AI and chips",
+   "url": "https://www.government.nl/latest/news/2026/06/24/the-netherlands-joins-pax-silica-alliance-and-boosts-cooperation-on-ai-and-chips",
+   "date": "2026-06-24",
+   "acc": "2026-12-12"
+  },
+  "toms_india": {
+   "pub": "Tom's Hardware",
+   "title": "India joins America-led Pax Silica supply chain effort",
+   "url": "https://www.tomshardware.com/tech-industry/india-joins-america-led-pax-silica-supply-chain-effort-to-build-semiconductor-talent-and-reduce-reliance-on-china-agreement-spans-from-rare-earths-to-chipmaking-tools",
+   "date": "2026-02-21",
+   "acc": "2026-12-12"
+  },
+  "bbg_fund250": {
+   "pub": "Bloomberg (read via mining.com syndication)",
+   "title": "US to commit $250 million toward supply chain investment fund",
+   "url": "https://www.bloomberg.com/news/articles/2026-03-23/us-to-commit-250-million-toward-supply-chain-investment-fund",
+   "date": "2026-03-23",
+   "acc": "2026-12-12"
+  },
+  "whtc_shaheen": {
+   "pub": "WHTC (Reuters)",
+   "title": "US lawmakers seek to undercut Chinese AI and tech sales abroad",
+   "url": "https://whtc.com/2026/05/19/us-lawmakers-seek-to-undercut-chinese-ai-and-tech-sales-abroad/",
+   "date": "2026-05-19",
+   "acc": "2026-12-12"
+  },
+  "usgs_gallium": {
+   "pub": "US Geological Survey",
+   "title": "Mineral Commodity Summaries 2026: Gallium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+   "date": "2026-01-31",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "iea_gcmo26": {
+   "pub": "International Energy Agency",
+   "title": "Global Critical Minerals Outlook 2026: executive summary",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+   "date": "2026-05-01",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "chinadaily_ly": {
+   "pub": "China Daily (PRC state media)",
+   "title": "Op-ed by Li Yang and MFA remarks, 17 Nov 2026",
+   "url": "https://global.chinadaily.com.cn/a/202611/17/WS6afc2fbfe4b03ebf8519cf4d.html",
+   "date": "2026-11-17",
+   "acc": "2026-12-12"
+  },
+  "malaymail_trip": {
+   "pub": "Malay Mail (AFP)",
+   "title": "Pax Silica, tariffs and chips: Trump walks into a tense week in South-east Asia",
+   "url": "https://www.malaymail.com/news/world/2026/11/17/pax-silica-tariffs-and-chips-trump-walks-into-a-tense-week-in-south-eastt-asia/243653",
+   "date": "2026-11-17",
+   "acc": "2026-12-12"
+  },
+  "gt_roundtable": {
+   "pub": "Global Times via NetEase (PRC state media; site translation from Chinese)",
+   "title": "Roundtable on Pax Silica (Li Zheng, Zhang Weiwei, Liu Weidong)",
+   "url": "https://www.163.com/dy/article/KMN12BRI05504DOQ.html",
+   "date": "2026-02-26",
+   "acc": "2026-12-12"
+  },
+  "gt_ph": {
+   "pub": "Global Times (PRC state media)",
+   "title": "Commentary on the Philippine Pax Silica hub",
+   "url": "https://www.globaltimes.cn/page/202609/1371062.shtml",
+   "date": "2026-09-21",
+   "acc": "2026-12-12"
+  },
+  "tribune_marcos_china": {
+   "pub": "Daily Tribune",
+   "title": "Marcos: Pax Silica not about distancing Philippines from China",
+   "url": "https://tribune.net.ph/2026/08/14/marcos-pax-silica-not-about-distancing-philippines-from-china",
+   "date": "2026-08-14",
+   "acc": "2026-12-12"
+  },
+  "csis_glaser": {
+   "pub": "CSIS (Bonnie Glaser)",
+   "title": "China's coercive economic diplomacy: a new and worrying trend",
+   "url": "https://www.csis.org/analysis/chinas-coercive-economic-diplomacy-new-and-worrying-trend",
+   "date": "2012-08-06",
+   "acc": "2026-12-12"
+  },
+  "geomon_232": {
+   "pub": "Geopolitical Monitor",
+   "title": "Semiconductor tariffs phase 2 and the chip tax credit",
+   "url": "https://www.geopoliticalmonitor.com/semiconductor-tariffs-phase-2-chip-tax-credit/",
+   "date": "2026-09-02",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "ey_232": {
+   "pub": "EY Global Tax News",
+   "title": "US Section 232 proclamation imposes 25 percent tariff on certain semiconductors",
+   "url": "https://globaltaxnews.ey.com/news/2026-0209-us-section-232-proclamation-imposes-25-percent-tariff-on-certain-semiconductors",
+   "date": "2026-02-09",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "ey_poly": {
+   "pub": "EY Tax News",
+   "title": "US Section 232 proclamation establishes minimum import prices and a 15 percent tariff on polysilicon",
+   "url": "https://taxnews.ey.com/news/2026-1695-us-section-232-proclamation-establishes-minimum-import-prices-and-a-15-percent-tariff-on-polysilicon-and-derivative-products",
+   "date": "2026-08-06",
+   "acc": "2026-12-12",
+   "n": "publication date not recorded by this site; approximate"
+  },
+  "tribune_ed_trump": {
+   "pub": "Daily Tribune (editorial)",
+   "title": "Trump's visit: reaffirming an alliance",
+   "url": "https://tribune.net.ph/2026/11/13/trumps-visit-reaffirming-an-alliance",
+   "date": "2026-11-13",
+   "acc": "2026-12-12"
+  },
+  "argus_ni": {
+   "pub": "Argus Media",
+   "title": "Philippines axes planned ban on nickel ore exports",
+   "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2698099-philippines-axes-planned-ban-on-nickel-ore-exports",
+   "date": "2025-06-11",
+   "acc": "2026-12-12"
+  },
+  "deepdive_ni": {
+   "pub": "The Deep Dive",
+   "title": "Philippines nickel exports: China dominance",
+   "url": "https://thedeepdive.ca/philippines-nickel-exports-china-dominance/",
+   "date": "2025-11-24",
+   "acc": "2026-12-12"
+  },
+  "gma_nospend": {
+   "pub": "GMA News",
+   "title": "Gov't won't spend anything on Pax Silica hub development, says BCDA",
+   "url": "https://www.gmanetwork.com/news/money/economy/998553/gov-t-won-t-spend-anything-on-pax-silica-hub-development-says-bcda/story/",
+   "date": "2026-08-14",
+   "acc": "2026-12-12"
+  },
+  "tribune_eviction": {
+   "pub": "Daily Tribune",
+   "title": "Eviction notices but no funding: BCDA quizzed over uncertain budget for Pax Silica relocation",
+   "url": "https://tribune.net.ph/2026/11/25/eviction-notices-but-no-funding-bcda-quizzed-over-uncertain-budget-for-pax-silica-relocation",
+   "date": "2026-11-25",
+   "acc": "2026-12-12"
+  },
+  "hrw_hub": {
+   "pub": "Human Rights Watch",
+   "title": "Philippines: US tech hub to displace hundreds",
+   "url": "https://www.hrw.org/news/2026/11/16/philippines-us-tech-hub-to-displace-hundreds",
+   "date": "2026-11-16",
+   "acc": "2026-12-12"
+  },
+  "newsbytes_consult": {
+   "pub": "Newsbytes.PH",
+   "title": "Pax Silica plans still unclear as BCDA admits lack of local consultation",
+   "url": "https://newsbytes.ph/2026/08/15/pax-silica-plans-still-unclear-as-bcda-admits-lack-of-local-consultation/",
+   "date": "2026-08-15",
+   "acc": "2026-12-12"
+  },
+  "gma_da": {
+   "pub": "GMA News",
+   "title": "DA still assessing Pax Silica's impact on agriculture",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1000726/da-still-assessing-pax-silica-s-impact-on-agriculture/story/",
+   "date": "2026-09-01",
+   "acc": "2026-12-12"
+  },
+  "gma_dar": {
+   "pub": "GMA News",
+   "title": "No conversion applications yet related to Pax Silica hub: DAR",
+   "url": "https://www.gmanetwork.com/news/money/economy/1001023/no-conversion-applications-yet-related-to-pax-silica-hub-dar/story/",
+   "date": "2026-09-03",
+   "acc": "2026-12-12"
+  },
+  "pna_spare": {
+   "pub": "Philippine News Agency",
+   "title": "Pax Silica facilities to spare Aeta communities, farmers: Palace",
+   "url": "https://www.pna.gov.ph/article/pax-silica-facilities-to-spare-aeta-communities-farmers-palace",
+   "date": "2026-11-04",
+   "acc": "2026-12-12"
+  },
+  "inq_mendoza": {
+   "pub": "Inquirer Business (Teodoro Mendoza, opinion)",
+   "title": "Protect PH first: why Pax Silica needs Senate nod to proceed",
+   "url": "https://business.inquirer.net/609059/protect-ph-first-why-pax-silica-needs-senate-nod-to-proceed",
+   "date": "2026-09-03",
+   "acc": "2026-12-12"
+  },
+  "tribune_ncip": {
+   "pub": "Daily Tribune",
+   "title": "NCIP counts Aeta households amid Pax Silica concerns",
+   "url": "https://tribune.net.ph/2026/08/21/ncip-counts-aeta-households-amid-pax-silica-concerns",
+   "date": "2026-08-21",
+   "acc": "2026-12-12"
+  },
+  "gma_reloc": {
+   "pub": "GMA News",
+   "title": "BCDA estimates P30M cost to relocate New Clark City settlers for Pax Silica",
+   "url": "https://www.gmanetwork.com/news/money/economy/1006438/bcda-estimates-p30m-cost-to-relocate-new-clark-city-settlers-for-pax-silica/story/",
+   "date": "2026-10-19",
+   "acc": "2026-12-12"
+  },
+  "gma_thumb": {
+   "pub": "GMA News",
+   "title": "Palace seeks verification of Aeta thumbprints on Pax Silica documents",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1010426/palace-seeks-verification-of-aeta-thumbprints-on-pax-silica-documents/story/",
+   "date": "2026-11-22",
+   "acc": "2026-12-12"
+  },
+  "mb_imee": {
+   "pub": "Manila Bulletin",
+   "title": "Imee Marcos urges swift probe into Pax Silica deal over land control",
+   "url": "https://mb.com.ph/2026/08/12/imee-marcos-urges-swift-probe-into-pax-silica-deal-over-land-control",
+   "date": "2026-08-12",
+   "acc": "2026-12-12"
+  },
+  "tribune_romualdez": {
+   "pub": "Daily Tribune",
+   "title": "Pax Silica hub to go through Congress: Amb. Romualdez",
+   "url": "https://tribune.net.ph/2026/11/20/pax-silica-hub-to-go-through-congress-amb-romualdez",
+   "date": "2026-11-20",
+   "acc": "2026-12-12"
+  },
+  "star_hb11758": {
+   "pub": "The Star (Malaysia)",
+   "title": "Pax Silica draws more questions in Philippines after House bill is filed",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/26/pax-silica-draws-more-questions-in-philippines-after-house-bill-is-filed",
+   "date": "2026-11-26",
+   "acc": "2026-12-12"
+  },
+  "star_nosign": {
+   "pub": "The Star (Malaysia)",
+   "title": "No Pax Silica signing during Trump's Manila visit: Marcos, Lipton",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/no-pax-silica-signing-during-trumps-manila-visit---marcos-lipton",
+   "date": "2026-11-18",
+   "acc": "2026-12-12"
+  },
+  "star_bernama_apr17": {
+   "pub": "The Star (Bernama-PNA)",
+   "title": "The Philippines joins US-led Pax Silica initiative; plans for industrial hub in Luzon unveiled",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/17/the-philippines-joins-led-us-led-pax-silica-initiative-plans-for-industrial-hub-in-luzon-unveiled",
+   "date": "2026-04-17",
+   "acc": "2026-12-12"
+  },
+  "iseas_pax": {
+   "pub": "ISEAS–Yusof Ishak Institute (Gamboa and Baladjay)",
+   "title": "ISEAS Perspective 2026/73: Pax Silica, the Luzon Economic Corridor and the dilemma of Philippine economic security",
+   "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-73-pax-silica-the-luzon-economic-corridor-and-the-dilemma-of-philippine-economic-security/",
+   "date": "2026-10-08",
+   "acc": "2026-12-12"
+  },
+  "philstar_masigan": {
+   "pub": "The Philippine Star (Andrew Masigan, column)",
+   "title": "Making Pax Silica work",
+   "url": "https://www.philstar.com/opinion/2026/12/09/2575561/making-pax-silica-work",
+   "date": "2026-12-09",
+   "acc": "2026-12-12"
+  },
+  "journalnews_senate": {
+   "pub": "Journal News",
+   "title": "Pax Silica seen as strategic opportunity; senators demand safeguards",
+   "url": "https://journalnews.com.ph/pax-silica-seen-as-strategic-opportunity-senators-demand-safeguards/",
+   "date": "2026-08-14",
+   "acc": "2026-12-12"
+  },
+  "ann_cow": {
+   "pub": "Asia News Network",
+   "title": "Philippine Senate Committee of the Whole set to tackle Pax Silica project",
+   "url": "https://asianews.network/philippine-senate-committee-of-the-whole-set-to-tackle-pax-silica-project/",
+   "date": "2026-09-09",
+   "acc": "2026-12-12"
+  },
+  "mb_akbayan": {
+   "pub": "Manila Bulletin",
+   "title": "Bakit minamadali? Cendaña, Akbayan want House probe on mysterious Pax Silica",
+   "url": "https://mb.com.ph/2026/07/29/bakit-minamadali-cendana-akbayan-want-house-probe-on-mysterious-pax-silica",
+   "date": "2026-07-29",
+   "acc": "2026-12-12"
+  },
+  "newswav_gatchalian": {
+   "pub": "The Manila Times via Newswav",
+   "title": "Pax Silica deal far from done, Gatchalian says",
+   "url": "https://newswav.com/article/pax-silica-deal-far-from-done-gatchalian-says-A2611_5dQjEF",
+   "date": "2026-11-22",
+   "acc": "2026-12-12"
+  },
+  "gma_peoplesona": {
+   "pub": "GMA News",
+   "title": "Pax Silica protest at People's SONA (Bayan Muna, Kabataan)",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/996345/pax-silica-protest-bayan-muna-kabataan-sona-2026/story/",
+   "date": "2026-07-27",
+   "acc": "2026-12-12"
+  },
+  "gma_sws": {
+   "pub": "GMA News (SWS survey)",
+   "title": "Most Filipinos unaware of Pax Silica but many consider it harmful: SWS",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011577/most-filipinos-unaware-of-pax-silica-but-many-consider-it-harmful-sws/story/",
+   "date": "2026-12-03",
+   "acc": "2026-12-12"
+  },
+  "philstar_octa": {
+   "pub": "The Philippine Star (OCTA survey; headline only)",
+   "title": "64% of Filipinos distrust China (OCTA)",
+   "url": "https://www.philstar.com/headlines/2026/07/22/2543904/64-fil",
+   "date": "2026-07-22",
+   "acc": "2026-12-12"
+  },
+  "tribune_800k": {
+   "pub": "Daily Tribune",
+   "title": "Pax Silica eyes 800,000 jobs but Palace says deal isn't final",
+   "url": "https://tribune.net.ph/2026/07/30/pax-silica-eyes-800000-jobs-but-palace-says-deal-isnt-final",
+   "date": "2026-07-30",
+   "acc": "2026-12-12"
+  },
+  "tribune_doe_ps": {
+   "pub": "Daily Tribune",
+   "title": "DOE maps dedicated power supply for Pax Silica",
+   "url": "https://tribune.net.ph/2026/07/28/doe-maps-dedicated-power-supply-for-pax-silica",
+   "date": "2026-07-28",
+   "acc": "2026-12-12"
+  },
+  "og_1987": {
+   "pub": "Official Gazette of the Philippines",
+   "title": "The 1987 Constitution of the Republic of the Philippines",
+   "url": "https://www.officialgazette.gov.ph/constitutions/1987-constitution/",
+   "date": "1987-02-02",
+   "acc": "2026-12-12"
+  },
+  "lawphil_saguisag": {
+   "pub": "Lawphil (Supreme Court decision; holding confirmed by ABS-CBN, 12 Jan 2016)",
+   "title": "Saguisag v. Ochoa, G.R. No. 212426, 12 January 2016",
+   "url": "https://lawphil.net/judjuris/juri2016/jan2016/gr_212426_2016.html",
+   "date": "2016-01-12",
+   "acc": "2026-12-12"
+  },
+  "philstar_agham": {
+   "pub": "The Philippine Star",
+   "title": "Scientists' group debunks claims on Pax Silica project",
+   "url": "https://www.philstar.com/other-sections/the-good-news/2026/07/27/2545030/scientists-group-debunks-claims-pax-silica-project",
+   "date": "2026-07-27",
    "acc": "2026-12-12"
   }
  }

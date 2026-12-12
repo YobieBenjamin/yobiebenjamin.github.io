@@ -36,3 +36,41 @@
 - {date: 2026-04-06, actor: Industry, event: "Globe joins the Candle consortium as investor and Nasugbu landing party.", s: [mb_globe_candle]}
 - {date: 2026-10-02, actor: Industry, event: "Philippines–Singapore cable cut (1–2 October); carriers reroute traffic.", s: [newsbytes_sg_cut]}
 - {date: 2026-06-02, actor: Industry, event: "SEA-H2X declared ready for service (HMN Tech).", s: [devtel_seah2x_rfs]}
+- {date: 2025-12-17, actor: Signatories, event: "Netherlands listed as a 'non-signing partner' (Wikipedia); other sources date its accession differently.", s: [wiki_ps]}
+- {date: 2026-01-13, actor: Signatories, event: "Qatar joins, followed by the UAE on 14 January.", s: [wiki_ps]}
+- {date: 2026-01-14, actor: "United States", event: "Proclamation 11002 imposes a 25% Section 232 duty on a short list of high-end AI processors.", s: [geomon_232, ey_232]}
+- {date: 2026-02-20, actor: Signatories, event: "India joins.", s: [wiki_ps, toms_india]}
+- {date: 2026-02-26, actor: China, event: "Global Times roundtable: Chinese scholars call Pax Silica a minilateral coalition serving US interests.", s: [gt_roundtable]}
+- {date: 2026-03-17, actor: Signatories, event: "Sweden joins.", s: [wiki_ps]}
+- {date: 2026-03-23, actor: "United States", event: "Bloomberg reports a planned $250 million US contribution to a supply-chain investment fund; Congress to be notified.", s: [bbg_fund250]}
+- {date: 2026-04-16, actor: Signatories, event: "Finland joins.", s: [wiki_ps]}
+- {date: 2026-05-06, actor: Signatories, event: "Norway joins.", s: [wiki_ps]}
+- {date: 2026-05-19, actor: "United States", event: "Senators Shaheen and Ricketts unveil a bill for a $500 million fund to subsidise allied purchases of US technology.", s: [whtc_shaheen]}
+- {date: 2026-06-11, actor: BCDA, event: "BCDA's president tells Bloomberg Manila is weighing a lease to the US of up to 99 years.", s: [tnw_99yr]}
+- {date: 2026-06-23, actor: Signatories, event: "EU, Germany and Greece join (Wikipedia).", s: [wiki_ps]}
+- {date: 2026-06-24, actor: Signatories, event: "Netherlands government announces accession.", s: [govnl_join]}
+- {date: 2026-06-25, actor: Signatories, event: "European Commission signs 'on behalf of the EU'.", s: [ec_signs]}
+- {date: 2026-06-26, actor: Signatories, event: "Argentina, Chile, Costa Rica, El Salvador, Kazakhstan and Panama sign at the second summit; Estonia signs as an observer.", s: [wiki_ps, bhfs_summit2]}
+- {date: 2026-07-27, actor: "Civil society", event: "Pax Silica protest at the People's SONA.", s: [gma_peoplesona]}
+- {date: 2026-07-27, actor: "United States", event: "S.4570 reported in the Senate (Calendar No. 510); authorizes, does not appropriate, $500 million.", s: [govinfo_s4570]}
+- {date: 2026-07-29, actor: "Philippine Congress", event: "Akbayan bloc has filed House Resolution 1227 seeking an inquiry.", s: [mb_akbayan]}
+- {date: 2026-08-06, actor: "United States", event: "Section 232 proclamation sets minimum import prices and a 15% tariff on polysilicon.", s: [ey_poly]}
+- {date: 2026-08-12, actor: "Philippine Congress", event: "Sen. Imee Marcos describes a leaked draft framework (99-year lease, New York arbitration, immunity waivers).", s: [mb_imee]}
+- {date: 2026-08-14, actor: "Philippine Congress", event: "Senate environment committee hearing: BCDA says it has no financial participation and there will be no AI hub; Capas mayor says no consultation took place.", s: [gma_nospend, journalnews_senate, newsbytes_consult]}
+- {date: 2026-09-02, actor: "United States", event: "Commerce Secretary announces phase two of Section 232 chip tariffs.", s: [geomon_232]}
+- {date: 2026-09-03, actor: Philippines, event: "DAR reports no land-conversion applications; no environmental impact assessment processed.", s: [gma_dar]}
+- {date: 2026-09-09, actor: "Philippine Congress", event: "Senate Committee of the Whole set to take up Pax Silica.", s: [ann_cow]}
+- {date: 2026-09-27, actor: "Civil society", event: "SWS fieldwork ends (21–27 September) for the only Pax Silica poll found.", s: [gma_sws]}
+- {date: 2026-10-19, actor: BCDA, event: "BCDA estimates relocation cost at ₱25 million, possibly ₱30 million.", s: [gma_reloc]}
+- {date: 2026-10-26, actor: "Philippine Congress", event: "House Bill 11758 filed by Deputy Speaker Puno and others.", s: [star_hb11758]}
+- {date: 2026-11-04, actor: Philippines, event: "Palace: draft framework submitted to the Office of the President, awaiting the US response.", s: [pna_spare]}
+- {date: 2026-11-11, actor: BCDA, event: "BCDA tells the House the relocation site would be Sitio Binyayan.", s: [hrw_hub]}
+- {date: 2026-11-15, actor: Signatories, event: "San Francisco Declaration signed by ten states; the Philippines is not among them.", s: [covington_sf, voa_sf, industry_sf]}
+- {date: 2026-11-16, actor: "Civil society", event: "Human Rights Watch report on displacement at the hub.", s: [hrw_hub]}
+- {date: 2026-11-16, actor: China, event: "Foreign ministry spokesperson warns against exclusive 'small circles', without naming Pax Silica.", s: [voa_sf]}
+- {date: 2026-11-17, actor: "Civil society", event: "About 2,000 demonstrators face police in Manila.", s: [malaymail_trip]}
+- {date: 2026-11-18, actor: "United States", event: "US Ambassador Lipton: 'There'll be no signing' during the visit; Marcos: 'No, not on this trip'.", s: [star_nosign]}
+- {date: 2026-11-20, actor: Philippines, event: "Ambassador Romualdez says the hub will go through Congress.", s: [tribune_romualdez]}
+- {date: 2026-11-22, actor: Philippines, event: "Palace seeks verification of Aeta thumbprints on Pax Silica documents.", s: [gma_thumb]}
+- {date: 2026-11-25, actor: "Philippine Congress", event: "Senate budget debate: BCDA cites 198 potentially affected families and commits to hold off displacement until funds are secured.", s: [tribune_eviction]}
+- {date: 2026-12-03, actor: "Civil society", event: "SWS results published: 22% aware, 26% support, 41% oppose.", s: [gma_sws]}

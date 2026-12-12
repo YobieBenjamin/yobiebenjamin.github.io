@@ -4,9 +4,9 @@ nav: What Pax Silica is
 slug: /what-it-is
 group: Start
 order: 10
-card: "A non-binding declaration, its officials, signatories and what has been delivered."
-asof: 2026-12-11
-summary: "Pax Silica is a non-binding plurilateral declaration led by the US State Department. One year in, its deliverables are a funding notice and training programs; there is no construction."
+card: "A non-binding declaration: legal character, signatories and their disputed count, the San Francisco core, money, and what has been delivered."
+asof: 2026-12-12
+summary: "Pax Silica is a non-binding political declaration led by the US State Department, with no secretariat, statutory basis or enacted funding found. Membership has grown from the founders to a disputed count in the mid-twenties; a smaller core signed a follow-on declaration in November without the Philippines. One year in, its deliverables are a funding notice and training programs; there is no construction."
 key:
   - {f: ps.founding_n, l: "Founding signatories"}
   - {f: status.signatories, l: "Signatories now"}
@@ -16,9 +16,13 @@ key:
 
 ## The framework
 
-Pax Silica was announced by the US State Department on {{f:ps.announced}} and its Declaration was signed on {{f:ps.declaration}} by {{f:ps.founding_n}} founding signatories: {{f:ps.founding}}. A second summit was held on {{f:ps.summit2}}.
+Pax Silica was announced by the US State Department on {{f:ps.announced}}. Its Declaration was signed on {{f:ps.declaration}}, the date Australia's government gives; sources differ ({{f:fw.sign_date}}). A second summit was held on {{f:ps.summit2}}. {{f:ps.principal}}, leads it; membership is by US invitation.
 
-It is a declaration, not a treaty. {{f:ps.principal}}, leads it. He serves at the President's pleasure; the current administration's term ends in January 2029. A Senate bill that references Pax Silica, S.4570 (the U.S. Technology Procurement and Access to Trusted Hardware Act), sits at {{f:ps.s4570}}; it would authorize {{f:ps.s4570_auth}} for a program that "may support Pax Silica".
+## Legal character
+
+Pax Silica is a political declaration, not a treaty. Its legal status is {{f:fw.nonbinding}}. The text is {{f:fw.decl_form}}. The European Commission {{f:fw.eu_basis}}. This site's review found {{f:fw.no_institutions}}.
+
+*Inference:* the Declaration sits outside the international-law definition of a treaty: it is framed as non-binding throughout, no final clauses are reported, and the EU signed through the Commission with no Council decision reported. No source shows that it was reported to Congress as a non-binding instrument under US law; that is a gap in the record, not a finding of non-compliance.
 
 <figure><svg class="diagram" viewBox="0 0 720 210" role="img" aria-label="Diagram: the Pax Silica Declaration sits above bilateral arrangements. The US–Philippine zone framework is a separate, unsigned document.">
 <rect class="bx hl" x="230" y="10" width="260" height="50" rx="6"/><text x="360" y="32" text-anchor="middle">Pax Silica Declaration</text><text class="muted" x="360" y="50" text-anchor="middle">non-binding · signed</text>
@@ -30,7 +34,43 @@ It is a declaration, not a treaty. {{f:ps.principal}}, leads it. He serves at th
 
 ## Signatories
 
-The Philippines signed on {{f:status.ph_joined}} as the {{f:status.ph_order}} signatory. Counts differ by date and source: {{f:status.signatories}}.
+Sources disagree on the founders: {{f:fw.founding_dispute}}. This site uses the list of seven, {{f:ps.founding}}, because a signatory government published it and ITIF gives the same names; the nine-member account is recorded, not dismissed.
+
+Accessions, from Wikipedia's list:
+
+| Period | Who joined |
+| --- | --- |
+| Before the June summit | {{f:fw.acc_early}} |
+| Spring 2026 | {{f:fw.acc_spring}} |
+| At the June summit | {{f:fw.acc_june}} |
+| October 2026 | {{f:fw.acc_py}} |
+
+The Netherlands' status is itself disputed: {{f:fw.nl_dispute}}. Counts therefore differ by date and source:
+
+| Count | Source |
+| --- | --- |
+| {{f:fw.count_june}} | BHFS; Covington |
+| {{f:fw.count_oct}} | Public Citizen |
+| {{f:fw.count_nov}} | The Rio Times; ITIF |
+| {{f:fw.count_recon}} | This site's reconstruction |
+
+The Philippines signed on {{f:status.ph_joined}}. Its place in the order is {{f:fw.ph_order}}. Canada and Taiwan took part in sessions without signing.
+
+## The San Francisco Declaration
+
+On {{f:fw.sf_date}}, {{f:fw.sf_n}} states signed a follow-on text, the San Francisco Declaration on the Secure Foundations of Enduring Prosperity: {{f:fw.sf_signers}}. The Philippines is {{f:fw.sf_ph}}. It proposes {{f:fw.sf_content}}. Sources describe the meeting as {{f:fw.sf_venue}}.
+
+*Inference:* the pattern is two tiers: a broad declaratory group and a smaller security core. The Philippines is in the first and not the second.
+
+## Money
+
+| Vehicle | Status |
+| --- | --- |
+| Pax Silica Fund | {{f:fw.fund250}} |
+| Pax Silica AI Assistance Project (Panama pilot) | {{f:ps.panama_nofo}} |
+| S.4570, the U.S. Technology Procurement and Access to Trusted Hardware Act | At {{f:ps.s4570}}; would authorize, not appropriate, {{f:ps.s4570_auth}}. First unveiled as {{f:fw.shaheen_bill}} |
+
+The second summit's outcomes were {{f:fw.summit2_outcomes}}. Sources count the signers of its Joint Statement on AI Opportunity differently: {{f:fw.ai_stmt}}.
 
 ## Promised and delivered
 
@@ -54,7 +94,7 @@ Named counterparties come only from Philippine agency statements:
 - Interested firms, per BCDA: {{f:ps.firms}}
 - NGCP's Capas 230 kV substation: {{f:ps.ngcp_capex}}, target {{f:ps.ngcp_date}}
 
-BCDA projects {{f:ps.jobs_claim}} jobs, {{f:ps.income_claim}} in annual revenue and {{f:ps.tax_claim}} in taxes. No feasibility study behind these figures has been published.
+BCDA projects {{f:ps.jobs_claim}} jobs, {{f:ps.income_claim}} in annual revenue and {{f:ps.tax_claim}} in taxes. No feasibility study behind these figures has been published. The geopolitical setting is on [Geopolitics]({{u:/geopolitics}}); the zone's legal and political status on [Politics and law]({{u:/politics-and-law}}); displacement and land on [People and land]({{u:/zone/people-and-land}}).
 
 {{box:steelman}}
 Supporters point out that a declaration costs little, aligns the Philippines with the countries that buy most of its electronics exports, and creates a channel for US financing and attention. Non-binding frameworks have preceded investment before; the absence of construction after one year does not show that none will follow.

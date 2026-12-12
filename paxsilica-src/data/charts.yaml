@@ -134,3 +134,14 @@ cmp_ll:
     - {label: Philippines, f: cmp.ll.ph}
     - {label: Vietnam, f: cmp.ll.vn}
     - {label: Indonesia, f: cmp.ll.id}
+wesm_2026:
+  title: "Spot price by month, 2026 (system-wide average, ₱ per kWh)"
+  note: "IEMOP. April was settled under administered prices."
+  series:
+    - {label: Jan, f: pw2.wesm_jan}
+    - {label: Feb, f: pw2.wesm_feb}
+    - {label: Mar, f: pw2.wesm_mar}
+    - {label: Apr, f: pw2.wesm_apr}
+    - {label: May, f: pw2.wesm_may}
+    - {label: Jun, f: pw2.wesm_jun}
+    - {label: Jul, f: pw2.wesm_jul}

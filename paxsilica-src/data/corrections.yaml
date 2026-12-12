@@ -1,2 +1,3 @@
 # Each entry: {date, fact, old, new, reason}. The build fails if a published fact changes without an entry here.
-[]
+
+- {date: 2026-12-12, fact: pw.malampaya, old: "about 2027", new: "field life extended by about six years after new wells came on stream in November 2026", reason: "Malampaya Phase 4 delivered first gas in November 2026, adding about 222 bcf; the earlier depletion date no longer holds."}

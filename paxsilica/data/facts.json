@@ -1936,13 +1936,14 @@
    ]
   },
   "pw.malampaya": {
-   "v": "about 2027",
-   "t": "E",
-   "d": "2026-08-17",
+   "v": "field life extended by about six years after new wells came on stream in November 2026",
+   "t": "M",
+   "d": "2026-11-05",
    "s": [
-    "master_index"
+    "wo_mp4",
+    "mb_camago_life"
    ],
-   "live": false
+   "n": "Earlier versions of this site gave depletion about 2027; see corrections."
   },
   "pw.lng_note": {
    "v": "imported",
@@ -3455,6 +3456,539 @@
     "nasa_lsp_services"
    ],
    "n": "Standard launch-range service, as NASA's Launch Services Program describes it."
+  },
+  "pw2.luzon_peak": {
+   "v": "14,534 MW year-to-date (projected 14,897 MW)",
+   "t": "M",
+   "d": "2026-11-17",
+   "s": [
+    "tribune_noalerts"
+   ],
+   "x": 14534,
+   "live": true,
+   "reviewed": "2026-12-12"
+  },
+  "pw2.luzon_peak24": {
+   "v": "14,016 MW",
+   "t": "M",
+   "d": "2024-04-30",
+   "s": [
+    "tribune_luzon_2025"
+   ]
+  },
+  "pw2.zone3_share": {
+   "v": "about 21%",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "tribune_noalerts",
+    "corrections_file"
+   ],
+   "x": 20.64,
+   "calc": "3000/F('pw2.luzon_peak')*100",
+   "n": "BCDA's 3 GW zone estimate as a share of the 2026 Luzon peak."
+  },
+  "pw2.zone5_share": {
+   "v": "about 34%",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "tribune_noalerts",
+    "inq_bcda_power"
+   ],
+   "x": 34.4,
+   "calc": "5000/F('pw2.luzon_peak')*100",
+   "n": "BCDA's earlier 5 GW estimate as a share of the 2026 Luzon peak."
+  },
+  "pw2.zone1_share": {
+   "v": "about 7%",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "tribune_noalerts"
+   ],
+   "x": 6.88,
+   "calc": "1000/F('pw2.luzon_peak')*100",
+   "n": "1 GW as a share of the 2026 Luzon peak."
+  },
+  "pw2.red_may14": {
+   "v": "12,479 MW available against 12,595 MW demand",
+   "t": "M",
+   "d": "2026-05-14",
+   "s": [
+    "tribune_red_may14"
+   ]
+  },
+  "pw2.unavail_may14": {
+   "v": "4,242.5 MW",
+   "t": "M",
+   "d": "2026-05-14",
+   "s": [
+    "tribune_red_may14"
+   ],
+   "x": 4242.5,
+   "n": "Capacity unavailable to the Luzon grid from forced outages and derating; one plant had been out since 2019."
+  },
+  "pw2.unavail_share": {
+   "v": "about 25%",
+   "t": "X",
+   "d": "2026-05-14",
+   "s": [
+    "tribune_red_may14"
+   ],
+   "x": 25.37,
+   "calc": "F('pw2.unavail_may14')/(12479+F('pw2.unavail_may14'))*100",
+   "n": "Unavailable capacity as a share of available plus unavailable, on the 14 May red-alert day."
+  },
+  "pw2.unavail_apr16": {
+   "v": "5,137.2 MW from 35 plants on forced outage and 14 derated",
+   "t": "M",
+   "d": "2026-04-16",
+   "s": [
+    "inq_yellow_apr16",
+    "inq_ilijan_out"
+   ]
+  },
+  "pw2.ilijan": {
+   "v": "Ilijan A and B (600 MW each) and three EERI units (over 1,260 MW)",
+   "t": "M",
+   "d": "2026-05-13",
+   "s": [
+    "inq_ilijan_out"
+   ],
+   "n": "Largest units out on the first red-alert day; all are LNG-fired plants in Batangas."
+  },
+  "pw2.inflexible": {
+   "v": "18,511 MW",
+   "t": "E",
+   "d": "2026-03-01",
+   "s": [
+    "icsc_inflexible"
+   ],
+   "n": "Capacity ICSC classifies as inflexible baseload; its argument is that the problem is too little flexible capacity, not too little capacity."
+  },
+  "pw2.idle_coal": {
+   "v": "up to 5 GW",
+   "t": "P",
+   "d": "2026-08-31",
+   "s": [
+    "mb_idle_coal"
+   ],
+   "n": "Permitted but unbuilt coal capacity the DOE wants built or surrendered."
+  },
+  "pw2.installed26": {
+   "v": "32.2 GW",
+   "t": "M",
+   "d": "2026-08-10",
+   "s": [
+    "gma_121gw"
+   ],
+   "x": 32.2
+  },
+  "pw2.installed40": {
+   "v": "121.3 GW",
+   "t": "P",
+   "d": "2026-08-10",
+   "s": [
+    "gma_121gw"
+   ],
+   "x": 121.3,
+   "n": "DOE 'conservative outlook' simulation for 2040."
+  },
+  "pw2.cap_gap": {
+   "v": "about 89 GW",
+   "t": "X",
+   "d": "2026-08-10",
+   "s": [
+    "gma_121gw",
+    "tribune_89gw"
+   ],
+   "x": 89.1,
+   "calc": "F('pw2.installed40')-F('pw2.installed26')"
+  },
+  "pw2.need40": {
+   "v": "over 24 GW of ground solar, 20 GW of gas and nearly 10 GW of onshore wind",
+   "t": "P",
+   "d": "2026-08-11",
+   "s": [
+    "tribune_89gw"
+   ],
+   "n": "DOE scenario before counting pipeline projects; with the pipeline, new gas falls to about 13 GW."
+  },
+  "pw2.ngcp_delays": {
+   "v": "37 projects, average delay 820 days, longest 2,561 days",
+   "t": "M",
+   "d": "2023-06-01",
+   "s": [
+    "inq_ngcp_delays"
+   ],
+   "n": "ERC review of NGCP transmission projects."
+  },
+  "pw2.hsj": {
+   "v": "energized May 2024 against an original 2019 target",
+   "t": "M",
+   "d": "2024-05-27",
+   "s": [
+    "inq_ngcp_delays",
+    "mb_bulletin_2019"
+   ],
+   "n": "Hermosa–San Jose line in Bataan, the main path for power from the Bataan coal plants into Metro Manila."
+  },
+  "pw2.capas_erc": {
+   "v": "₱2.59 billion, approved December 2024 for completion by November 2026",
+   "t": "M",
+   "d": "2024-12-12",
+   "s": [
+    "philstar_capas_erc"
+   ]
+  },
+  "pw2.capas_spec": {
+   "v": "two 300 MVA 230/69 kV transformers and a 14 km line from Concepcion",
+   "t": "M",
+   "d": "2023-02-10",
+   "s": [
+    "mb_capas_spec"
+   ]
+  },
+  "pw2.capas_mw": {
+   "v": "about 540 MW, or about 270 MW with one transformer out",
+   "t": "X",
+   "d": "2026-12-12",
+   "s": [
+    "mb_capas_spec"
+   ],
+   "x": 540,
+   "calc": "2*300*0.9",
+   "n": "Transformer rating times an assumed 0.9 power factor; a zone of several GW would need a far larger connection."
+  },
+  "pw2.capas_new": {
+   "v": "nearly ₱7 billion dedicated substation, targeted end-2028",
+   "t": "P",
+   "d": "2026-05-25",
+   "s": [
+    "mb_ngcp_7b"
+   ]
+  },
+  "pw2.acen_tx": {
+   "v": "limited transmission capacity into Clark; on-site generation uneconomic at New Clark City land prices",
+   "t": "E",
+   "d": "2026-07-31",
+   "s": [
+    "mb_acen_clark"
+   ],
+   "n": "ACEN chief executive's view."
+  },
+  "pw2.doe_embedded": {
+   "v": "embedded generation inside the zone, contingent on locators committing for 20 years",
+   "t": "P",
+   "d": "2026-07-28",
+   "s": [
+    "inq_doe_embedded"
+   ]
+  },
+  "pw2.lng_pipe": {
+   "v": "BCDA asked a developer to study an LNG pipeline to New Clark City",
+   "t": "P",
+   "d": "2026-07-30",
+   "s": [
+    "inq_ps_lngpipe"
+   ]
+  },
+  "pw2.nuke_ps": {
+   "v": "DOE says future nuclear developers could supply the zone",
+   "t": "P",
+   "d": "2026-07-28",
+   "s": [
+    "mb_doe_nuclear_ps"
+   ]
+  },
+  "pw2.rate_avg": {
+   "v": "₱12.43 per kWh (June 2026)",
+   "t": "D",
+   "d": "2026-07-21",
+   "s": [
+    "philstar_asean_rate",
+    "pp_asean_rate",
+    "gpp_ph"
+   ],
+   "pos": [
+    {
+     "who": "DOE regional comparison",
+     "v": "₱12.43, about ₱0.09 above Singapore"
+    },
+    {
+     "who": "DOE domestic monitoring",
+     "v": "₱12.24 national average residential"
+    },
+    {
+     "who": "GlobalPetrolPrices, Q1 2026",
+     "v": "Singapore higher by about US$0.02"
+    }
+   ],
+   "n": "DOE said the Philippines was highest in Southeast Asia 'only for the month of June'."
+  },
+  "pw2.rate_biz": {
+   "v": "₱9.15 per kWh",
+   "t": "E",
+   "d": "2025-12-31",
+   "s": [
+    "gpp_ph"
+   ],
+   "n": "Business tariff, December 2025."
+  },
+  "pw2.meralco_oct": {
+   "v": "₱15.06 per kWh",
+   "t": "M",
+   "d": "2026-10-14",
+   "s": [
+    "ann_meralco_oct"
+   ],
+   "n": "Typical Meralco household, October 2026."
+  },
+  "pw2.wesm_2025": {
+   "v": "₱4.32 per kWh",
+   "t": "M",
+   "d": "2026-01-05",
+   "s": [
+    "star_wesm_2025"
+   ],
+   "x": 4.32,
+   "n": "Average effective spot price, January–November 2025."
+  },
+  "pw2.wesm_jan": {
+   "v": "₱3.56",
+   "t": "M",
+   "d": "2026-02-04",
+   "s": [
+    "iemop_jan"
+   ],
+   "x": 3.56
+  },
+  "pw2.wesm_feb": {
+   "v": "₱3.50",
+   "t": "M",
+   "d": "2026-03-08",
+   "s": [
+    "iemop_feb"
+   ],
+   "x": 3.5
+  },
+  "pw2.wesm_mar": {
+   "v": "₱4.31",
+   "t": "M",
+   "d": "2026-04-08",
+   "s": [
+    "iemop_mar"
+   ],
+   "x": 4.31
+  },
+  "pw2.wesm_apr": {
+   "v": "₱5.63",
+   "t": "M",
+   "d": "2026-05-13",
+   "s": [
+    "dg_wesm_apr"
+   ],
+   "x": 5.63,
+   "n": "Under the administered-price mechanism."
+  },
+  "pw2.wesm_may": {
+   "v": "₱7.79",
+   "t": "M",
+   "d": "2026-06-10",
+   "s": [
+    "iemop_may"
+   ],
+   "x": 7.79
+  },
+  "pw2.wesm_jun": {
+   "v": "₱9.56",
+   "t": "M",
+   "d": "2026-07-08",
+   "s": [
+    "iemop_jun"
+   ],
+   "x": 9.56
+  },
+  "pw2.wesm_jul": {
+   "v": "₱8.31",
+   "t": "M",
+   "d": "2026-08-06",
+   "s": [
+    "iemop_jul"
+   ],
+   "x": 8.31
+  },
+  "pw2.wesm_peakday": {
+   "v": "₱22.75 per kWh",
+   "t": "M",
+   "d": "2026-07-08",
+   "s": [
+    "iemop_jun"
+   ],
+   "n": "Highest daily regional average in the June 2026 billing period (Mindanao)."
+  },
+  "pw2.wesm_aug": {
+   "v": "Luzon ₱4.80, Visayas ₱18.59, Mindanao ₱19.56",
+   "t": "M",
+   "d": "2026-09-09",
+   "s": [
+    "tribune_wesm_aug"
+   ],
+   "n": "August 2026 regional averages; transmission limits kept cheaper Luzon power from reaching the Visayas."
+  },
+  "pw2.coal25": {
+   "v": "about 57% of 2025 generation",
+   "t": "D",
+   "d": "2026-05-25",
+   "s": [
+    "pp_re25",
+    "star_coal_556"
+   ],
+   "pos": [
+    {
+     "who": "DOE (via Power Philippines)",
+     "v": "57%"
+    },
+    {
+     "who": "Column citing official data",
+     "v": "55.6%"
+    }
+   ]
+  },
+  "pw2.re25": {
+   "v": "25% of 2025 generation",
+   "t": "M",
+   "d": "2026-05-25",
+   "s": [
+    "pp_re25",
+    "wesm_2025_report"
+   ],
+   "pos": [
+    {
+     "who": "DOE",
+     "v": "25%"
+    },
+    {
+     "who": "IEMOP market report",
+     "v": "25.49%"
+    }
+   ]
+  },
+  "pw2.re_target": {
+   "v": "35% by 2030 and 50% by 2040",
+   "t": "M",
+   "d": "2025-01-01",
+   "s": [
+    "doe_pdp"
+   ]
+  },
+  "pw2.gea4": {
+   "v": "10,195 MW awarded, delivery 2026–2029",
+   "t": "M",
+   "d": "2025-11-07",
+   "s": [
+    "bw_gea4"
+   ]
+  },
+  "pw2.gea3": {
+   "v": "6,677 MW awarded, mostly pumped-storage hydro",
+   "t": "M",
+   "d": "2025-09-03",
+   "s": [
+    "dg_gea3",
+    "bw_gea3_award"
+   ]
+  },
+  "pw2.gea5_price": {
+   "v": "₱11.00 per kWh ceiling",
+   "t": "M",
+   "d": "2026-02-23",
+   "s": [
+    "wfw_gea5"
+   ],
+   "n": "ERC-approved reserve price for offshore wind in GEA-5."
+  },
+  "pw2.gea5_status": {
+   "v": "auction set for 1 December 2026; awards between December 2026 and June 2027",
+   "t": "P",
+   "d": "2026-07-30",
+   "s": [
+    "riviera_gea5"
+   ],
+   "live": true,
+   "reviewed": "2026-12-12",
+   "n": "No result found as of 12 December 2026."
+  },
+  "pw2.mterra_p1": {
+   "v": "1,373 MW solar and 825 MW / 3,300 MWh battery energized",
+   "t": "M",
+   "d": "2026-07-26",
+   "s": [
+    "tribune_mterra_p1"
+   ]
+  },
+  "pw2.mterra_cod": {
+   "v": "600 MWac under contract to Meralco from 26 August 2026",
+   "t": "M",
+   "d": "2026-08-27",
+   "s": [
+    "pvtech_mterra_cod"
+   ]
+  },
+  "pw2.mp4_reserves": {
+   "v": "about 222 billion cubic feet, enough for about 31.5 TWh",
+   "t": "M",
+   "d": "2026-11-05",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 31.46
+  },
+  "pw2.mp4_years": {
+   "v": "about 3.6 years",
+   "t": "X",
+   "d": "2026-11-05",
+   "s": [
+    "wo_mp4"
+   ],
+   "x": 3.59,
+   "calc": "F('pw2.mp4_reserves')/8.76",
+   "n": "New Malampaya reserves divided by the 8.76 TWh a year a 1 GW round-the-clock load uses."
+  },
+  "pw2.gas_vs_lng": {
+   "v": "₱4.80 per kWh from Malampaya gas vs ₱10.30 from imported LNG",
+   "t": "E",
+   "d": "2026-03-26",
+   "s": [
+    "star_camago_price"
+   ],
+   "n": "President's figures; no published cost basis."
+  },
+  "pw2.lng_cap": {
+   "v": "about 8.26 million tonnes a year across two terminals",
+   "t": "M",
+   "d": "2026-01-01",
+   "s": [
+    "ita_lng"
+   ]
+  },
+  "pw2.lng_use": {
+   "v": "about 60% of regasification capacity in use",
+   "t": "E",
+   "d": "2025-10-29",
+   "s": [
+    "reuters_lng60"
+   ]
+  },
+  "pw2.dc_load_doe": {
+   "v": "about 120 MW today, rising to about 500 MW",
+   "t": "E",
+   "d": "2025-10-03",
+   "s": [
+    "pp_doe_dc"
+   ],
+   "n": "DOE estimate of data center demand."
   }
  },
  "sources": {
@@ -4820,6 +5354,349 @@
    "title": "LSP Launch: services",
    "url": "https://public.ksc.nasa.gov/lsplaunch/services/",
    "date": "2026-01-01",
+   "acc": "2026-12-12"
+  },
+  "tribune_noalerts": {
+   "pub": "Daily Tribune",
+   "title": "DOE sees no power alerts through year-end",
+   "url": "https://tribune.net.ph/2026/11/17/doe-sees-no-power-alerts-through-year-end",
+   "date": "2026-11-17",
+   "acc": "2026-12-12"
+  },
+  "tribune_luzon_2025": {
+   "pub": "Daily Tribune",
+   "title": "Luzon grid runs thin as demand surges",
+   "url": "https://tribune.net.ph/2025/03/05/luzon-grid-runs-thin-as-demand-surges",
+   "date": "2025-03-05",
+   "acc": "2026-12-12"
+  },
+  "tribune_red_may14": {
+   "pub": "Daily Tribune",
+   "title": "NGCP places Luzon grid on red alert Thursday afternoon",
+   "url": "https://tribune.net.ph/2026/05/14/ngcp-places-luzon-grid-on-red-alert-thursday-afternoon",
+   "date": "2026-05-14",
+   "acc": "2026-12-12"
+  },
+  "tribune_red_first": {
+   "pub": "Daily Tribune",
+   "title": "NGCP places Luzon, Visayas under first red alert of 2026",
+   "url": "https://tribune.net.ph/2026/05/13/ngcp-places-luzon-visayas-under-first-red-alert-of-2026",
+   "date": "2026-05-13",
+   "acc": "2026-12-12"
+  },
+  "inq_yellow_apr16": {
+   "pub": "Inquirer Business",
+   "title": "Luzon, Visayas electricity grids placed under 'yellow' alert",
+   "url": "https://business.inquirer.net/585649/luzon-electricity-grid-placed-under-yellow-alert",
+   "date": "2026-04-16",
+   "acc": "2026-12-12"
+  },
+  "inq_ilijan_out": {
+   "pub": "Inquirer Business",
+   "title": "Prime Infra gas plants tapped as Luzon goes on red alert",
+   "url": "https://business.inquirer.net/590394/prime-infra-gas-plants-tapped-as-luzon-goes-on-red-alert",
+   "date": "2026-05-13",
+   "acc": "2026-12-12"
+  },
+  "icsc_inflexible": {
+   "pub": "Institute for Climate and Sustainable Cities",
+   "title": "Briefing notes: diversifying the energy future",
+   "url": "https://icsc.ngo/wp-content/uploads/2026/03/BriefingNotes-DiversifyingEnergyFuture.pdf",
+   "date": "2026-03-01",
+   "acc": "2026-12-12"
+  },
+  "mb_idle_coal": {
+   "pub": "Manila Bulletin",
+   "title": "DOE seeks 5 gigawatts from idle coal plants to avert outages",
+   "url": "https://mb.com.ph/2026/08/31/doe-seeks-5-gigawatts-from-idle-coal-plants-to-avert-outages",
+   "date": "2026-08-31",
+   "acc": "2026-12-12"
+  },
+  "gma_121gw": {
+   "pub": "GMA News",
+   "title": "DOE to crack down on gencos' unscheduled plant outages",
+   "url": "https://www.gmanetwork.com/news/money/economy/998156/doe-to-crack-down-on-gencos-unscheduled-plant-outages/story/",
+   "date": "2026-08-10",
+   "acc": "2026-12-12"
+  },
+  "tribune_89gw": {
+   "pub": "Daily Tribune",
+   "title": "Philippine power buildout faces 89-GW climb",
+   "url": "https://tribune.net.ph/2026/08/11/philippine-power-buildout-faces-89-gw-climb",
+   "date": "2026-08-11",
+   "acc": "2026-12-12"
+  },
+  "inq_ngcp_delays": {
+   "pub": "Inquirer Business",
+   "title": "NGCP blames red tape, right-of-way issues for woes",
+   "url": "https://business.inquirer.net/?p=409167",
+   "date": "2023-06-01",
+   "acc": "2026-12-12"
+  },
+  "mb_bulletin_2019": {
+   "pub": "BusinessMirror",
+   "title": "NGCP explains reasons for delays in projects",
+   "url": "https://www.pressreader.com/philippines/businessmirror/20230525/281487870718043",
+   "date": "2023-05-25",
+   "acc": "2026-12-12"
+  },
+  "philstar_capas_erc": {
+   "pub": "The Philippine Star",
+   "title": "NGCP's P2.6 billion Capas project gets ERC nod",
+   "url": "https://www.philstar.com/business/2024/12/12/2406663/ngcps-p26-billion-capas-project-gets-erc-nod",
+   "date": "2024-12-12",
+   "acc": "2026-12-12"
+  },
+  "mb_capas_spec": {
+   "pub": "Manila Bulletin",
+   "title": "ERC approves P2.6-billion Capas substation project",
+   "url": "https://mb.com.ph/2023/2/10/erc-approves-p2-6-billion-capas-substation-project",
+   "date": "2023-02-10",
+   "acc": "2026-12-12"
+  },
+  "mb_ngcp_7b": {
+   "pub": "Manila Bulletin",
+   "title": "US Pax Silica alliance prompts ₱7-billion power expansion in New Clark City",
+   "url": "https://mb.com.ph/2026/05/25/us-pax-silica-alliance-prompts-7-billion-power-expansion-in-new-clark-city",
+   "date": "2026-05-25",
+   "acc": "2026-12-12"
+  },
+  "mb_acen_clark": {
+   "pub": "Manila Bulletin",
+   "title": "Ayala's ACEN open to help powering massive New Clark City AI hub",
+   "url": "https://mb.com.ph/2026/07/31/ayalas-acen-open-to-help-powering-massive-new-clark-city-ai-hub",
+   "date": "2026-07-31",
+   "acc": "2026-12-12"
+  },
+  "inq_doe_embedded": {
+   "pub": "Inquirer",
+   "title": "DOE explores power solutions for Pax Silica",
+   "url": "https://plus.inquirer.net/?p=432845",
+   "date": "2026-07-28",
+   "acc": "2026-12-12"
+  },
+  "mb_doe_nuclear_ps": {
+   "pub": "Manila Bulletin",
+   "title": "DOE eyes nuclear to power Pax Silica AI hub in New Clark City",
+   "url": "https://mb.com.ph/2026/07/28/doe-eyes-nuclear-to-power-pax-silica-ai-hub-in-new-clark-city",
+   "date": "2026-07-28",
+   "acc": "2026-12-12"
+  },
+  "inq_ps_lngpipe": {
+   "pub": "Inquirer Business",
+   "title": "Pax Silica's mammoth power needs draw Maharlika, foreign interest",
+   "url": "https://business.inquirer.net/?p=596398",
+   "date": "2026-07-30",
+   "acc": "2026-12-12"
+  },
+  "philstar_asean_rate": {
+   "pub": "The Philippine Star",
+   "title": "DOE: Philippines power rates now highest in SEA",
+   "url": "https://www.philstar.com/cebu-business/2026/07/21/2543545/doe-philippines-power-rates-now-highest-sea",
+   "date": "2026-07-21",
+   "acc": "2026-12-12"
+  },
+  "pp_asean_rate": {
+   "pub": "Power Philippines",
+   "title": "Philippines posts ASEAN's highest electricity rate in June",
+   "url": "https://powerphilippines.com/?p=29250",
+   "date": "2026-07-21",
+   "acc": "2026-12-12"
+  },
+  "gpp_ph": {
+   "pub": "GlobalPetrolPrices",
+   "title": "Philippines electricity prices",
+   "url": "https://www.globalpetrolprices.com/Philippines/electricity_prices/",
+   "date": "2025-12-31",
+   "acc": "2026-12-12"
+  },
+  "ann_meralco_oct": {
+   "pub": "Philippine Daily Inquirer via Asia News Network",
+   "title": "Rising global fuel costs drive up electricity rates in the Philippines",
+   "url": "https://asianews.network/rising-global-fuel-costs-drive-up-electricity-rates-in-the-philippines/",
+   "date": "2026-10-14",
+   "acc": "2026-12-12"
+  },
+  "star_wesm_2025": {
+   "pub": "The Philippine Star",
+   "title": "WESM prices hit fresh lows in 2025",
+   "url": "https://www.philstar.com/business/2026/01/05/2498730/wesm-prices-hit-fresh-lows-2025",
+   "date": "2026-01-05",
+   "acc": "2026-12-12"
+  },
+  "iemop_jan": {
+   "pub": "BusinessWorld",
+   "title": "WESM prices decline in January as supply improves",
+   "url": "https://www.bworldonline.com/economy/2026/02/04/728584/wesm-prices-decline-in-jan-as-supply-improves",
+   "date": "2026-02-04",
+   "acc": "2026-12-12"
+  },
+  "iemop_feb": {
+   "pub": "Daily Tribune",
+   "title": "WESM prices ease as supply improves",
+   "url": "https://tribune.net.ph/2026/03/08/wesm-prices-ease-as-supply-improves",
+   "date": "2026-03-08",
+   "acc": "2026-12-12"
+  },
+  "iemop_mar": {
+   "pub": "IEMOP",
+   "title": "March 2026 market report",
+   "url": "https://www.iemop.ph/?p=329360",
+   "date": "2026-04-08",
+   "acc": "2026-12-12"
+  },
+  "iemop_may": {
+   "pub": "IEMOP",
+   "title": "Anticipated higher spot rates amid high demand manifests in May 2026",
+   "url": "https://www.iemop.ph/?p=329848",
+   "date": "2026-06-10",
+   "acc": "2026-12-12"
+  },
+  "iemop_jun": {
+   "pub": "IEMOP",
+   "title": "June 2026 market report",
+   "url": "https://www.iemop.ph/?p=330067",
+   "date": "2026-07-08",
+   "acc": "2026-12-12"
+  },
+  "iemop_jul": {
+   "pub": "IEMOP",
+   "title": "July 2026 WESM prices ease as Visayas market conditions improve",
+   "url": "https://iemop.ph/",
+   "date": "2026-08-06",
+   "acc": "2026-12-12"
+  },
+  "dg_wesm_apr": {
+   "pub": "Daily Guardian",
+   "title": "WESM prices climb 30.6% in April as supply margins tighten",
+   "url": "https://www.dailyguardian.com.ph/blog/wesm-prices-climb-30-6-in-april-as-supply-margins-tighten",
+   "date": "2026-05-13",
+   "acc": "2026-12-12"
+  },
+  "tribune_wesm_aug": {
+   "pub": "Daily Tribune",
+   "title": "Grid constraints shut Visayas out of cheaper Luzon power",
+   "url": "https://tribune.net.ph/2026/09/09/grid-constraints-shut-visayas-out-of-cheaper-luzon-power",
+   "date": "2026-09-09",
+   "acc": "2026-12-12"
+  },
+  "pp_re25": {
+   "pub": "Power Philippines",
+   "title": "RE share reaches 25% by end-2025",
+   "url": "https://powerphilippines.com/?p=28143",
+   "date": "2026-05-25",
+   "acc": "2026-12-12"
+  },
+  "star_coal_556": {
+   "pub": "The Philippine Star (column)",
+   "title": "SONA 2025 and energy security",
+   "url": "https://www.philstar.com/business/2025/07/31/2461931/sona-2025-and-energy-security",
+   "date": "2025-07-31",
+   "acc": "2026-12-12"
+  },
+  "wesm_2025_report": {
+   "pub": "IEMOP",
+   "title": "WESM annual market report 2025",
+   "url": "https://www.wesm.ph/downloads/download/TWFya2V0IFJlcG9ydHM=/NDIwMQ==",
+   "date": "2026-03-01",
+   "acc": "2026-12-12"
+  },
+  "doe_pdp": {
+   "pub": "Department of Energy",
+   "title": "Power Development Plan 2023–2050",
+   "url": "https://legacy.doe.gov.ph/node/27881",
+   "date": "2025-01-01",
+   "acc": "2026-12-12"
+  },
+  "bw_gea4": {
+   "pub": "BusinessWorld",
+   "title": "Fourth round of Green Energy Auction awards top 10,159 MW, 96% of target",
+   "url": "https://www.bworldonline.com/?p=710655",
+   "date": "2025-11-07",
+   "acc": "2026-12-12"
+  },
+  "dg_gea3": {
+   "pub": "Daily Guardian",
+   "title": "GEA-4 secures 9.4 GW in renewable energy bids",
+   "url": "https://www.dailyguardian.com.ph/blog/gea-4-secures-9-4-gw-in-renewable-energy-bids",
+   "date": "2025-09-03",
+   "acc": "2026-12-12"
+  },
+  "bw_gea3_award": {
+   "pub": "BusinessWorld",
+   "title": "DoE issues award notices to 7 bidders in 3rd round of green energy auction",
+   "url": "https://www.bworldonline.com/?p=678382",
+   "date": "2025-06-25",
+   "acc": "2026-12-12"
+  },
+  "wfw_gea5": {
+   "pub": "Watson Farley & Williams",
+   "title": "2026 update: offshore wind in the Philippines",
+   "url": "https://www.wfw.com/articles/2026-update-offshore-wind-in-the-philippines/",
+   "date": "2026-03-01",
+   "acc": "2026-12-12"
+  },
+  "riviera_gea5": {
+   "pub": "Riviera",
+   "title": "Philippines DOE recalibrates timeline for first offshore wind auction",
+   "url": "https://www.rivieramm.com/news-content-hub/philippines-doe-recalibrates-timeline-for-first-offshore-wind-auction-89533",
+   "date": "2026-07-30",
+   "acc": "2026-12-12"
+  },
+  "pvtech_mterra_cod": {
+   "pub": "PV Tech",
+   "title": "First 600MWac phase of MTerra Solar begins commercial operations in Philippines",
+   "url": "https://www.pv-tech.org/first-600mwac-phase-of-mterra-solar-begins-commercial-operations-in-philippines/",
+   "date": "2026-08-27",
+   "acc": "2026-12-12"
+  },
+  "tribune_mterra_p1": {
+   "pub": "Daily Tribune",
+   "title": "MGEN inaugurates MTerra Solar Phase 1",
+   "url": "https://tribune.net.ph/2026/07/26/mgen-inaugurates-mterra-solar-phase-1",
+   "date": "2026-07-26",
+   "acc": "2026-12-12"
+  },
+  "wo_mp4": {
+   "pub": "World Oil",
+   "title": "Malampaya Phase 4 achieves first gas from two deepwater wells offshore Philippines",
+   "url": "https://worldoil.com/news/2026/11/5/malampaya-phase-4-achieves-first-gas-from-two-deepwater-wells-offshore-phillippines/",
+   "date": "2026-11-05",
+   "acc": "2026-12-12"
+  },
+  "mb_camago_life": {
+   "pub": "Manila Bulletin",
+   "title": "Marcos: Camago-3 boosts Malampaya, promises cheaper, steadier power",
+   "url": "https://mb.com.ph/2026/03/26/marcos-camago-3-boosts-malampaya-promises-cheaper-steadier-power",
+   "date": "2026-03-26",
+   "acc": "2026-12-12"
+  },
+  "star_camago_price": {
+   "pub": "The Philippine Star",
+   "title": "Philippines hits gas at Malampaya amid energy crisis",
+   "url": "https://www.philstar.com/headlines/2026/03/26/2517012/philippines-hits-gas-malampaya-amid-energy-crisis",
+   "date": "2026-03-26",
+   "acc": "2026-12-12"
+  },
+  "ita_lng": {
+   "pub": "US International Trade Administration",
+   "title": "Philippines liquefied natural gas market",
+   "url": "https://www.trade.gov/market-intelligence/philippines-liquefied-natural-gas-market",
+   "date": "2026-01-01",
+   "acc": "2026-12-12"
+  },
+  "reuters_lng60": {
+   "pub": "Reuters via Interaksyon",
+   "title": "Philippines unlikely to add new LNG terminal near-term on excess capacity",
+   "url": "https://interaksyon.philstar.com/trends-spotlights/2025/10/29/304115/philippines-unlikely-to-add-new-lng-terminal-near-term-on-excess-capacity/",
+   "date": "2025-10-29",
+   "acc": "2026-12-12"
+  },
+  "pp_doe_dc": {
+   "pub": "Power Philippines (PNA)",
+   "title": "DOE eyes data center growth amid energy supply balance",
+   "url": "https://powerphilippines.com/?p=22900",
+   "date": "2025-10-03",
    "acc": "2026-12-12"
   }
  }

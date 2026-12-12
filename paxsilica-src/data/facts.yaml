@@ -235,7 +235,7 @@ pw.coal_carveout: {v: "October 2025", t: M, d: 2025-10-14, s: [cruz_coal], n: "D
 pw.nuke_official: {v: "2032", t: P, d: 2026-10-23, s: [wna_ph]}
 pw.nuke_director: {v: "2035–2038", t: P, d: 2026-01-01, s: [cdn_nuclear]}
 pw.bnpp: {v: "completed 1984; mothballed November 1986; debt paid off April 2007; never fuelled", t: M, d: 2022-01-01, s: [verafiles_bnpp]}
-pw.malampaya: {v: "about 2027", t: E, d: 2026-08-17, s: [master_index], live: false}
+pw.malampaya: {v: "field life extended by about six years after new wells came on stream in November 2026", t: M, d: 2026-11-05, s: [wo_mp4, mb_camago_life], n: "Earlier versions of this site gave depletion about 2027; see corrections."}
 pw.lng_note: {v: "imported", t: M, d: 2026-08-15, s: [power_file]}
 
 # ---------------- CARBON / NUCLEAR ----------------
@@ -427,3 +427,59 @@ cab2.grs_davao: {v: "₱160 million", t: M, d: 2019-11-15, s: [asti_davao_grs], 
 cab2.starlink_gw: {v: "Angeles, Pampanga", t: M, d: 2025-01-28, s: [mb_starlink_gateway], n: "Location of a live Starlink gateway, which hands satellite traffic to the land internet."}
 cab2.spacex_fiber: {v: "Converge agreed to lease fibre and earth-station equipment to SpaceX", t: M, d: 2021-12-01, s: [inq_converge_spacex]}
 cab2.launch_net: {v: "network connectivity during all phases of launch for telemetry, data, voice and video", t: M, d: 2026-01-01, s: [nasa_lsp_services], n: "Standard launch-range service, as NASA's Launch Services Program describes it."}
+
+# ---------------- POWER: SYSTEM ANALYSIS (added 12 Dec 2026) ----------------
+pw2.luzon_peak: {v: "14,534 MW year-to-date (projected 14,897 MW)", t: M, d: 2026-11-17, s: [tribune_noalerts], x: 14534, live: true, reviewed: 2026-12-12}
+pw2.luzon_peak24: {v: "14,016 MW", t: M, d: 2024-04-30, s: [tribune_luzon_2025]}
+pw2.zone3_share: {v: "about 21%", t: X, d: 2026-12-12, s: [tribune_noalerts, corrections_file], x: 20.64, calc: "3000/F('pw2.luzon_peak')*100", n: "BCDA's 3 GW zone estimate as a share of the 2026 Luzon peak."}
+pw2.zone5_share: {v: "about 34%", t: X, d: 2026-12-12, s: [tribune_noalerts, inq_bcda_power], x: 34.4, calc: "5000/F('pw2.luzon_peak')*100", n: "BCDA's earlier 5 GW estimate as a share of the 2026 Luzon peak."}
+pw2.zone1_share: {v: "about 7%", t: X, d: 2026-12-12, s: [tribune_noalerts], x: 6.88, calc: "1000/F('pw2.luzon_peak')*100", n: "1 GW as a share of the 2026 Luzon peak."}
+pw2.red_may14: {v: "12,479 MW available against 12,595 MW demand", t: M, d: 2026-05-14, s: [tribune_red_may14]}
+pw2.unavail_may14: {v: "4,242.5 MW", t: M, d: 2026-05-14, s: [tribune_red_may14], x: 4242.5, n: "Capacity unavailable to the Luzon grid from forced outages and derating; one plant had been out since 2019."}
+pw2.unavail_share: {v: "about 25%", t: X, d: 2026-05-14, s: [tribune_red_may14], x: 25.37, calc: "F('pw2.unavail_may14')/(12479+F('pw2.unavail_may14'))*100", n: "Unavailable capacity as a share of available plus unavailable, on the 14 May red-alert day."}
+pw2.unavail_apr16: {v: "5,137.2 MW from 35 plants on forced outage and 14 derated", t: M, d: 2026-04-16, s: [inq_yellow_apr16, inq_ilijan_out]}
+pw2.ilijan: {v: "Ilijan A and B (600 MW each) and three EERI units (over 1,260 MW)", t: M, d: 2026-05-13, s: [inq_ilijan_out], n: "Largest units out on the first red-alert day; all are LNG-fired plants in Batangas."}
+pw2.inflexible: {v: "18,511 MW", t: E, d: 2026-03-01, s: [icsc_inflexible], n: "Capacity ICSC classifies as inflexible baseload; its argument is that the problem is too little flexible capacity, not too little capacity."}
+pw2.idle_coal: {v: "up to 5 GW", t: P, d: 2026-08-31, s: [mb_idle_coal], n: "Permitted but unbuilt coal capacity the DOE wants built or surrendered."}
+pw2.installed26: {v: "32.2 GW", t: M, d: 2026-08-10, s: [gma_121gw], x: 32.2}
+pw2.installed40: {v: "121.3 GW", t: P, d: 2026-08-10, s: [gma_121gw], x: 121.3, n: "DOE 'conservative outlook' simulation for 2040."}
+pw2.cap_gap: {v: "about 89 GW", t: X, d: 2026-08-10, s: [gma_121gw, tribune_89gw], x: 89.1, calc: "F('pw2.installed40')-F('pw2.installed26')"}
+pw2.need40: {v: "over 24 GW of ground solar, 20 GW of gas and nearly 10 GW of onshore wind", t: P, d: 2026-08-11, s: [tribune_89gw], n: "DOE scenario before counting pipeline projects; with the pipeline, new gas falls to about 13 GW."}
+pw2.ngcp_delays: {v: "37 projects, average delay 820 days, longest 2,561 days", t: M, d: 2023-06-01, s: [inq_ngcp_delays], n: "ERC review of NGCP transmission projects."}
+pw2.hsj: {v: "energized May 2024 against an original 2019 target", t: M, d: 2024-05-27, s: [inq_ngcp_delays, mb_bulletin_2019], n: "Hermosa–San Jose line in Bataan, the main path for power from the Bataan coal plants into Metro Manila."}
+pw2.capas_erc: {v: "₱2.59 billion, approved December 2024 for completion by November 2026", t: M, d: 2024-12-12, s: [philstar_capas_erc]}
+pw2.capas_spec: {v: "two 300 MVA 230/69 kV transformers and a 14 km line from Concepcion", t: M, d: 2023-02-10, s: [mb_capas_spec]}
+pw2.capas_mw: {v: "about 540 MW, or about 270 MW with one transformer out", t: X, d: 2026-12-12, s: [mb_capas_spec], x: 540, calc: "2*300*0.9", n: "Transformer rating times an assumed 0.9 power factor; a zone of several GW would need a far larger connection."}
+pw2.capas_new: {v: "nearly ₱7 billion dedicated substation, targeted end-2028", t: P, d: 2026-05-25, s: [mb_ngcp_7b]}
+pw2.acen_tx: {v: "limited transmission capacity into Clark; on-site generation uneconomic at New Clark City land prices", t: E, d: 2026-07-31, s: [mb_acen_clark], n: "ACEN chief executive's view."}
+pw2.doe_embedded: {v: "embedded generation inside the zone, contingent on locators committing for 20 years", t: P, d: 2026-07-28, s: [inq_doe_embedded]}
+pw2.lng_pipe: {v: "BCDA asked a developer to study an LNG pipeline to New Clark City", t: P, d: 2026-07-30, s: [inq_ps_lngpipe]}
+pw2.nuke_ps: {v: "DOE says future nuclear developers could supply the zone", t: P, d: 2026-07-28, s: [mb_doe_nuclear_ps]}
+pw2.rate_avg: {v: "₱12.43 per kWh (June 2026)", t: D, d: 2026-07-21, s: [philstar_asean_rate, pp_asean_rate, gpp_ph], pos: [{who: "DOE regional comparison", v: "₱12.43, about ₱0.09 above Singapore"}, {who: "DOE domestic monitoring", v: "₱12.24 national average residential"}, {who: "GlobalPetrolPrices, Q1 2026", v: "Singapore higher by about US$0.02"}], n: "DOE said the Philippines was highest in Southeast Asia 'only for the month of June'."}
+pw2.rate_biz: {v: "₱9.15 per kWh", t: E, d: 2025-12-31, s: [gpp_ph], n: "Business tariff, December 2025."}
+pw2.meralco_oct: {v: "₱15.06 per kWh", t: M, d: 2026-10-14, s: [ann_meralco_oct], n: "Typical Meralco household, October 2026."}
+pw2.wesm_2025: {v: "₱4.32 per kWh", t: M, d: 2026-01-05, s: [star_wesm_2025], x: 4.32, n: "Average effective spot price, January–November 2025."}
+pw2.wesm_jan: {v: "₱3.56", t: M, d: 2026-02-04, s: [iemop_jan], x: 3.56}
+pw2.wesm_feb: {v: "₱3.50", t: M, d: 2026-03-08, s: [iemop_feb], x: 3.50}
+pw2.wesm_mar: {v: "₱4.31", t: M, d: 2026-04-08, s: [iemop_mar], x: 4.31}
+pw2.wesm_apr: {v: "₱5.63", t: M, d: 2026-05-13, s: [dg_wesm_apr], x: 5.63, n: "Under the administered-price mechanism."}
+pw2.wesm_may: {v: "₱7.79", t: M, d: 2026-06-10, s: [iemop_may], x: 7.79}
+pw2.wesm_jun: {v: "₱9.56", t: M, d: 2026-07-08, s: [iemop_jun], x: 9.56}
+pw2.wesm_jul: {v: "₱8.31", t: M, d: 2026-08-06, s: [iemop_jul], x: 8.31}
+pw2.wesm_peakday: {v: "₱22.75 per kWh", t: M, d: 2026-07-08, s: [iemop_jun], n: "Highest daily regional average in the June 2026 billing period (Mindanao)."}
+pw2.wesm_aug: {v: "Luzon ₱4.80, Visayas ₱18.59, Mindanao ₱19.56", t: M, d: 2026-09-09, s: [tribune_wesm_aug], n: "August 2026 regional averages; transmission limits kept cheaper Luzon power from reaching the Visayas."}
+pw2.coal25: {v: "about 57% of 2025 generation", t: D, d: 2026-05-25, s: [pp_re25, star_coal_556], pos: [{who: "DOE (via Power Philippines)", v: "57%"}, {who: "Column citing official data", v: "55.6%"}]}
+pw2.re25: {v: "25% of 2025 generation", t: M, d: 2026-05-25, s: [pp_re25, wesm_2025_report], pos: [{who: "DOE", v: "25%"}, {who: "IEMOP market report", v: "25.49%"}]}
+pw2.re_target: {v: "35% by 2030 and 50% by 2040", t: M, d: 2025-01-01, s: [doe_pdp]}
+pw2.gea4: {v: "10,195 MW awarded, delivery 2026–2029", t: M, d: 2025-11-07, s: [bw_gea4]}
+pw2.gea3: {v: "6,677 MW awarded, mostly pumped-storage hydro", t: M, d: 2025-09-03, s: [dg_gea3, bw_gea3_award]}
+pw2.gea5_price: {v: "₱11.00 per kWh ceiling", t: M, d: 2026-02-23, s: [wfw_gea5], n: "ERC-approved reserve price for offshore wind in GEA-5."}
+pw2.gea5_status: {v: "auction set for 1 December 2026; awards between December 2026 and June 2027", t: P, d: 2026-07-30, s: [riviera_gea5], live: true, reviewed: 2026-12-12, n: "No result found as of 12 December 2026."}
+pw2.mterra_p1: {v: "1,373 MW solar and 825 MW / 3,300 MWh battery energized", t: M, d: 2026-07-26, s: [tribune_mterra_p1]}
+pw2.mterra_cod: {v: "600 MWac under contract to Meralco from 26 August 2026", t: M, d: 2026-08-27, s: [pvtech_mterra_cod]}
+pw2.mp4_reserves: {v: "about 222 billion cubic feet, enough for about 31.5 TWh", t: M, d: 2026-11-05, s: [wo_mp4], x: 31.46}
+pw2.mp4_years: {v: "about 3.6 years", t: X, d: 2026-11-05, s: [wo_mp4], x: 3.59, calc: "F('pw2.mp4_reserves')/8.76", n: "New Malampaya reserves divided by the 8.76 TWh a year a 1 GW round-the-clock load uses."}
+pw2.gas_vs_lng: {v: "₱4.80 per kWh from Malampaya gas vs ₱10.30 from imported LNG", t: E, d: 2026-03-26, s: [star_camago_price], n: "President's figures; no published cost basis."}
+pw2.lng_cap: {v: "about 8.26 million tonnes a year across two terminals", t: M, d: 2026-01-01, s: [ita_lng]}
+pw2.lng_use: {v: "about 60% of regasification capacity in use", t: E, d: 2025-10-29, s: [reuters_lng60]}
+pw2.dc_load_doe: {v: "about 120 MW today, rising to about 500 MW", t: E, d: 2025-10-03, s: [pp_doe_dc], n: "DOE estimate of data center demand."}
